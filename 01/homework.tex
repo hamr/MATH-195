@@ -1,0 +1,1687 @@
+\documentclass[12pt]{article}
+
+\usepackage{graphicx}			% Use this package to include images
+\usepackage{amsmath}			% A library of many standard math expressions
+\usepackage[margin=1in]{geometry}% Sets 1in margins.
+\usepackage{fancyhdr}			% Creates headers and footers
+\usepackage{enumerate}          %These two package give custom labels to a list
+\usepackage[shortlabels]{enumitem}
+\usepackage{amssymb}
+
+
+% Creates the header and footer. You can adjust the look and feel of these here.
+\pagestyle{fancy}
+\fancyhead[l]{Robert Hamrick}
+\fancyhead[c]{Math 195 Module 1 Homework}
+\fancyhead[r]{\today}
+\fancyfoot[c]{\thepage}
+\renewcommand{\headrulewidth}{0.2pt} %Creates a horizontal line underneath the header
+\setlength{\headheight}{15pt} %Sets enough space for the header
+\usepackage{centernot}  % for negating relations
+\usepackage{tikz}
+\usetikzlibrary{positioning, calc}
+
+% https://tex.stackexchange.com/questions/38168/best-pattern-for-adding-commentary-in-align-environment
+\newcommand{\mathcomment}[1]{%
+  \text{\phantom{(#1)}} \tag{#1}
+}
+\newcommand{\R}{\ensuremath{\mathbb{R}}}
+
+
+\begin{document} %The writing for your homework should all come after this.
+
+% \noindent You can modify the code in this template to make your first homework in LaTeX. You can put any \textit{initial text} in this section.
+
+
+%Enumerate starts a list of problems so you can put each homework problem after each item.
+% \begin{enumerate}[start=1,label={\bfseries \arabic*:},leftmargin=1in] %You can change "Problem" to be whatevber label you like.
+
+\section*{Chapter 1.2}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+\item[\textbf{3.}]
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Is \( 4 = \{ 4 \} \)?
+
+    No.  The number 4 is not the same as the set \(\{4\}\).
+
+  \item How many elements are in the set \( \{ 3, 4, 3, 5 \} \)?
+
+    Three, because sets are comprised of unique items.
+
+  \item How many elements are in the set \( 1, \{1\}, \{1, \{1\}\} \)?
+
+    Three.
+  \end{enumerate}
+
+\item[\textbf{9.}]
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Is \( 3 \in \{1, 2, 3\} \)?
+
+    Yes.
+
+  \item Is \( 1 \subseteq \{1\} \)?
+
+    No.
+
+  \item Is \( \{2\} \in \{1, 2\} \)?
+
+    No.
+
+  \item Is \( \{3\} \in \{1, \{2\}, \{3\}\} \)?
+
+    Yes.
+
+  \item Is \( 1 \in \{1\} \)?
+
+    Yes.
+
+  \item Is \( \{2\} \subseteq \{1, \{2\}, \{3\}\} \)?
+
+    Yes.
+
+  \item Is \( \{1\} \subseteq \{1, 2\} \)?
+
+    Yes.
+
+  \item Is \( 1 \in \{\{1\}, 2\} \)?
+
+    No.
+
+  \item Is \( \{1\} \subseteq \{1, \{2\}\} \)?
+
+    Yes.
+
+  \item Is \( \{1\} \subseteq \{1\} \)?
+
+    Yes.
+
+  \end{enumerate}
+
+\item[\textbf{15.}] Let \( S = \{0, 1\} \).  List all the strings of length 4 over \( S \) that contain three or more \( 0 \)'s.
+
+  0000, 0001, 0010, 0100, 1000
+
+\end{enumerate}
+
+
+\pagebreak
+\section*{Chapter 1.3}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}] Let \( A = \{ 2, 3, 4 \} \) and \( B = \{6, 8, 10\} \)
+  and define a relation $R$ from $A$ to $B$ as follows:
+  For every \( (x, y) \in A \times B \),
+  \[
+    (x, y) \in R \qquad \textrm{means that } \frac{y}{x} \textrm{ is an integer.}
+  \]
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Is \( 4 \, R \, 6 \)? Is \(4 \, R \, 8\)?  Is \( (3, 8) \in R \)?  Is \( (2, 10) \in R \)?
+    \begin{align*}
+      4 \, \centernot{R} \, 6 &\quad \textrm{because } \frac{6}{4} \textrm{ is not an integer.} \\
+      4 \, R \, 8 &\quad \textrm{because } \frac{8}{4} = 2 \\
+      (3, 8) \notin R &\quad \textrm{because } \frac{8}{3} \textrm{ is not an integer.} \\
+      (2, 10) \in R &\quad \textrm{because } \frac{10}{2} = 5
+    \end{align*}
+
+  \item Write $R$ as a set of ordered pairs
+    \[
+      R = \{ (2, 6), (2, 8), (2, 10), (3, 6), (4, 8) \}
+    \]
+
+  \item Write the domain and co-domain of $R$.
+
+    The domain of $R$ is $A$.  The co-domain of $R$ is $B$.
+
+  \item Draw an arrow diagram for $R$.
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+
+      \node[mydot,label={left:2}] (a1) {};
+      \node[mydot,below=of a1,label={left:3}] (a2) {};
+      \node[mydot,below=of a2,label={left:4}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:6}] (b1) {};
+      \node[mydot,below=of b1,label={right:8}] (b2) {};
+      \node[mydot,below=of b2,label={right:10}] (b3) {};
+
+      \path[->] (a1) edge (b1)
+      edge (b2)
+      edge (b3);
+      \path[->] (a2) edge (b1);
+      \path[->] (a3) edge (b2);
+    \end{tikzpicture}
+  \end{enumerate}
+
+\item[\textbf{5.}] Define a relationship $S$ from $\R$ to $\R$ as follows:
+  For every $(x, y) \in \R \times \R$,
+  \[
+    (x, y) \in S \qquad \textrm{means that } x \ge y
+  \]
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Is \( (2, 1) \in S \)?  Is \( (2, 2) \in S \)?  Is \( 2 \, S \, 3 \)?  Is \( (-1) \, S \, (-2) \)?
+    \begin{align*}
+      (2, 1) \in S &\quad \textrm{because } 2 \ge y \\
+      (2, 2) \in S &\quad \textrm{because } 2 \ge 2 \\
+      2 \, \centernot{S} \, 3 &\quad \textrm{because } 2 \ngeq 3 \\
+      (-1) \, S \, (-2) &\quad \textrm{because } -1 \ge -2
+    \end{align*}
+
+  \item Draw a graph of $S$ in the Cartesian plane.
+
+    \begin{tikzpicture}[scale=1.1]
+      % x >= y, clipped to [-3.5,3.5]^2
+      \fill[blue!15] (-3.5,-3.5) -- (3.5,3.5) -- (3.5,-3.5) -- cycle;
+
+      % axes
+      \draw[<->] (-3.5,0) -- (3.5,0) node[right] {$x$};
+      \draw[<->] (0,-3.5) -- (0,3.5) node[above] {$y$};
+
+      % ticks
+      \foreach \i in {-3,-2,-1,1,2,3} {
+        \draw (\i,2pt) -- (\i,-2pt) node[below=1pt,font=\scriptsize] {$\i$};
+        \draw (2pt,\i) -- (-2pt,\i) node[left=1pt,font=\scriptsize] {$\i$};
+      }
+
+      % Draw line with solid boundary because we have \ge. Use
+      % \draw[thick,blue,dashed] for >.
+      \draw[thick,blue] (-3.5,-3.5) -- (3.5,3.5) node[above left] {$y=x$};
+
+      % Drop an S in the shaded region for extra style.
+      \node[blue!50!black] at (2,-1.6) {$S$};
+    \end{tikzpicture}
+  \end{enumerate}
+
+
+\item[\textbf{7.}] Let \( A = \{4, 5, 6\} \) and \( B = \{5, 6, 7\} \)
+  and define relations $R$, $S$, and $T$ from $A$ to $B$ as follows:
+  For every \( (x, y) \in A \times B \)
+  \begin{align*}
+    (x, y) \in R &\quad \textrm{means that} \quad x \ge y \\
+    (x, y) \in S &\quad \textrm{means that} \quad \frac{x - y}{2} \textrm{ is an integer} \\
+    T &= \{ (4, 7), (6, 5), (6, 7) \}
+  \end{align*}
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Draw arrow diagrams for $R$, $S$, and $T$.
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % make a node to use as a label
+      \node[above=7mm] at ($(a1)!0.5!(b1)$)
+      {$\mathrel{R}$};
+
+      % define nodes in each set
+      \node[mydot,label={left:4}] (a1) {};
+      \node[mydot,below=of a1,label={left:5}] (a2) {};
+      \node[mydot,below=of a2,label={left:6}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:5}] (b1) {};
+      \node[mydot,below=of b1,label={right:6}] (b2) {};
+      \node[mydot,below=of b2,label={right:7}] (b3) {};
+
+      % draw lines
+      \path[->] (a2) edge (b1);
+      \path[->] (a3) edge (b1) edge (b2);
+    \end{tikzpicture}
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % make a node to use as a label
+      \node[above=7mm] at ($(a1)!0.5!(b1)$)
+      {$\mathrel{S}$};
+
+      % define nodes in each set
+      \node[mydot,label={left:4}] (a1) {};
+      \node[mydot,below=of a1,label={left:5}] (a2) {};
+      \node[mydot,below=of a2,label={left:6}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:5}] (b1) {};
+      \node[mydot,below=of b1,label={right:6}] (b2) {};
+      \node[mydot,below=of b2,label={right:7}] (b3) {};
+
+      % draw lines
+      \path[->] (a1) edge (b2);
+      \path[->] (a2) edge (b1) edge (b3);
+      \path[->] (a3) edge (b2);
+    \end{tikzpicture}
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % make a node to use as a label
+      \node[above=7mm] at ($(a1)!0.5!(b1)$)
+      {$\mathrel{T}$};
+
+      % define nodes in each set
+      \node[mydot,label={left:4}] (a1) {};
+      \node[mydot,below=of a1,label={left:5}] (a2) {};
+      \node[mydot,below=of a2,label={left:6}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:5}] (b1) {};
+      \node[mydot,below=of b1,label={right:6}] (b2) {};
+      \node[mydot,below=of b2,label={right:7}] (b3) {};
+
+      % draw lines
+      \path[->] (a1) edge (b3);
+      \path[->] (a3) edge (b1) edge (b3);
+    \end{tikzpicture}
+
+  \item Indicate whether any of the relations $R$, $S$, and $T$ are functions.
+
+    $R$ is not a function.
+    It is not true that every element of $A$ is the first element of an ordered pair in $R$:  $4 \in A$, but there is no $y$ in $B$ such that $4 \ge y$.
+    Furthermore, the ordered pairs $(6, 5), (6, 6)$ have the same first element, but have different second elements.
+
+    $S$ is not a function.
+    The ordered pairs $(5, 5), (5, 7)$ have the same first element, but have different second elements.
+
+    $T$ is not a function.
+    It is not true that every element of $A$ is the first element of an ordered pair in $T$:  $5 \in A$, but there is ordered pair in $T$ whose first element is $5$.
+    Furthermore, the ordered pairs $(6, 5), (6, 7)$ have the same first element but have different second elements.
+
+  \end{enumerate}
+
+
+\item[\textbf{15.}] Let \( X = \{2, 3, 4\} \) and \( Y = \{1, 2, 4, 6\} \).
+  Which of the following arrow diagrams determine functions from $X$ to $Y$?
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Not a function because the ordered pairs \( (2, 2), (2, 6) \) have the same first element but different second elements.
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % define nodes in each set
+      \node[mydot,label={left:2}] (a1) {};
+      \node[mydot,below=of a1,label={left:4}] (a2) {};
+      \node[mydot,below=of a2,label={left:5}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:1}] (b1) {};
+      \node[mydot,below=of b1,label={right:2}] (b2) {};
+      \node[mydot,below=of b2,label={right:4}] (b3) {};
+      \node[mydot,below=of b3,label={right:6}] (b4) {};
+
+      % draw lines
+      \path[->] (a1) edge (b2) edge (b4);
+      \path[->] (a2) edge (b1);
+      \path[->] (a3) edge (b3);
+    \end{tikzpicture}
+
+  \item Not a function because it is not true that every element of $X$ is the first element of an ordered pair in the relation.
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % define nodes in each set
+      \node[mydot,label={left:2}] (a1) {};
+      \node[mydot,below=of a1,label={left:4}] (a2) {};
+      \node[mydot,below=of a2,label={left:5}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:1}] (b1) {};
+      \node[mydot,below=of b1,label={right:2}] (b2) {};
+      \node[mydot,below=of b2,label={right:4}] (b3) {};
+      \node[mydot,below=of b3,label={right:6}] (b4) {};
+
+      % draw lines
+      \path[->] (a1) edge (b3);
+      \path[->] (a2) edge (b1);
+    \end{tikzpicture}
+
+  \item Not a function because the ordered pairs \( (4, 1), (4, 2) \) have the same first element but different second elements.
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % define nodes in each set
+      \node[mydot,label={left:2}] (a1) {};
+      \node[mydot,below=of a1,label={left:4}] (a2) {};
+      \node[mydot,below=of a2,label={left:5}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:1}] (b1) {};
+      \node[mydot,below=of b1,label={right:2}] (b2) {};
+      \node[mydot,below=of b2,label={right:4}] (b3) {};
+      \node[mydot,below=of b3,label={right:6}] (b4) {};
+
+      % draw lines
+      \path[->] (a1) edge (b3);
+      \path[->] (a2) edge (b1) edge (b2);
+      \path[->] (a3) edge (b4);
+    \end{tikzpicture}
+
+  \item Is a function.
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % define nodes in each set
+      \node[mydot,label={left:2}] (a1) {};
+      \node[mydot,below=of a1,label={left:4}] (a2) {};
+      \node[mydot,below=of a2,label={left:5}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:1}] (b1) {};
+      \node[mydot,below=of b1,label={right:2}] (b2) {};
+      \node[mydot,below=of b2,label={right:4}] (b3) {};
+      \node[mydot,below=of b3,label={right:6}] (b4) {};
+
+      % draw lines
+      \path[->] (a1) edge (b4);
+      \path[->] (a2) edge (b2);
+      \path[->] (a3) edge (b2);
+
+    \end{tikzpicture}
+
+  \item Is not a function.  It is not true that every element of $X$ is the first element of an ordered pair in the relation.
+
+    \begin{tikzpicture}[
+      mydot/.style={
+        circle,
+        fill,
+        inner sep=2pt
+      },
+      >=latex,
+      shorten >= 3pt,
+      shorten <= 3pt
+      ]
+      % define nodes in each set
+      \node[mydot,label={left:2}] (a1) {};
+      \node[mydot,below=of a1,label={left:4}] (a2) {};
+      \node[mydot,below=of a2,label={left:5}] (a3) {};
+
+      \node[mydot,right=2cm of a1,label={right:1}] (b1) {};
+      \node[mydot,below=of b1,label={right:2}] (b2) {};
+      \node[mydot,below=of b2,label={right:4}] (b3) {};
+      \node[mydot,below=of b3,label={right:6}] (b4) {};
+
+      % draw lines
+      \path[->] (a2) edge (b2);
+      \path[->] (a3) edge (b3);
+    \end{tikzpicture}
+
+  \end{enumerate}
+
+
+\item[\textbf{19.}] Define functions $f$ and $g$ from $\R$ to $\R$ by the following formulas:
+  For every \( x \in \R \),
+  \[
+    f(x) = 2x \quad \textrm{and} \quad g(x) = \frac{2x^3 + 2x}{x^2 + 1}
+  \]
+  Does \( f = g \)?  Explain.
+
+  Yes, \( f = g \) because \( g(x) \) reduces to \( 2x \).
+  \begin{align*}
+    g(x) &= \frac{2x^3 + 2x}{x^2 + 1} = \frac{2x (x^2 + 1)}{x^2 + 1} = \boxed{2x}
+  \end{align*}
+\end{enumerate}
+
+
+\pagebreak
+\section*{Chapter 1.4}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{3.}]
+  Draw a picture of the specified graph.
+  Graph $G$ has vertex set \( \{ v_1, v_2, v_3, v_4, v_5 \} \)
+  and edge set \( \{ e_1, e_2, e_3, e_4 \} \)
+  with edge-endpoint function as follows:
+
+  \begin{table}[ht!]
+    \centering
+    \begin{tabular}{c c}
+      Edge  & Endpoints \\ \hline
+      $e_1$ & $\{ v_1, v_2 \}$ \\
+      $e_2$ & $\{ v_1, v_2 \}$ \\
+      $e_3$ & $\{ v_2, v_3 \}$ \\
+      $e_4$ & $\{ v_2 \}$ \\
+    \end{tabular}
+  \end{table}
+
+\begin{tikzpicture}[
+    dot/.style={circle, fill, inner sep=1.5pt},
+    node distance=2.5cm
+  ]
+  \node[dot,label=below:$v_1$] (v1) {};
+  \node[dot,label=below:$v_2$,right=of v1] (v2) {};
+  \node[dot,label=below:$v_3$,right=of v2] (v3) {};
+
+  \draw (v1) to[bend left=30]  node[above] {$e_1$} (v2);
+  \draw (v1) to[bend right=30] node[below] {$e_2$} (v2);
+  \draw (v2) -- node[above] {$e_3$} (v3);
+  \draw (v2) to[loop above]    node[above] {$e_4$} ();
+\end{tikzpicture}
+
+\item[\textbf{6.}]
+  Show that the two drawings represent the same graph
+  by labeling the vertices and edges of the right-hand drawing
+  to correspond to those of the left-hand drawing.
+
+  \begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.5\textwidth]{1.4.6-diag} % Do not include .png extension
+  \end{figure}
+
+  Given the edges and endpoints in drawing (a):
+  \begin{table}[ht!]
+    \centering
+    \begin{tabular}{c c}
+      Edge  & Endpoints \\ \hline
+      $e_1$ & $\{ v_1, v_3 \}$ \\
+      $e_2$ & $\{ v_2, v_4 \}$ \\
+      $e_3$ & $\{ v_2, v_3 \}$ \\
+      $e_4$ & $\{ v_1, v_4 \}$ \\
+    \end{tabular}
+  \end{table}
+
+  Drawing (b) can be labeled to represent the same graph.
+
+  \begin{tikzpicture}[
+    dot/.style={circle, fill, inner sep=1.5pt},
+    node distance=2.5cm
+    ]
+    \node[dot,label=left:$v_1$] (v1) {};
+    \node[dot,label=right:$v_3$,right=of v1] (v3) {};
+    \node[dot,label=left:$v_4$,below=of v1] (v4) {};
+    \node[dot,label=right:$v_2$,below=of v3] (v2) {};
+
+    \draw (v1) -- node[above] {$e_1$} (v3);
+    \draw (v3) -- node[right] {$e_3$} (v2);
+    \draw (v2) -- node[below] {$e_2$} (v4);
+    \draw (v4) -- node[left] {$e_4$} (v1);
+  \end{tikzpicture}
+
+
+
+\item[\textbf{13.}]
+  Solve the vegetarians-and-cannibals puzzle
+  for the case where there are three vegetarians and three cannibals
+  to be transported from one side of a river to the other.
+
+
+  \begin{tikzpicture}[
+    dot/.style={circle, fill, inner sep=1.5pt},
+    node distance=2.5cm
+    ]
+    \node[dot,label=left:$vvvcccB/$] (v1) {};
+    \node[dot,label=below:$vvcc/vcB$,above right=of v1] (v2) {};
+    \node[dot,label=below:$vvvvc/ccB$,right=of v1] (v3) {};
+    \node[dot,label=below:$vvvcc/cB$,below right=of v1] (v4) {};
+    \node[dot,label=below:$vvvccB/c$,right=of v3] (v5) {};
+
+    \node[dot,label=below:$vvv/cccB$,right=of v5] (v6) {};
+    \node[dot,label=right:$vvvcB/cc$,right=of v6] (v7) {};
+
+    \node[dot,label=right:$vc/vvccB$,below=of v7] (v8) {};
+    \node[dot,label=right:$vvccB/vc$,below=of v8] (v9) {};
+    \node[dot,label=below:$cc/vvvcB$,left=of v9] (v10) {};
+
+    \node[dot,label=below:$cccB/vvv$,left=of v10] (v11) {};
+    \node[dot,label=below:$c/vvvccB$,left=of v11] (v12) {};
+    \node[dot,label=below:$vcB/vvcc$,above left=of v12] (v13) {};
+    \node[dot,label=below:$ccB/vvvc$,below left=of v12] (v14) {};
+    \node[dot,label=below:$/vvvcccB$,left=3.5cm of v12] (v15) {};
+
+    \draw (v1) -- (v2);
+    \draw (v1) -- (v3);
+    \draw (v1) -- (v4);
+    \draw (v2) -- (v5);
+    \draw (v3) -- (v5);
+    \draw (v5) -- (v6);
+    \draw (v6) -- (v7);
+    \draw (v7) -- (v8);
+    \draw (v8) -- (v9);
+    \draw (v9) -- (v10);
+    \draw (v10) -- (v11);
+    \draw (v11) -- (v12);
+    \draw (v12) -- (v13);
+    \draw (v12) -- (v14);
+    \draw (v13) -- (v15);
+    \draw (v14) -- (v15);
+  \end{tikzpicture}
+
+
+\item[\textbf{14.}]
+  Two jugs $A$ and $B$ have capacities of 3 quarts and 5 quarts, respectively.
+  Can you use the jugs to measure out exactly 1 quart of water,
+  while obeying the following restrictions?
+  You may fill either jug to capacity from a water tap;
+  you may empty the contents of either jug into a drain;
+  and you may pour water from either jug into the other.
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{l l}
+      Step & $(A, B)$ \\ \hline
+      Begin with empty jugs & $(0, 0)$ \\
+      Fill jug $A$ & $(3, 0)$ \\
+      Pour contents of jug $A$ into jug $B$ & $(0, 3)$ \\
+      Fill jug $A$ & $(3, 3)$ \\
+      Pour contents of jug $A$ into $B$ until $B$ is full & $(1, 5)$ \\
+    \end{tabular}
+  \end{table}
+  Jug $A$ contains one quart of water.
+
+\item[\textbf{15.}]
+  Imagine that the diagram shown below is a map with countries labeled $a$--$g$.
+  Is it possible to color the map with only three colors so that no two adjacent countries have the same color?
+  To answer this question, follow the procedure suggested by Example 1.4.9.
+  Draw and analyze a graph in which each country is represented by a vertex
+  and two vertices are connected by an edge if, and only if, the countries share a common border.
+
+  \begin{enumerate}
+  \item Graph
+
+    \begin{figure}[ht]
+      \centering
+      \includegraphics[width=0.5\textwidth]{1.4.15-diag}
+    \end{figure}
+
+    \begin{tikzpicture}[
+      dot/.style={circle, fill, inner sep=1.5pt},
+      node distance=2.5cm
+      ]
+      \node[dot,label=below:a] (a) {};
+      \node[dot,label=below:b,right=of a] (b) {};
+      \node[dot,label=below:c,right=of b] (c) {};
+      \node[dot,label=below:d,below=of a] (d) {};
+      \node[dot,label=below:e,below right=1.5cm of b] (e) {};
+      \node[dot,label=below:f,below=of c] (f) {};
+      \node[dot,label=below:g,right=of d] (g) {};
+
+      \draw (a) -- (b);
+      \draw (a) -- (d);
+      \draw (d) -- (b);
+      \draw (e) -- (b);
+      \draw (e) -- (d);
+      \draw (e) -- (g);
+      \draw (e) -- (c);
+      \draw (e) -- (f);
+      \draw (e) -- (g);
+      \draw (d) -- (g);
+      \draw (c) -- (f);
+      \draw (g) -- (f);
+    \end{tikzpicture}
+
+  \item Assign the color blue to vertex $e$ since it has the highest degree.
+    Also assign the color blue to vertex $a$ since it does not share an edge with $e$.
+
+  \item Consider the graph without $a$ and $e$:
+
+    \begin{tikzpicture}[
+      dot/.style={circle, fill, inner sep=1.5pt},
+      node distance=2.5cm
+      ]
+      % FIX this.  There is no node 'a'.
+      \node[dot,label=below:b,right=of a] (b) {};
+      \node[dot,label=below:c,right=of b] (c) {};
+      \node[dot,label=below:d,below=of a] (d) {};
+      \node[dot,label=below:f,below=of c] (f) {};
+      \node[dot,label=below:g,right=of d] (g) {};
+
+      \draw (d) -- (b);
+      \draw (d) -- (g);
+      \draw (c) -- (f);
+      \draw (g) -- (f);
+    \end{tikzpicture}
+
+  \item Assign the color green to vertex $d$ and vertex $f$ since they share the highest degree and are not adjacent.
+
+  \item Finally, assign the color red to the remaining vertices, $b, g, c$ because they are not adjacent.
+  \end{enumerate}
+
+  The result:
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{l l}
+      Vertex & Color \\ \hline
+      a & blue \\
+      b & red \\
+      c & red \\
+      d & green \\
+      e & blue \\
+      f & green \\
+      g & red \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{17.}]
+  A department wants to schedule final exams so that no student has more than one exam on any given day.
+  The vertices of the graph below show the courses that are being taken by more than one student,
+  with an edge connecting two vertices if there is a student in both courses.
+  Find a way to color the vertices of the graph with only four colors
+  so that no two adjacent vertices have the same color
+  and explain how to use the result to schedule the final exams.
+
+  \begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.5\textwidth]{1.4.17-diag}
+  \end{figure}
+
+  The vertex MCS135 has the highest degree and is adjacent to all other nodes.
+  Label it red and remove it from the graph.
+
+  \begin{tikzpicture}[
+    dot/.style={circle, fill, inner sep=1.5pt},
+    node distance=2.5cm
+    ]
+    \node[dot,label=left:MCS100] (a) {};
+    \node[dot,label=above:MCS101,above right=of a] (b) {};
+    \node[dot,label=below:MCS130,below right=of b] (c) {};
+    \node[dot,label=above:MCS102,above right=of c] (d) {};
+    \node[dot,label=below:MCS120,below right=of d] (e) {};
+    \node[dot,label=right:MCS110,above right=of e] (f) {};
+
+    \draw (a) -- (b);
+    \draw (a) -- (f);
+    \draw (b) -- (c);
+    \draw (b) -- (e);
+    \draw (c) -- (d);
+    \draw (c) -- (e);
+    \draw (d) -- (e);
+    \draw (d) -- (f);
+    \draw (e) -- (f);
+  \end{tikzpicture}
+
+  The vertex MCS120 has the highest degree.
+  It is adjacent to all nodes except MCS100.
+  Label MCS120 and MCS100 as blue.
+  Remove them from the graph.
+
+  \begin{tikzpicture}[
+    dot/.style={circle, fill, inner sep=1.5pt},
+    node distance=2.5cm
+    ]
+    \node[dot,label=above:MCS101] (b) {};
+    \node[dot,label=below:MCS130,below right=of b] (c) {};
+    \node[dot,label=above:MCS102,above right=of c] (d) {};
+    \node[dot,label=right:MCS110,right=of d] (f) {};
+
+    \draw (b) -- (c);
+    \draw (c) -- (d);
+    \draw (d) -- (f);
+  \end{tikzpicture}
+
+  There are two remaining vertices with a degree of 2:  MCS102 and MCS130.
+  Pick MCS102 and the non-adjacent node MCS101 and label them green.
+  Label the remaining non-adjacent nodes yellow:  MCS110 and MCS130.
+
+  The result:
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{l l}
+      Vertex & Color \\ \hline
+      MCS100 & blue \\
+      MCS101 & green \\
+      MCS102 & green \\
+      MCS110 & yellow \\
+      MCS120 & blue \\
+      MCS130 & yellow \\
+      MCS135 & red\\
+    \end{tabular}
+  \end{table}
+
+  To use this result to schedule the final exams, simply change the colors to days.
+\end{enumerate}
+
+
+\pagebreak
+\section*{Chapter 2.1}
+
+% 2, 5, 7, 11, 12, 15, 18, 21, 25, 26, 28, 43, 35, 45, 46, 50
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+% \item[\textbf{1.}]
+%   \begin{enumerate}[label={\bfseries \alph*.}]
+
+%   \item If all integers are rational, then the number 1 is rational.
+
+%     All integers are rational.
+
+%     Therefore, the number 1 is rational.
+
+%   \item If all algebraic expressions can be written in prefix notation, then
+%     {\bfseries \( (a + 2b)(a^2 - b) \) can be written in prefix notation.
+
+%       All algebraic expressions can be written in prefix notation.}
+
+%       Therefore, \( (a + 2b)(a^2 - b) \) can be written in prefix notation.
+%   \end{enumerate}
+
+
+\item[\textbf{2.}]
+  In each of 1--4 represent the common form of each argument using letters to stand for component sentences, and fill in the blanks so that the argument in part (b) has the same logical form as the argument in part (a).
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item If all computer programs contain errors,
+    then this program contains an error.
+
+    If $p$, then $q$.
+
+    This program does not contain an error.
+
+    \( {\sim}q \).
+
+    Therefore, it is not the case that all computer programs contain errors.
+
+    \( \therefore {\sim}p \).
+
+  \item If \underline{\bfseries all prime numbers are odd}, then \underline{\bfseries 2 is odd}.
+
+    2 is not odd.
+
+    Therefore, it is not the case that all prime numbers are odd.
+  \end{enumerate}
+
+
+\item[\textbf{5.}]
+  Indicate which of the following sentences are statements.
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item 1,024 is the smallest four-digit number that is a perfect square.
+  \item She is a mathematics major.
+  \item \( 128 = 2^6 \)
+  \item \( x = 2^6 \)
+  \end{enumerate}
+
+  (a) and (c) are statements because they are sentences that are true or false but not both.
+
+  (b) and (d) are not statements because the truth or falsity depends on the value of \emph{she} and $x$, respectively.
+
+
+\item[\textbf{7.}]
+  Write the statements in 6--9 in symbolic form using the symbols \( \sim, \lor, \land \)
+  and the indicated letters to represent component statements.
+
+  Juan is a math major but not a computer science major.
+  ($m =$ ``Juan is a math major,'' $c =$ ``Juan is a computer science major'')
+
+  \( m \land {\sim}c \)
+
+
+\item[\textbf{11.}]
+  In the following sentence, is the word \emph{or} used in its inclusive or exclusive sense?
+  A team wins the playoffs if it wins two games in a row or a total of three games.
+
+  The word \emph{or} is used in the inclusive sense
+  because a team can win the playoffs
+  if it wins two games in a row and a total of three games.
+  If \emph{or} were exclusive, a team would not win the playoffs
+  if both were true.
+
+
+\item[\textbf{12.}]
+  Write truth tables for the statement forms in 12--15.
+
+  \( {\sim}p \land q \)
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c | c | c}
+      $p$ & $q$ & ${\sim}p$ & ${\sim}p \land q$ \\ \hline
+      T & T & F & F \\
+      T & F & F & F \\
+      F & T & T & T \\
+      F & F & T & F \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{15.}]
+  \( p \land ( {\sim}q \lor r ) \)
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c c | c c | c}
+      $p$ & $q$ & $r$ & ${\sim}q$ & \( {\sim}q \lor r \) & \( p \land ( {\sim}q \lor r ) \) \\ \hline
+      T & T & T & F & T & T \\
+      T & T & F & F & F & F \\
+      T & F & T & T & T & T \\
+      T & F & F & T & T & T \\
+      F & T & T & F & T & F \\
+      F & T & F & F & F & F \\
+      F & F & T & T & T & F \\
+      F & F & F & T & T & F \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{18.}]
+  Determine whether the statement forms in 16--24 are logically equivalent.
+  In each case, construct a truth table and include a sentence justifying your answer.
+  Your sentence should show that you understand the meaning of logical equivalence.
+
+  \( p \lor \textrm{\textbf{t}} \) and \textbf{t}
+
+  The statements \( p \lor \textrm{\textbf{t}} \) and \textbf{t} are equivalent.
+  \textbf{t} is always true, so \( p \lor \textrm{\textbf{t}} \) is also always true.
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c | c }
+      $p$ & \textbf{t} & \( p \lor \textrm{\textbf{t}} \) \\ \hline
+      T & T & T \\
+      F & T & T \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{21.}]
+  \( (p \land q) \land r \) and \( p \land (q \land r) \)
+
+  The statements \( (p \land q) \land r \) and \( p \land (q \land r) \) are equivalent because they have identical truth values for each combination of the variables $p$, $q$, and $r$.
+  The last two columns of the truth table are identical.
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c c | c c | c c}
+      $p$ & $q$ & $r$ & $p \land q$ & $q \land r$ & $(p \land q) \land r$ & $p \land (q \land r)$ \\
+      \hline
+      T & T & T & T & T & T & T \\
+      T & T & F & T & F & F & F \\
+      T & F & T & F & F & F & F \\
+      T & F & F & F & F & F & F \\
+      F & T & T & F & T & F & F \\
+      F & T & F & F & F & F & F \\
+      F & F & T & F & F & F & F \\
+      F & F & F & F & F & F & F \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{25.}]
+  Use De Morgan's laws to write negations for the statements in 25--30.
+
+  Hal is a math major and Hal's sister is a computer science major.
+
+  The statement is $m \land c$, where $m =$ ``Hal is a math major'' and $c =$ ``Hal's sister is a computer science major.''
+
+  The negation is ${\sim}(m \land c)$, ``it is not the case that Hal is a math major and Hal's sister is a computer science major.''
+
+  By De Morgan's law, the negation ${\sim}(m \land c)$ is logically equivalent to the \emph{or} statement in which each component is negated: ${\sim}m \lor {\sim}c$, ``Hal is not a math major or Hal's sister is not a computer science major.''
+
+
+\item[\textbf{26.}]
+  Sam is an orange belt and Kate is a red belt.
+
+  The statement is $o \land r$, where $o =$ ``Sam is an orange belt'' and $r =$ ``Kate is a red belt.''
+
+  The negation is ${\sim}(o \land r)$, ``it is not the case that Sam is an orange belt and Kate is a red belt.''
+
+  By De Morgan's law, the negation ${\sim}(o \land r)$ is logically equivalent to the \emph{or} statement in which each component is negated:  ${\sim}o \lor {\sim}r$, ``Sam is not an orange belt or Kate is not a red belt.''
+
+
+\item[\textbf{28.}]
+  The train is late or my watch is fast.
+
+  The statement is $t \lor w$, where $t =$ ``the train is late'' and $w =$ ``my watch is fast.''
+
+  The negation is ${\sim}(t \lor w)$, ``it is not the case that the train is late or my watch is fast.''
+
+  By De Morgan's law, the negation ${\sim}(t \lor w)$ is logically equivalent to the \emph{and} statement in which each component is negated:  ${\sim}t \land {\sim}w$, ``the train is not late and that my watcn is not fast.''
+
+
+\item[\textbf{43.}]
+  Use truth tables to establish which of the statement forms in 40--43 are tautologies and which are contradictions.
+
+  \( ({\sim}p \lor q) \land (p \land {\sim}q) \)
+
+  The statement \( ({\sim}p \lor q) \land (p \land {\sim}q) \) is a contradiction because it is always false.
+  See the last column of the truth table.
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c | c c | c c | c}
+      $p$ & $q$ & ${\sim}p$ & ${\sim}q$ & ${\sim}p \lor q$ & $p \land {\sim}q$ & $({\sim}p \lor q) \land (p \land {\sim}q)$ \\
+      \hline
+      T & T & F & F & T & F & F \\
+      T & F & F & T & F & T & F \\
+      F & T & T & F & T & F & F \\
+      F & F & T & T & T & F & F \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{35.}]
+  Assume x is a particular real number and use De Morgan's laws to write negations for the statements in 32-37.
+
+  \( x \le -1 \) or \( x > 1\)
+
+  The negation is ${\sim} (x \le -1 \textrm{ or } x > 1)$, which is logically equivalent to $x \nleq -1 \textrm{ and } x \ngtr 1$ by De Morgan's law, which can be rewritten as $x > -1 \textrm{ and } x \le 1$.
+
+
+\item[\textbf{45.}]
+  Determine whether the statements in (a) and (b) are logically equivalent.
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item Bob is both a math and computer science major
+      and Ann is a math major,
+      but Ann is not both a math and computer science major.
+    \item It is not the case that both Bob and Ann are both math and computer science majors,
+      but it is the case that Ann is a math major and Bob is both a math and computer science major.
+    \end{enumerate}
+
+    % Use the statements:
+    % \begin{itemize}
+    % \item $bm$, ``Bob is both a math major.''
+    % \item $bc$, ``Bob is a computer science major.''
+    % \item $am$, ``Ann is a math major.''
+    % \item $ac$, ``Ann is a computer science major.''
+    % \end{itemize}
+
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    % \item ${\sim}(am \land ac)$, "It is not the case that Ann is a math and Ann is a computer science major.
+
+    \item
+      Rewrite the components as
+      \begin{itemize}
+      \item Bob is a math major ($bm$) and Bob is a computer science major ($bc$) and Ann is a math major ($am$).
+      \item and it is not the case that Ann is a math major ($am$) and Ann is a computer science major ($ac$).
+      \end{itemize}
+
+      Write the statement using the components and make an equivalent statement to make comparison easier.
+      % \[ bm \land bc \land am \land {\sim}(am \land ac) \]
+      \begin{align*}
+        & bm \land bc \land am \land {\sim}(am \land ac) \\
+        &\equiv bm \land bc \land am \land ({\sim}am \lor {\sim}ac) \tag{De Morgan}
+      \end{align*}
+
+    \item
+      Rewrite the components as
+      \begin{itemize}
+      \item It is not the case that Bob is a math major ($bm$), Bob is a computer science major ($bc$), Ann is a math major ($am$), and Ann is computer science major ($ac$).
+      \item and Ann is a math major ($am$) and Bob is math major ($bm$) and Bob is a computer science major ($bc$).
+      \end{itemize}
+
+      Write the statement using the components and make an equivalent statement to make comparison easier.
+      \begin{align*}
+        & {\sim}(bm \land bc \land am \land ac) \land am \land bm \land bc \\
+        &\equiv bm \land bc \land am \land {\sim}(bm \land bc \land am \land ac) \tag{commutative} \\
+        &\equiv bm \land bc \land am \land ({\sim}bm \lor {\sim}bc \lor {\sim}am \lor {\sim}ac) \tag{De Morgan}
+      \end{align*}
+
+      The truth table shows that the statements are logically equivalent.
+      Compare columns (a) and (b).
+      \begin{table}[h!]
+        \centering
+        \begin{tabular}{c c c c | c c | c c }
+          $bm$ & $bc$ & $am$ & $ac$ & ${\sim}am \lor {\sim}ac$ & (a) & ${\sim}bm \lor {\sim}bc \lor {\sim}am \lor {\sim}ac$ & (b) \\
+          \hline
+          T & T & T & T & F & F & F & F \\
+          T & T & T & F & T & T & T & T \\
+          T & T & F & T & T & F & T & F \\
+          T & T & F & F & T & F & T & F \\
+          T & F & T & T & F & F & T & F \\
+          T & F & T & F & T & F & T & F \\
+          T & F & F & T & T & F & T & F \\
+          T & F & F & F & T & F & T & F \\
+          F & T & T & T & F & F & T & F \\
+          F & T & T & F & T & F & T & F \\
+          F & T & F & T & T & F & T & F \\
+          F & T & F & F & T & F & T & F \\
+          F & F & T & T & F & F & T & F \\
+          F & F & T & F & T & F & T & F \\
+          F & F & F & T & T & F & T & F \\
+          F & F & F & F & T & F & T & F \\
+        \end{tabular}
+      \end{table}
+    \end{enumerate}
+
+    % Demonstrate equivalence:
+    % \begin{align*}
+    %   (bm \land bc \land am) \land {\sim}(am \land ac)
+    %   &\equiv {\sim}(bm \land bc \land am \land ac) \land am \land bm \land bc \\
+    %   &\equiv bm \land bc \land am \land {\sim}(bm \land bc \land am \land ac) \label{commutative}
+    % \end{align*}
+
+
+\item[\textbf{46.}]
+  Let the symbol $\oplus$ denote \emph{exclusive or};
+  so \( p \oplus q \equiv (p \lor q) \land {\sim}(p \land q) \).
+  Hence the truth table for \( p \oplus q \) is as follows:
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c c}
+      $p$ & $q$ & $p \oplus q$ \\ \hline
+      T & T & F \\
+      T & F & T \\
+      F & T & T \\
+      F & F & F \\
+    \end{tabular}
+  \end{table}
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Find simpler statement forms that are logically equivalent to \( p \oplus p \) and \( (p \oplus p) \oplus p \).
+
+    \( p \oplus p \) is always false since \( T \oplus T \equiv F \) and \( F \oplus F \equiv F \).
+    \[
+      p \oplus p \equiv \mathbf{c}
+    \]
+
+    And whenever an exclusive or has a false value, the result is the other value in the statement
+    \[
+      (p \oplus p) \oplus p \equiv c \oplus p \equiv p
+    \]
+
+  \item Is \( (p \oplus q) \oplus r \equiv p \oplus (q \oplus r) \)?  Justify your answer.
+
+    Yes.  They have identical truth values in the following table.
+
+    It looks like the pattern is that when there are an odd number of false values, the statements are false.
+    The grouping doesn't affect the evaluation.
+
+    \begin{table}[h!]
+      \centering
+      \begin{tabular}{c c c | c c | c c}
+        $p$ & $q$ & $r$ & $p \oplus q$ & $q \oplus r$ & $(p \oplus q) \oplus r$ & $p \oplus (q \oplus r)$ \\
+        \hline
+        T & T & T & F & F & T & T \\
+        T & T & F & F & T & F & F \\
+        T & F & T & T & T & F & F \\
+        T & F & F & T & F & T & T \\
+        F & T & T & T & F & F & F \\
+        F & T & F & T & T & T & T \\
+        F & F & T & F & T & T & T \\
+        F & F & F & F & F & F & F \\
+      \end{tabular}
+    \end{table}
+
+
+  \item Is \( (p \oplus q) \land r \equiv (p \land r) \oplus (q \land r) \)?  Justify your answer.
+
+    Yes.  The statements have identical truth values in the following table.
+
+    In the cases where $r$ is false both sides are false.
+    When $r$ is true, \( (p \oplus q) \land r \) reduces to \( (p \oplus q) \).
+    And \( (p \land r) \oplus (q \land r) \) also reduces to \( (p \oplus q) \).
+  
+    \begin{table}[h!]
+      \centering
+      \begin{tabular}{c c c | c c | c c c}
+        $p$ & $q$ & $r$ & $p \oplus q$ & $(p \oplus q) \land r$ & $p \land r$ & $q \land r$ & $(p \land r) \oplus (q \land r)$ \\
+        \hline
+        T & T & T & F & F & T & T & F \\
+        T & T & F & F & F & F & F & F \\
+        T & F & T & T & T & T & F & T \\
+        T & F & F & T & F & F & F & F \\
+        F & T & T & T & T & F & T & T \\
+        F & T & F & T & F & F & F & F \\
+        F & F & T & F & F & F & F & F \\
+        F & F & F & F & F & F & F & F \\
+      \end{tabular}
+    \end{table}
+
+  \end{enumerate}
+
+
+
+\item[\textbf{50.}]
+  Use Theorem 2.1.1 to verify the logical equivalences in 50-54.
+  Supply a reason for each step.
+
+  \( (p \land {\sim}q) \lor p \equiv p \)
+
+  \begin{align*}
+    (p \land {\sim}q) \lor p &\equiv (p \land {\sim}q) \lor (p \land \mathbf{t}) & \tag{Identity} \\
+    &\equiv p \land ({\sim}q \lor \mathbf{t}) \tag{Distributive} \\
+    &\equiv p \land \mathbf{t} \tag{Universal bound} \\
+    &\equiv p \tag{Identity} \\
+    \intertext{Or using the absorption law}
+    (p \land {\sim}q) \lor p &\equiv p \lor (p \land {\sim}q) \tag{Commutative} \\
+    &\equiv p \tag{Absorption}
+  \end{align*}
+
+\end{enumerate}
+
+
+\newpage
+\section*{Chapter 2.2}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{7.}]
+  Construct truth tables for the statement forms in 5--11.
+
+  \(p \land {\sim}q \to r \)
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c c | c | c}
+      $p$ & $q$ & $r$ & $p \land {\sim}q$ & $p \land {\sim}q \to r$ \\ \hline
+      T & T & T & F & T \\
+      T & T & F & F & T \\
+      T & F & T & T & T \\
+      T & F & F & T & F \\
+      F & T & T & F & T \\
+      F & T & F & F & T \\
+      F & F & T & F & T \\
+      F & F & F & F & T \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{10.}]
+  \( (p \to r) \leftrightarrow (q \to r) \)
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c c | c c | c}
+      $p$ & $q$ & $r$ & $p \to r$ & $q \to r$ & $(p \to r) \leftrightarrow (q \to r)$ \\ \hline
+      T & T & T & T & T & T \\
+      T & T & F & F & F & T \\
+      T & F & T & T & T & T \\
+      T & F & F & F & T & F \\
+      F & T & T & T & T & T \\
+      F & T & F & T & F & F \\
+      F & F & T & T & T & T \\
+      F & F & F & T & T & T \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{14.}]
+  \begin{enumerate}[label={\bfseries \alph*.}]
+
+  \item Show that the following statement forms are all logically equivalent:
+
+    \begin{itemize}
+    \item \( p \to q \lor r \)
+    \item \( p \land {\sim}q \to r \)
+    \item \( p \land {\sim}r \to q \)
+    \end{itemize}
+
+    It's possible to show that all three statements are equivalent to \( {\sim}p \lor q \lor r \),
+    which is always true except when $p$ is true, $q$ is false, and $r$ is false.
+
+    \begin{align*}
+      p \to q \lor r &\equiv {\sim}p \lor (q \lor r) \tag{If-then as or} \\
+                   &\equiv {\sim}p \lor q \lor r \tag{Associative}
+    \end{align*}
+
+    \begin{align*}
+      p \land {\sim}q \to r &\equiv {\sim}(p \land {\sim}q) \lor r \tag{If-then as or} \\
+                       &\equiv ({\sim}p \lor {\sim}({\sim}q)) \lor r \tag{De Morgan} \\
+                       &\equiv ({\sim}p \lor q) \lor r \tag{Double negative} \\
+                       &\equiv {\sim}p \lor q \lor r \tag{Associative}
+    \end{align*}
+
+    \begin{align*}
+      p \land {\sim}r \to q &\equiv {\sim}(p \land {\sim}r) \lor q \tag{If-then as or} \\
+                       &\equiv ({\sim}p \lor {\sim}({\sim}r) \lor q \tag{De Morgan} \\
+                       &\equiv ({\sim}p \lor r) \lor q \tag{Double negative} \\
+                       &\equiv {\sim}p \lor q \lor r \tag{Associative and Commutative}
+    \end{align*}
+
+  \item Use the logical equivalences in part (a) to rewrite the following sentence in two different ways.
+    (Assume that $n$ represents a fixed integer.)
+
+    If $n$ is prime, then $n$ is odd or $n$ is 2.
+
+    \begin{itemize}
+    \item If $n$ is prime and $n$ is not odd, then $n$ is 2.
+    \item If $n$ is prime and $n$ is not 2, then $n$ is odd.
+    \end{itemize}
+
+  \end{enumerate}
+
+
+\item[\textbf{17.}]
+  In 16 and 17, write each of the two statements in symbolic form and determine whether they are logically equivalent.
+  Include a truth table and a few words of explanation to show that you understand what it means for statements to be logically equivalent.
+
+  \begin{itemize}
+  \item If 2 is a factor of $n$
+    and 3 is a factor of $n$,
+    then 6 is a factor of $n$.
+  \item 2 is not a factor of $n$
+    or 3 is not a factor of $n$
+    or 6 is a factor of $n$.
+  \end{itemize}
+
+  Using
+
+  \begin{itemize}
+  \item $p$:  ``2 is a factor of $n$''
+  \item $q$:  ``3 is a factor of $n$''
+  \item $r$:  ``6 is a factor of $n$''
+  \end{itemize}
+
+  the statements can be written symbolically as
+
+  \begin{itemize}
+  \item $ p \land q \to r$:  ``If 2 is a factor of $n$ and 3 is a factor of $n$, then 6 is a factor of $n$.''
+  \item $ {\sim}p \lor {\sim}q \lor r$:  ``2 is not a factor of $n$ or 3 is not a factor of $n$ or 6 is a factor of $n$.''
+  \end{itemize}
+
+  The first statement is equivalent to second:
+
+  \begin{align*}
+    p \land q \to r
+    &\equiv {\sim}(p \land q) \lor r \tag{If-then as or} \\
+    &\equiv ({\sim}p \lor {\sim}q) \lor r \tag{De Morgan} \\
+    &\equiv {\sim}p \lor {\sim}q \lor r \tag{Associative}
+  \end{align*}
+
+  Also shown by the truth table
+
+    \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c c | c c }
+      $p$ & $q$ & $r$ & $p \land q \to r$ & ${\sim}p \lor {\sim}q \lor r$ \\ \hline
+      T & T & T & T & T \\
+      T & T & F & F & F \\
+      T & F & T & T & T \\
+      T & F & F & T & T \\
+      F & T & T & T & T \\
+      F & T & F & T & T \\
+      F & F & T & T & T \\
+      F & F & F & T & T \\
+    \end{tabular}
+  \end{table}
+
+  The statements $p \land q \to r$ and ${\sim}p \lor {\sim}q \lor r$ are logically equivalent
+  because they have the same truth values for all values of $p$, $q$, and $r$.
+
+
+\item[\textbf{19.}]
+  True or false?
+  The negation of ``If Sue is Luiz's mother, then Ali is his cousin''
+  is ``If Sue is Luiz's mother, then Ali is not his cousin.''
+
+  False.
+
+  The negation of ``If Sue is Luiz's mother, then Ali is his cousin'' (\( p \to q \)),
+  is ``It is not the case that if Sue is Luiz's mother, then Ali is his cousin'' (\( {\sim}(p \to q) \))
+  or ``Sue is Luiz's mother and Ali is not his cousin'' (\( p \land {\sim}q \)).
+
+  % Since \( p \to q \) is always true except when $p$ is true and $q$ is false,
+  % \( {\sim}(p \to q) \) is always false except when $p$ is true and $q$ is false.
+
+  In contrast, the second statement, ``If Sue is Luiz's mother, then Ali is not his cousin'' (\( p \to {\sim}q \)).
+  % , is always true except when $p$ is true and $q$ is true.
+
+  When $p$ is false, for example, the negation is false but the second statement is always true.
+
+
+\item[\textbf{20.}]
+  Write negations for each of the following statements.
+  (Assume that all variables represent fixed quantities or entities, as appropriate.)
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item If $P$ is a square, then $P$ is a rectangle.
+
+    $P$ is a square and $P$ is not a rectangle.
+
+  \item If today is New Year's Eve, then tomorrow is January.
+
+    Today is New Year's Eve and tomorrow is not January.
+
+  \item If the decimal representation of $r$ is terminating, then $r$ is rational.
+
+    The decimal representation of $r$ is terminating and $r$ is not rational.
+
+  \item If $n$ is prime, then $n$ is odd or $n$ is 2.
+
+    $n$ is prime and it is not the case that $n$ is odd or $n$ is 2.
+
+    Or:  $n$ is prime and $n$ is not odd and $n$ is not 2.
+
+  \item If $x$ is nonnegative, then $x$ is positive or $x$ is 0.
+
+    $x$ is nonnegative and it is not the case that $x$ is positive or $x$ is 0.
+
+    Or:  $x$ is nonnegative and $x$ is not positive and $x$ is not 0.
+
+  \item If Tom is Ann's father, then Jim is her uncle and Sue is her aunt.
+
+    Tom is Ann's father and it is not the case that Jim is her uncle and Sue is her aunt.
+
+    Or:  Tom is Ann's father and either Jim is not her uncle or Sue is not her aunt.
+
+  \item If $n$ is divisible by 6, then $n$ is divisible by 2 and $n$ is divisible by 3.
+
+    $n$ is divisible by 6 and it is not the case that $n$ is divisible by 2 and $n$ is divisible by 3.
+
+    Or:  $n$ is divisible by 6 and either $n$ is not divisible by 2 or $n$ is not divisible by 3.
+  \end{enumerate}
+
+
+\item[\textbf{22.}]
+  Write contrapositives for the statements of exercise 20.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item If $P$ is a square, then $P$ is a rectangle.
+
+    If $P$ is not a rectangle, then $P$ is not a square.
+
+  \item If today is New Year's Eve, then tomorrow is January.
+
+    If tomorrow is not January, then today is not New Year's Eve.
+
+  \item If the decimal representation of $r$ is terminating, then $r$ is rational.
+
+    If $r$ is not rational, then the decimal representation of $r$ is not terminating.
+
+  \item If $n$ is prime, then $n$ is odd or $n$ is 2.
+
+    If it is not the case that $n$ is odd or $n$ is 2, then $n$ is not prime.
+
+    Or:  If $n$ is not odd and $n$ is not 2, then $n$ is not prime.
+
+  \item If $x$ is nonnegative, then $x$ is positive or $x$ is 0.
+
+    If it is not the case that $x$ is positive or $x$ is 0, then $x$ is not nonnegative.
+
+    Or: If $x$ is not positive and $x$ is not 0, then $x$ is not nonnegative.
+
+  \item If Tom is Ann's father, then Jim is her uncle and Sue is her aunt.
+
+    If it is not the case that Jim is her uncle and Sue is her aunt,
+    then Tom is not Ann's father.
+
+    If either Jim is not her uncle or Sue is not her aunt,
+    then Tom is not Ann's father.
+
+  \item If $n$ is divisible by 6, then $n$ is divisible by 2 and $n$ is divisible by 3.
+
+    If it is not the case that $n$ is divisible by 2 and $n$ is divisible by 3,
+    then $n$ is not divisible by 6.
+
+    Or:  If either $n$ is not divisible by 2 or $n$ is not divisible by 3,
+    then $n$ is not divisible by 6.
+  \end{enumerate}
+
+
+\item[\textbf{24.}]
+  Use truth tables to establish the truth of each statement in 24--27.
+
+  A conditional statement is not logically equivalent to its converse.
+
+  True.
+  The conditional statement is not logically equivalent to its converse when $p$ is true and $q$ is false and when $p$ is false and $q$ is true.
+
+  \begin{table}[h!]
+    \centering
+    \begin{tabular}{c c | c c }
+      $p$ & $q$ & $p \to q$ & $q \to p$\\ \hline
+      T & T & T & T \\
+      T & F & F & T \\
+      F & T & T & F \\
+      F & F & T & T \\
+    \end{tabular}
+  \end{table}
+
+
+\item[\textbf{35.}]
+  Rewrite the statements in 34 and 35 in if-then form in two ways, one of which is the contrapositive of the other.
+  Use the formal definition of ``only if.''
+
+  Sam will be allowed on Signe's racing boat only if he is an expert sailor.
+
+  Using ``$p$ only if $q$'' meaning ``if not $q$ then not $p$'':
+  If Sam is not an expert sailor, then Sam will not be allowed on Signe's racing boat.
+
+  Using the equivalent ``if $p$ then $q$'':
+  If Sam is allowed on Signe's racing boat, then Sam is be an expert sailor.
+
+
+\item[\textbf{36.}]
+  Taking the long view on your education,
+  you go to the Prestige Corporation and ask what you should do in college to be hired when you graduate.
+  The personnel director replies that you will be hired \emph{only if} you major in mathematics or computer science, get a B average or better, and take accounting.
+  You do, in fact, become a math major, get a B+ average, and take accounting.
+  You return to Prestige Corporation, make a formal application, and are turned down.
+  Did the personnel director lie to you?
+
+  Technically, no.
+
+  The statement, ``you will be hired \emph{only if} you major in \ldots'' ($p$ only if $q$) describes the case where ``if you are hired, then you will have majored in \ldots '' (if $p$ then $q$).
+
+  It does not describe the converse, ``if you major in mathematics or computer science, get a B average or better, and take accounting, then you will be hired'' (if $q$ then $p$).
+
+  The claim would only be false if I had been hired without meeting the requirements.
+
+
+\item[\textbf{44.}]
+  Note that ``a sufficient condition for $s$ is $r$'' means $r$ is a sufficient condition for $s$
+  and ``a necessary condition for $s$ is $r$'' means $r$ is a necessary condition for $s$.
+  Rewrite the statements in 44 and 45 in if-then form.
+
+  A necessary condition for this computer program to be correct is that it not produce error messages during translation.
+
+  \begin{enumerate}
+  \item Rewrite as ``r is a necessary condition for $s$'':
+    This computer program not producing error messages during translation is a necessary condition for it to be correct.
+
+  \item Rewrite as ``if not $r$ then not $s$'':
+    If this computer program produces error messages during translation, then it is not correct.
+  \end{enumerate}
+
+
+\item[\textbf{46.}]
+  ``If compound $X$ is boiling, then its temperature must be at least $150^\circ$ C.''
+  Assuming that this statement is true, which of the following must also be true?
+
+  The statement has the form $p \to q$, where
+  \begin{itemize}
+  \item $p$:  ``compound $X$ is boiling''
+  \item $q$:  ``compound $X$'s temperature is at least $150^\circ$ C''
+  \end{itemize}
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item If the temperature of compound $X$ is at least $150^\circ$ C, then compound $X$ is boiling.
+
+    Not true.
+
+    \( q \to p \) is the converse of \( p \to q \).
+    A statement is not logically equivalent to its converse.
+
+  \item If the temperature of compound $X$ is less than $150^\circ$ C, then compound $X$ is not boiling.
+
+    True.
+
+    \( {\sim}q \to {\sim}p \) is the contrapositive of \( p \to q \).
+    A statement is logically equivalent to its contrapositive.
+
+  \item Compound $X$ will boil only if its temperature is at least $150^\circ$ C.
+
+    True.
+
+    The ``p only if q'' form is equivalent to \( {\sim}q \to {\sim}p \) and \( p \to q \).
+    The statements are equivalent.
+
+  \item If compound $X$ is not boiling, then its temperature is less than $150^\circ$ C.
+
+    Not true.
+
+    \( {\sim}p \to {\sim}q \) is the inverse of \( p \to q \).
+    A statement is not equivalent to its inverse.
+
+  \item A necessary condition for compound $X$ to boil is that its temperature be at least $150^\circ$ C.
+
+    True.
+
+    If $q$ is a necessary condition for $p$, then \( {\sim}q \to {\sim}p \) or \( p \to q \),
+
+  \item A sufficient condition for compound $X$ to boil is that its temperature be at least $150^\circ$ C.
+
+    Not true.
+
+    If $q$ is a sufficient condition for $p$, then \( q \to p \), which is the converse of \( p \to q \).
+    A statement is not equivalent to its converse.
+  \end{enumerate}
+
+
+
+\item[\textbf{47.}]
+  In 47--50 (a) use the logical equivalences $p \to q \equiv {\sim}p \lor q$
+  and $p \leftrightarrow q \equiv ({\sim}p \lor q) \land ({\sim}q \lor p)$
+  to rewrite the given statement forms without using the symbol $\to$ or $\leftrightarrow$,
+  and (b) use the logical equivalence $p \lor q \equiv {\sim}({\sim}p \land {\sim}q)$
+  to rewrite each statement form using only $\land$ and $\sim$.
+
+  \( p \land {\sim}q \to r \)
+
+  \begin{enumerate}
+  \item
+    \begin{align*}
+      p \land {\sim}q \to r
+      &\equiv {\sim}( p \land {\sim}q ) \lor r \tag{If-then as or} \\
+      &\equiv ({\sim}p \lor {\sim}{\sim}q) \lor r \tag{De Morgan} \\
+      &\equiv ({\sim}p \lor q) \lor r \tag{Double negation} \\
+      &\equiv {\sim}p \lor q \lor r \tag{Associative}
+    \end{align*}
+  \item
+    \begin{align*}
+      p \land {\sim}q \to r
+      &\equiv {\sim}( p \land {\sim}q ) \lor r \tag{If-then as or} \\
+      &\equiv {\sim}({\sim}{\sim}(p \land {\sim}q) \land {\sim}r) \tag{De Morgan} \\
+      &\equiv {\sim}((p \land {\sim}q) \land {\sim}r) \tag{Double negation} \\
+      &\equiv {\sim}(p \land {\sim}q \land {\sim}r) \tag{Associative}
+    \end{align*}
+  \end{enumerate}
+  
+\item[\textbf{51.}]
+  Given any statement form, is it possible to find a logically equivalent form that uses only $\sim$ and $\land$?
+  Justify your answer.
+
+  It seems so,
+  since any statement with $\to$ or $\leftrightarrow$ can be rewritten with $\sim$ and $\lor$,
+  and any statement with $\lor$ can in turn be rewritten with $\land$.
+  For example
+
+  \begin{align*}
+    p \to q &\equiv {\sim}p \lor q \\
+          &\equiv {\sim}({\sim}{\sim}p \land {\sim}q) \\
+          &\equiv {\sim}(p \land {\sim}q)
+  \end{align*}
+
+\end{enumerate}
+
+
+
+% \begin{enumerate}[start=1,label={\bfseries \arabic*}]
+% \item \textbf{Chapter 1.2, Problem 3}
+
+%   \begin{enumerate}[label=\alph*.]
+%   \item Is \( 4 = \{ 4 \} \)?
+%   \item How many elements are in the set \( \{ 3, 4, 3, 5 \} \)?
+%   \item How many elements are in the set \( 1, \{1\}, \{1, \{1\}\} \)?
+%   \end{enumerate}
+
+% \item This problem contains an equation in display mode. The definition of the Riemann Integral is
+
+%     \[ \int_a^bf(x)dx=\lim_{||P||\rightarrow 0}\sum_{k=1}^nf(x_k^*)\Delta x_k\]
+
+%     Alternatively you can use $f(x)$ to write an equation in the middle of a sentence.
+
+%     \item This is a problem that contains a table. I can reference Table \ref{tab:my_label} here.
+
+
+% \begin{table}[h]
+%     \centering
+%     \begin{tabular}{|c|c|} \hline
+%          Column 1& Column 2\\ \hline \hline
+%          1& 2\\ \hline
+%          3& 4\\ \hline
+%     \end{tabular}
+%     \caption{This is a caption}
+%     \label{tab:my_label}
+% \end{table}
+
+%      \item This is a problem about matrices.
+
+%        \[ \begin{bmatrix}
+%         0 && 1\\
+%         1 && 0
+%     \end{bmatrix}\]
+
+%      \item This is a problem that contains an image.
+
+% % \begin{figure}[h]
+% %     \centering
+% %     \includegraphics[width=0.5\linewidth]{Parabola.png}
+
+
+% % \end{figure}
+% \newpage
+%      \item This problem contains aligned equations. For $f(x)=x^2$,
+
+%      \begin{align*}
+%          f'(x)&=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}\\
+%          &= \lim_{h\to 0}\frac{(x+h)^2-x^2}{h}\\
+%          &= \lim_{h\to 0}\frac{2xh+h^2}{h}\\
+%          &= \lim_{h\to 0}2x+h\\
+%          &=2x
+%      \end{align*}
+
+
+% \newpage  %This creates a newpage
+
+
+% \item This \textbf{question} has \textit{multiple} parts
+% \begin{enumerate}
+%     \item This is part a
+%     \item This is part b
+% \end{enumerate}
+
+% \end{enumerate}
+
+\end{document}
