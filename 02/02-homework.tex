@@ -1,0 +1,1250 @@
+\documentclass[12pt,fleqn]{article}
+
+\usepackage{graphicx}			% Use this package to include images
+\usepackage{amsmath}			% A library of many standard math expressions
+\usepackage[margin=1in]{geometry}% Sets 1in margins.
+\usepackage{fancyhdr}			% Creates headers and footers
+\usepackage{enumerate}          %These two package give custom labels to a list
+\usepackage[shortlabels]{enumitem}
+\usepackage{amssymb}
+\usepackage[]{gitinfo2}
+\usepackage{amsthm}
+\theoremstyle{definition}
+\setlength{\mathindent}{2em}
+\newtheorem*{solution}{Solution}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{circuitikz}
+% The first option gives you the distinctive-shape gates that Epp uses (the
+% D-shaped AND, the curved-back OR) rather than the IEC rectangles. The second
+% makes the node's coordinate refer to the middle of the gate body, which makes
+% hand-placing gates much easier to reason about.
+\ctikzset{logic ports=american, logic ports origin=center}
+
+% Creates the header and footer. You can adjust the look and feel of these here.
+\pagestyle{fancy}
+\fancyhead[l]{Robert Hamrick}
+\fancyhead[c]{Math 195 Module 2 Homework}
+\fancyhead[r]{September 8, 2026}
+\fancyfoot[c]{\thepage}
+\fancyfoot[r]{\texttt{\gitAbbrevHash\gitDirty}}
+\renewcommand{\headrulewidth}{0.2pt} %Creates a horizontal line underneath the header
+\setlength{\headheight}{15pt} %Sets enough space for the header
+% \usepackage{centernot}  % for negating relations
+\usepackage[table]{xcolor} % Required for table coloring
+\usepackage{tikz}
+\usetikzlibrary{positioning, calc}
+
+% https://tex.stackexchange.com/questions/38168/best-pattern-for-adding-commentary-in-align-environment
+\newcommand{\mathcomment}[1]{%
+  \text{\phantom{(#1)}} \tag{#1}
+}
+\newcommand{\R}{\ensuremath{\mathbb{R}}}
+% \date{September 1, 2026}
+
+% from kaobook
+\renewcommand{\labelitemi}{\footnotesize$\blacktriangleright$} % Use a black triangle for the first level of \item's
+\renewcommand{\labelitemii}{\textbullet} % Use a bullet for the second level of \item's
+% \RequirePackage[inline]{enumitem} % Used to customise lists (in particular, we don't want to put whitespace between items)
+\setlist[itemize]{noitemsep}
+% \setlist[enumerate]{noitemsep}
+% \setlist[description]{noitemsep}
+
+
+
+\begin{document}
+
+\section*{Chapter 2.3}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}]
+  Use modus ponens or modus tollens to fill in the blanks in the arguments of 1–5 so as to produce valid inferences.
+
+  If $\sqrt{2}$ is rational,
+  then $\sqrt{2} = a/b$ for some integers $a$ and $b$. \\
+  It is not true that $\sqrt{2} = a/b$ for some integers $a$ and $b$ \\
+  $\therefore$ \underline{$\sqrt{2}$ is not rational.}
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``$\sqrt{2}$ is rational''
+    \item $q$ is ``$\sqrt{2} = a/b$ for some integers $a$ and $b$''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      ~ & p \to q \\
+      ~ & {\sim}q \\
+      \therefore{} & {\sim}p
+    \end{align*}
+    which is modus tollens.
+  \end{solution}
+
+
+\item[\textbf{4.}]
+  If this graph can be colored with three colors,
+  then it can be colored with four colors. \\
+  This graph cannot be colored with four colors. \\
+  $\therefore$ \underline{This graph cannot be colored with three colors.}
+
+  \begin{solution}
+  If
+  \begin{itemize}
+  \item $p$ is ``this graph can be colored with three colors''
+  \item $q$ is ``it can be colored with four colors''
+  \end{itemize}
+  then the argument has the form
+  \begin{align*}
+    & p \to q \\
+    & {\sim}q \\
+    \therefore{} & {\sim}p
+  \end{align*}
+  which is modus tollens.
+  \end{solution}
+
+
+\item[\textbf{5.}]
+  If they were unsure of the address,
+  then they would have telephoned. \\
+  \underline{They did not telephone.} \\
+  $\therefore$ They were sure of the address.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``they were unsure of the address''
+    \item $q$ is ``they telephoned''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      & p \to q \\
+      & {\sim}q \\
+      \therefore{} & {\sim}p
+    \end{align*}
+    which is modus tollens.
+  \end{solution}
+
+
+\item[\textbf{6.}]
+  Use truth tables to determine whether the argument forms in 6–11 are valid.
+  Indicate which columns represent the premises and which represent the conclusion,
+  and include a sentence explaining how the truth table supports your answer.
+  Your explanation should show that you understand what it means for a form of argument to be valid or invalid.
+  \begin{align*}
+    & p \to q \\
+    & q \to p \\
+    \therefore{} & p \lor q
+  \end{align*}
+
+  \begin{solution}
+
+    Truth table:
+    \begin{center}
+      \begin{tabular}{c c | c c | c}
+        \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+        $p$ & $q$ & $p \to q$ & $q \to p$ & $p \lor q$ \\ \hline
+        \rowcolor{gray!20} T & T & T & T & T \\
+        T & F & F & T & \\
+        F & T & T & F & \\
+        \rowcolor{gray!20} F & F & T & T & F \\
+      \end{tabular}
+    \end{center}
+
+    The argument is invalid because the critical row where $p$ is false and $q$ is false has true premises but a false conclusion.
+  \end{solution}
+
+
+\item[\textbf{9.}]
+  \begin{align*}
+    & p \land q \to {\sim}r \\
+    & p \lor {\sim}q \\
+    & {\sim}q \to p \\
+    \therefore{} & {\sim}r
+  \end{align*}
+
+  \begin{solution}
+    Truth table:
+    \begin{center}
+      \begin{tabular}{c c c | c c c | c}
+        \multicolumn{3}{c}{} & \multicolumn{3}{c}{\textbf{premises}} & \textbf{conclusion} \\
+        $p$ & $q$ & $r$ & $p \land q \to {\sim}r$ & $p \lor {\sim}q$ & ${\sim}q \to p$ & ${\sim}r$ \\ \hline
+        T & T & T & F & T & T & \\
+        \rowcolor{gray!20} T & T & F & T & T & T & T \\
+        \rowcolor{gray!20} T & F & T & T & T & T & F \\
+        \rowcolor{gray!20} T & F & F & T & T & T & T \\
+        F & T & T & T & F & T & \\
+        F & T & F & T & F & T & \\
+        F & F & T & T & T & F & \\
+        F & F & F & T & T & F & \\
+      \end{tabular}
+    \end{center}
+
+    The argument is invalid because the critical row where $p$ is true, $q$ is false, and $r$ is true premises but a false conclusion.
+  \end{solution}
+
+
+\item[\textbf{12.}]
+  Use truth tables to show that the following forms of argument are invalid.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item
+    \begin{align*}
+      & p \to q \\
+      & q \\
+      \therefore{} & p
+    \end{align*}
+
+    \begin{solution}
+
+      This is the converse error.
+
+      \begin{center}
+        \begin{tabular}{c c | c c | c}
+          \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+          $p$ & $q$ & $p \to q$ & $q$ & $p$ \\ \hline
+          \rowcolor{gray!20} T & T & T & T & T \\
+          T & F & F & F & \\
+          \rowcolor{gray!20} F & T & T & T & F \\
+          F & F & T & F & \\
+        \end{tabular}
+      \end{center}
+
+      The argument is invalid because the critical row where $p$ is false and $q$ is true has true premises but a false conclusion.
+    \end{solution}
+
+  \item
+    \begin{align*}
+      & p \to q \\
+      & {\sim}p \\
+      \therefore{} & {\sim}q
+    \end{align*}
+
+    \begin{solution}
+      This is the inverse error.
+
+      \begin{center}
+        \begin{tabular}{c c | c c | c}
+          \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+          $p$ & $q$ & $p \to q$ & ${\sim}p$ & ${\sim}q$ \\ \hline
+          T & T & T & F & \\
+          T & F & F & F & \\
+          \rowcolor{gray!20} F & T & T & T & F \\
+          \rowcolor{gray!20} F & F & T & T & T \\
+        \end{tabular}
+      \end{center}
+
+      The argument is invalid because the critical row where $p$ is false and $q$ is true has true premises but a false conclusion.
+    \end{solution}
+  \end{enumerate}
+
+
+\item[\textbf{14.}]
+  Use truth tables to show that the argument forms referred to in 13–21 are valid.
+  Indicate which columns represent the premises and which represent the conclusion,
+  and include a sentence explaining how the truth table supports your answer.
+  Your explanation should show that you understand what it means for a form of argument to be valid.
+
+  The following is from example 2.3.3(a):
+  \begin{align*}
+    & p \\
+    \therefore{} & p \lor q
+  \end{align*}
+
+  \begin{solution}
+    Truth table:
+
+    \begin{center}
+      \begin{tabular}{c c | c | c}
+        \multicolumn{2}{c}{} & \textbf{premise} & \textbf{conclusion} \\
+        $p$ & $q$ & $p$ & $p \lor q$ \\ \hline
+        \rowcolor{gray!20} T & T & T & T \\
+        \rowcolor{gray!20} T & F & T & T \\
+        F & T & F & \\
+        F & F & F & \\
+      \end{tabular}
+    \end{center}
+
+    The argument form $p \therefore{} p \lor q$ is called generalization.
+
+    The argument is valid because there are rows no where the premise $p$ is true and the conclusion $p \lor q$ is false.
+  \end{solution}
+
+
+\item[\textbf{22.}]
+  Use symbols to write the logical form of each argument in 22 and 23,
+  and then use a truth table to test the argument for validity.
+  Indicate which columns represent the premises and which represent the conclusion,
+  and include a few words of explanation showing that you understand the meaning of validity.
+
+  If Tom is not on team A, then Hua is on team B. \\
+  If Hua is not on team B, then Tom is on team A. \\
+  $\therefore$ Tom is not on team A or Hua is not on team B.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``Tom is on team A''
+    \item $q$ is ``Hua is on team B''
+    \end{itemize}
+    then the form of the argument is
+    \begin{align*}
+      & {\sim}p \to q \\
+      & {\sim}q \to p \\
+      \therefore{}& {\sim}p \lor {\sim}q
+    \end{align*}
+    which has the truth table
+    \begin{center}
+      \begin{tabular}{c c | c c | c}
+        \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+        $p$ & $q$ & ${\sim}p \to q$ & ${\sim}q \to p$ & ${\sim}p \lor {\sim}q$ \\ \hline
+        \rowcolor{gray!20} T & T & T & T & F \\
+        \rowcolor{gray!20} T & F & T & T & T \\
+        \rowcolor{gray!20} F & T & T & T & T \\
+        F & F & F & F & \\
+      \end{tabular}
+    \end{center}
+
+    The argument is invalid because the critical row where $p$ is true and $q$ is true has true premises but has a false conclusion.
+  \end{solution}
+
+
+\item[\textbf{25.}]
+  Some of the arguments in 24–32 are valid, whereas others exhibit the converse or the inverse error.
+  Use symbols to write the logical form of each argument.
+  If the argument is valid, identify the rule of inference that guarantees its validity.
+  Otherwise, state whether the converse or the inverse error is made.
+
+  % This real number is rational or it is irrational. \\
+  % This real number is not rational. \\
+  % $\therefore$ This real number is irrational.
+
+  % If $p$ is ``this real number is not rational,''
+  % ${\sim}p$ is ``This number is rational,''
+  % and $q$ is ``this number is irrational'':
+
+  % \begin{align*}
+  %   & {\sim}p \lor q \equiv p \to q \tag{If-then as or} \\
+  %   & p \tag{minor premise} \\
+  %   \therefore{} & q \tag{modus ponens}
+  % \end{align*}
+
+  % The argument is valid by modus ponens.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``this real number is rational''
+    \item $q$ is ``this real number is irrational''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      & p \lor q \\
+      & {\sim}p \\
+      \therefore{} & q
+    \end{align*}
+
+    The argument form $p \lor q,  {\sim}p, \therefore{} q$ is called elimination.
+    Arguments by elimination are valid.
+  \end{solution}
+
+
+\item[\textbf{27.}]
+  If this number is larger than 2, then its square is larger than 4. \\
+  This number is not larger than 2. \\
+  $\therefore$ The square of this number is not larger than 4.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``this number is larger than 2''
+    \item  $q$ is ``the square of this number is larger than 4''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      & p \to q \\
+      & {\sim}p \\
+      \therefore{} & {\sim}q
+    \end{align*}
+
+    The argument form $p \to q, {\sim}p, \therefore{} {\sim}q$ makes the inverse error.
+    Arguments that make the inverse error are invalid.
+  \end{solution}
+
+
+\item[\textbf{30.}]
+  If this computer program is correct,
+  then it produces the correct output when run with the test data my teacher gave me. \\
+  This computer program produces the correct output when run with the test data my teacher gave me. \\
+  $\therefore$ This computer program is correct.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``this computer program is correct''
+    \item $q$ is ``this computer program produces the correct output when run with the test data my teacher gave me''
+    \end{itemize}
+    the argument has the form
+    \begin{align*}
+      & p \to q \\
+      & q \\
+      \therefore{} & p
+    \end{align*}
+
+    The argument form $p \to q, q, \therefore{} p$ makes the converse error.
+    Arguments that make the converse error are invalid.
+    % Dijkstra: Program testing can be used to show the presence of bugs, but never to show their absence!
+  \end{solution}
+
+
+\item[\textbf{38.}]
+  You are visiting the island described in Example 2.3.14 and have the following encounters with natives.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item
+    Two natives $A$ and $B$ address you as follows:
+
+    $A$ says: Both of us are knights. \\
+    $B$ says: $A$ is a knave. \\
+    What are $A$ and $B$?
+
+    \begin{solution}
+      $A$ is a knave, which makes ``Both of us are knights'' false.
+      $B$ is a knight, which makes ``$A$ is a knave'' true.
+
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose $A$ is a knight.
+                             & supposition \\
+          If $A$ is a knight, their statement is true.
+                             & definition of knight \\
+          What $A$ says is true: both $A$ and $B$ are knights.
+                             & modus ponens \\
+          $B$ is a knight
+                             & specialization \\
+          If $B$ is a knight, the statement is true.
+                             & definition of knight \\
+          What $B$ says is true: $A$ is a knave.
+                             & modus ponens \\
+          Contradiction: $A$ is a knight and $A$ is a knave.
+                             & no one can be both \\
+          Supposition is false: $A$ is not a knight.
+                             & contradiction rule \\
+          $A$ is a knave.
+                             & elimination: there are only knights and knaves \\
+          If $B$ is a knave, their statement is false.
+                             & definition of knave \\
+          $B$ is not a knave.
+                             & modus tollens (since $B$'s statement is true) \\
+          $B$ is a knight
+                             & elimination \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
+
+ \item
+    Another two natives $C$ and $D$ approach you but only $C$ speaks.
+
+    $C$ says: Both of us are knaves. \\
+    What are $C$ and $D$?
+
+    \begin{solution}
+      $C$ is a knave so the statement ``both of us are knaves'' is false.
+      While $D$ says nothing, it can be deduced that $D$ is a knight.
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose $C$ is a knight.
+                             & supposition \\
+          If $C$ is a knight, what $C$ says is true.
+                             & definition of knight \\
+          What $C$ says is true: $C$ is a knave and $D$ is a knave.
+                             & modus ponens \\
+          $C$ is a knave.
+                             & specialization \\
+          Contradiction: $C$ is a knight and $C$ is a knave.
+                             & no one can be both \\
+          Supposition is false: $C$ is not a knight.
+                             & contradiction rule \\
+          $C$ is a knave.
+                             & elimination: everyone is a knight or a knave. \\
+          If $C$ is a knave, what $C$ says is false.
+                             & definition of knave \\
+          What $C$ says is false: it is not the case that $C$ is a knave and $D$ is a knave.
+                             & modus ponens \\
+          Either $C$ is not a knave or $D$ is not a knave.
+                             & De Morgan's \\
+          $D$ is not a knave.
+                             & elimination, since $C$ is a knave \\
+          $D$ is a knight.
+                             & elimination: everyone is either a knight or a knave. \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
+
+  \item
+    You then encounter natives $E$ and $F$.
+
+    $E$ says: $F$ is a knave. \\
+    $F$ says: $E$ is a knave. \\
+    How many knaves are there?
+
+    \begin{solution}
+      There is one knave.
+      If $E$ is a knight, then ``$F$ is a knave'' is true.
+      Since $F$ is a knave, then ``$E$ is a knave'' is false.
+      That is, ``$E$ is a knight.''
+
+      On the other hand, if $F$ is a knight, then ``$E$ is a knave'' is true.
+      Since $E$ is a knave, then ``$F$ is a knave is false.
+      That is, ``$F$ is a knight.''
+
+      The form of the first argument:
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose $E$ is a knight.
+                             & supposition \\
+          If $E$ is a knight, then what $E$ says is true.
+                             & definition of knight \\
+          $F$ is a knave.
+                             & modus ponens \\
+          If $F$ is a knave, then what $F$ says is false.
+                             & definition of knave. \\
+          $E$ is not a knave.
+                             & modus ponens \\
+          $E$ is a knight.
+                             & elimination: everyone is either a knight or a knave \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
+
+  \item
+    Finally, you meet a group of six natives, $U, V, W, X, Y, Z$, who speak to you to as follows:
+
+    $U$ says: None of us is a knight. \\
+    $V$ says: At least three of us are knights. \\
+    $W$ says: At most three of us are knights. \\
+    $X$ says: Exactly five of us are knights. \\
+    $Y$ says: Exactly two of us are knights. \\
+    $Z$ says: Exactly one of us is a knight. \\
+    Which are knights and which are knaves?
+
+    $W$ and $Y$ are knights and the rest are knaves.
+
+    \textbf{Solution:}
+    Suppose $U$ is a knight. \\
+    What $U$ says is true:  none of us is a knight.  That is, $U$ is not a knight and $V$ is not a knight and $W$ is not a knight and $X$ is not a knight and $Y$ is not a knight and $Z$ is not a knight. \\
+    Contradiction: $U$ is a knight and $U$ is not a knight. \\
+    The supposition is false. \\
+    $U$ is not a knight. \\
+    $U$ is a knave. \\
+    % What $U$ says is false: it is not the case that none of them is a knight. \\
+    % $U$ is a knight
+    % or $V$ is a knight
+    % or $W$ is a knight
+    % or $X$ is a knight
+    % or $Y$ is a knight
+    % or $Z$ is a knight. (De Morgan) \\
+
+    Suppose $X$ is a knight. \\
+    What $X$ says is true: exactly five of us are knights. (definition of kight) \\
+    ${V, W, X, Y, Z}$ are knights (since $U$ is a knave) \\
+    What ${V, W, X, Y, Z}$ say is true (definition of kight)  \\
+    % What $V$ says is true: ``at least three of us are knights.'' \\
+    What $W$ says is true: ``at most three of us are knights.'' \\
+    Contradiction: ``exactly five'' vs ``at most three'' \\
+    What $X$ says is false. \\
+    $X$ is not a knight. \\
+    $X$ is a knave.
+
+    Suppose $V$ is a knight. \\
+    What $V$ says is true:  at least three of us are knights. \\
+    There are either three knights or four knights (since there are at least two knaves) \\
+    What two of ${W, Y, Z}$ say is true: at most three of us are knights; exactly two of us are knights; exactly one of us is a knight \\
+    Contradiction:  ``at least three'' contradicts ``exactly two'' and ``exactly one'' \\
+    % At least two of ${W, Y, Z}$ 
+    What $V$ says is false. \\
+    $V$ is a knave.
+
+    Suppose $W$ is a knight. \\
+    One of ${Y, Z}$ are knights because if ``at most three'' is true then either ``exactly two'' or ``exactly one'' could be true. \\
+    But if ``exactly one'' is true, then ``at most three'' is also true. \\
+    $Z$ is a knave.
+
+    ${W, Y}$ are knights.
+
+
+  \end{enumerate}
+
+\end{enumerate}
+
+
+\section*{Chapter 2.4}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}]
+  Give the output signals for the circuits in 1--4 if the input signals are as indicated.
+
+  \begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{2.4.1-diag} % Do not include .png extension
+  \end{figure}
+
+  Input signals $P = 1$ and $Q = 1$.
+
+  \begin{solution}
+    $R = 1$
+
+    The circuit models the statement ``P or not Q''.
+
+    With input signals $P = 1$ and $Q = 1$, the statement evaluates to:
+    ``1 or not 1'' $\equiv$ ``1 or 0'' $\equiv$ ``1''.
+  \end{solution}
+
+\item[\textbf{5.}]
+  In 5–8, write an input/output table for the circuit in the referenced exercise.
+
+  Exercise 1.
+
+  \begin{solution}
+    $R$ is ``P or not Q'' evaluates to the following truth table.
+
+    \begin{center}
+      \begin{tabular}{c c | c}
+        \multicolumn{2}{c}{\textbf{input}} & \textbf{output} \\
+        $P$ & $Q$ & $R$ \\ \hline
+        1 & 1 & 1 \\
+        1 & 0 & 1 \\
+        0 & 1 & 0 \\
+        0 & 0 & 1 \\
+      \end{tabular}
+  \end{center}
+  \end{solution}
+
+\item[\textbf{9.}]
+  In 9–12, find the Boolean expression that corresponds to the circuit in the referenced exercise.
+
+  Exercise 1.
+
+  \begin{solution}
+    ``P or not Q'' is $P \lor {\sim}Q$.
+  \end{solution}
+
+
+\item[\textbf{15.}]
+  Construct circuits for the Boolean expressions in 13–17.
+
+  $P \lor ({\sim}P \land {\sim}Q)$
+
+  \begin{solution}
+    The following circuit diagram models $P \lor ({\sim}P \land {\sim}Q)$.
+
+    % \begin{center}
+    %   \begin{circuitikz}
+    %     % 1. Place the final OR gate (Stage 2)
+    %     \draw (6, 0.5) node[or port, label=above:\textbf{OR}] (myor) {};
+    %     % 2. Place the AND gate (Stage 1) aligned with the lower input of the OR gate
+    %     \draw (3.5, -0.5) node[and port, label=above:\textbf{AND}] (myand) {};
+    %     % 3. Place the NOT gates spread out vertically to prevent overlap
+    %     \draw (0.5, 0.2) node[not port, label=above:\textbf{NOT}] (notP) {};
+    %     \draw (0.5,-1.2) node[not port, label=above:\textbf{NOT}] (notQ) {};
+
+    %     % Connect NOT outputs to the AND gate
+    %     \draw (notP.out) --++(0.3,0) |- (myand.in 1);
+    %     \draw (notQ.out) --++(0.3,0) |- (myand.in 2);
+    %     % Connect AND gate output to the lower input of the OR gate
+    %     \draw (myand.out) --++(0.3,0) |- (myor.in 2);
+    %     % Connect the primary 'P' input to both the top OR input and the upper NOT gate
+    %     \draw (notP.in) -- (-1, 0.2) node[left] {$P$};
+    %     \draw (-0.5, 0.2) node[circle, fill, inner sep=1pt] (branchP) {}
+    %     (branchP.center) -- (-0.5, 1.5) |- (myor.in 1);
+    %     % Connect the primary 'Q' input
+    %     \draw (notQ.in) node[left] {$Q$};
+
+    %     % --- LABELS ---
+    %     \node[right] at (myor.out) {$P \lor (\neg P \land \neg Q)$};
+    %   \end{circuitikz}
+    % \end{center}
+
+    \begin{circuitikz}
+      \node[not port, label={[font=\small]left:NOT}] (notP) at (0.5,-1.2) {};
+      \node[not port, label={[font=\small]left:NOT}] (notQ) at (0.5,-2.8) {};
+      \node[and port, label={[font=\small]left:AND}] (and1) at (3,-2)     {};
+      \node[or port, label={[font=\small]left:OR}]  (or1)  at (5.5,-0.5) {};
+
+      % P runs straight into the OR gate, with a tap dropping to the upper NOT
+      %
+      % The line \coordinate (tap) ... names a point sitting at $x = -2$ but at
+      % exactly the height of the OR gate's first input, so the $P$ wire is one
+      % unbroken horizontal run from the label to the gate with no jog in it.
+      \coordinate (tap) at (-2,0 |- or1.in 1);
+      \draw (-3,0 |- or1.in 1) node[left] {$P$} -- (or1.in 1);
+      % Drop straight down from tap to the NOT gate's input height and turns
+      % right.
+      \draw (tap) -- (tap |- notP.in 1) -- (notP.in 1);
+      % \fill puts the junction dot at the tap.
+      \fill (tap) circle[radius=1.5pt];
+
+      % Q goes straight into the lower NOT
+      \draw (-3,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+
+      % NOTs into the AND, AND into the OR
+      \draw (notP.out) -- ++(0.4,0) |- (and1.in 1);
+      \draw (notQ.out) -- ++(0.4,0) |- (and1.in 2);
+      \draw (and1.out) -- ++(0.4,0) |- (or1.in 2);
+
+      \draw (or1.out) -- ++(1,0) node[right] {$P \lor ({\sim}P \land {\sim}Q)$};
+    \end{circuitikz}
+
+    $P \lor ({\sim}P \land {\sim}Q)$ is equivalent to $P \lor {\sim}Q$:
+    \begin{align*}
+      P \lor ({\sim}P \land {\sim}Q)
+      &\equiv (P \lor {\sim}P) \land (P \lor {\sim}Q) \tag{distributive} \\
+      &\equiv \mathbf{t} \land (P \lor {\sim}Q) \tag{negative} \\
+      &\equiv P \lor {\sim}Q \tag{identity}
+    \end{align*}
+    which is a simpler circuit:
+
+    \begin{circuitikz}
+      \node[or port, label={[font=\small]left:OR}]  (or0)  at (5,0)    {};
+      \node[not port, label={[font=\small]left:NOT}] (notQ) at (2,-1.5) {};
+
+      \draw (-1,0 |- or0.in 1)  node[left] {$P$} -- (or0.in 1);
+      \draw (-1,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+
+      \draw (notQ.out) -- ++(0.4,0) |- (or0.in 2);
+
+      \draw (or0.out) -- ++(1,0) node[right] {$P \lor {\sim}Q$};
+    \end{circuitikz}
+  \end{solution}
+
+
+\item[\textbf{20.}]
+  For each of the tables in 18–21, construct
+  (a) a Boolean expression having the given table as its truth table and
+  (b) a circuit having the given table as its input/output table.
+
+  \begin{center}
+    \begin{tabular}{c c c | c}
+      $P$ & $Q$ & $R$ & $S$ \\ \hline
+      1 & 1 & 1 & 1 \\
+      1 & 1 & 0 & 0 \\
+      1 & 0 & 1 & 1 \\
+      1 & 0 & 0 & 0 \\
+      0 & 1 & 1 & 0 \\
+      0 & 1 & 0 & 0 \\
+      0 & 0 & 1 & 0 \\
+      0 & 0 & 0 & 1 \\
+    \end{tabular}
+  \end{center}
+
+  \begin{solution}
+    $S = 1$ when $P$ and $R = 1$ or when $P$, $Q$, and $R = 0$.
+    The boolean expression is
+    \begin{align*}
+      (P \land R) \lor ({\sim}P \land {\sim}Q \land {\sim}R)
+      % &\equiv (P \land R) \lor {\sim}(P \lor Q \lor R)
+    \end{align*}
+
+    The circuit diagram:
+    
+    \begin{circuitikz}[scale=0.85, transform shape]
+      % gates
+      \node[and port]                  (and1) at (2, 1.5) {};
+      \node[not port]                  (notP) at (0,-0.5) {};
+      \node[not port]                  (notQ) at (0,-2)   {};
+      \node[not port]                  (notR) at (0,-3.5) {};
+      \node[and port, number inputs=3] (and2) at (3,-2)   {};
+      \node[or port]                   (or1)  at (6, 0)   {};
+
+      % input lines, each running straight into its NOT gate
+      \draw (-4,0 |- notP.in 1) node[left] {$P$} -- (notP.in 1);
+      \draw (-4,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+      \draw (-4,0 |- notR.in 1) node[left] {$R$} -- (notR.in 1);
+
+      % risers taking P and R up to the top AND gate
+      \coordinate (tapP) at (-3,  0 |- notP.in 1);
+      \coordinate (tapR) at (-2.5,0 |- notR.in 1);
+      \draw (tapP) -- (tapP |- and1.in 1) -- (and1.in 1);
+      \draw (tapR) -- (tapR |- and1.in 2) -- (and1.in 2);
+      \fill (tapP) circle[radius=1.5pt];
+      \fill (tapR) circle[radius=1.5pt];
+
+      % the three NOT gates into the 3-input AND
+      \draw (notP.out) -- ++(0.4,0) |- (and2.in 1);
+      \draw (notQ.out) -- (and2.in 2);
+      \draw (notR.out) -- ++(0.4,0) |- (and2.in 3);
+
+      % both AND gates into the OR
+      \draw (and1.out) -- ++(0.4,0) |- (or1.in 1);
+      \draw (and2.out) -- ++(0.4,0) |- (or1.in 2);
+
+      \draw (or1.out) -- ++(1,0)
+      node[right] {$(P \land R) \lor ({\sim}P \land {\sim}Q \land {\sim}R)$};
+    \end{circuitikz}
+  \end{solution}
+
+
+\item[\textbf{22.}]
+  Design a circuit to take input signals $P$, $Q$, and $R$
+  and output a 1 if, and only if, $P$ and $Q$ have the same value
+  and $Q$ and $R$ have opposite values.
+
+  \begin{solution}
+    Input-output table for outputting a 1 if, and only if, $P$ and $Q$ have the same value
+    and $Q$ and $R$ have opposite values
+
+    \begin{center}
+      \begin{tabular}{c c c | c}
+        \multicolumn{3}{c}{\textbf{input}} & \textbf{output} \\
+        $P$ & $Q$ & $R$ & \\ \hline
+        1 & 1 & 1 & 0 \\
+        1 & 1 & 0 & 1 \\
+        1 & 0 & 1 & 0 \\
+        1 & 0 & 0 & 0 \\
+        0 & 1 & 1 & 0 \\
+        0 & 1 & 0 & 0 \\
+        0 & 0 & 1 & 1 \\
+        0 & 0 & 0 & 0 \\
+      \end{tabular}
+    \end{center}
+
+    Logical form: $(P \land Q \land {\sim}R) \lor ({\sim}P \land {\sim}Q \land R)$
+
+    \begin{circuitikz}[scale=0.85, transform shape]
+      % gates
+      \node[not port]                  (notP) at (0, 0)   {};
+      \node[not port]                  (notQ) at (0,-1.2) {};
+      \node[not port]                  (notR) at (0,-2.4) {};
+      \node[and port, number inputs=3] (and1) at (4, 1.8) {};
+      \node[and port, number inputs=3] (and2) at (4,-4)   {};
+      \node[or port]                   (or1)  at (7,-1.1) {};
+
+      % input lines, each running straight into its own NOT gate
+      \draw (-2.8,0 |- notP.in 1) node[left] {$P$} -- (notP.in 1);
+      \draw (-2.8,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+      \draw (-2.8,0 |- notR.in 1) node[left] {$R$} -- (notR.in 1);
+
+      % taps carrying the uncomplemented signals off to the AND gates
+      \coordinate (tapP) at (-2.2,0 |- notP.in 1);
+      \coordinate (tapQ) at (-1.8,0 |- notQ.in 1);
+      \coordinate (tapR) at (-1.4,0 |- notR.in 1);
+      \draw (tapP) -- (tapP |- and1.in 1) -- (and1.in 1);
+      \draw (tapQ) -- (tapQ |- and1.in 2) -- (and1.in 2);
+      \draw (tapR) -- (tapR |- and2.in 3) -- (and2.in 3);
+      \fill (tapP) circle[radius=1.5pt];
+      \fill (tapQ) circle[radius=1.5pt];
+      \fill (tapR) circle[radius=1.5pt];
+
+      % complemented signals
+      \draw (notR.out) -- ++(0.5,0) |- (and1.in 3);
+      \draw (notP.out) -- ++(1.1,0) |- (and2.in 1);
+      \draw (notQ.out) -- ++(1.7,0) |- (and2.in 2);
+
+      % the two AND gates into the OR
+      \draw (and1.out) -- ++(0.4,0) |- (or1.in 1);
+      \draw (and2.out) -- ++(0.4,0) |- (or1.in 2);
+
+      \draw (or1.out) -- ++(1,0)
+      node[right] {$(P \land Q \land {\sim}R) \lor ({\sim}P \land {\sim}Q \land R)$};
+    \end{circuitikz}
+
+    A simpler, equivalent logical form is $(P \leftrightarrow Q) \lor (Q \oplus R)$ (or $(P \leftrightarrow Q) \lor {\sim}(P \leftrightarrow Q)$),
+    but converting the expressions to use $\land, \lor, \sim$
+    and modeling the relations as circuits results in a more complicated diagram.
+  \end{solution}
+
+
+\item[\textbf{27.}]
+  Use the properties listed in Theorem 2.1.1
+  to show that each pair of circuits in 26--29 have the same input/output table.
+  (Find the Boolean expressions for the circuits
+  and show that they are logically equivalent when regarded as statement forms.)
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item
+    \begin{center}
+      \centering
+      \includegraphics[width=0.5\textwidth]{2.4.27a-diag} % Do not include .png extension
+    \end{center}
+  \item
+    \begin{center}
+      \centering
+      \includegraphics[width=0.5\textwidth]{2.4.27b-diag} % Do not include .png extension
+    \end{center}
+  \end{enumerate}
+
+  \begin{solution}
+    The boolean expressions for the two circuits:
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item ${\sim}P \land {\sim}({\sim}P \land Q)$
+    \item ${\sim}(P \lor Q)$
+    \end{enumerate}
+
+    The two expressions are equivalent:
+    \begin{align*}
+      {\sim}P \land {\sim}({\sim}P \land Q)
+      &\equiv {\sim}P \land (P \lor {\sim}Q) \tag{De Morgan} \\
+      &\equiv ({\sim}P \land P) \lor ({\sim}P \land {\sim}Q) \tag{distributive} \\
+      &\equiv \mathbf{c} \lor ({\sim}P \land {\sim}Q) \tag{negation} \\
+      &\equiv {\sim}P \land {\sim}Q \tag{identity} \\
+      &\equiv {\sim}(P \lor Q) \tag{De Morgan}
+    \end{align*}
+
+    The input-output table for ${\sim}P \land {\sim}({\sim}P \land Q)$:
+
+    \begin{center}
+      \begin{tabular}{c c | c c c | c}
+        \multicolumn{2}{c}{\textbf{input}} & \multicolumn{3}{c}{} & \textbf{output} \\
+        $P$ & $Q$ & ${\sim}P$ & ${\sim}P \land Q$ & ${\sim}({\sim}P \land Q)$ & ${\sim}P \land {\sim}({\sim}P \land Q)$ \\ \hline
+        1 & 1 & 0 & 0 & 1 & 0 \\
+        1 & 0 & 0 & 0 & 1 & 0 \\
+        0 & 1 & 1 & 1 & 0 & 0 \\
+        0 & 0 & 1 & 0 & 1 & 1 \\
+      \end{tabular}
+    \end{center}
+
+    The input-output table for ${\sim}(P \lor Q)$:
+
+    \begin{center}
+      \begin{tabular}{c c | c | c}
+        \multicolumn{2}{c}{\textbf{input}} & & \textbf{output} \\
+        $P$ & $Q$ & $P \lor Q$ & $~(P \lor Q)$ \\ \hline
+        1 & 1 & 1 & 0 \\
+        1 & 0 & 1 & 0 \\
+        0 & 1 & 1 & 0 \\
+        0 & 0 & 0 & 1 \\
+      \end{tabular}
+    \end{center}
+
+    The output column of both tables is identical.
+  \end{solution}
+
+
+\item[\textbf{33.}]
+
+    \begin{enumerate}[label={\bfseries \alph*.}]
+
+    \item Show that for the Sheffer stroke $|$, $P \land Q \equiv (P | Q) | (P | Q)$.
+
+      \begin{solution}
+        \begin{align*}
+          P \land Q
+          &\equiv (P | Q) | (P | Q) \\
+          &\equiv {\sim}( (P | Q) \land (P | Q) ) \tag{definition of $|$} \\
+          &\equiv {\sim}( {\sim}(P \land Q) \land {\sim}(P \land Q) ) \tag{definition of $|$} \\
+          &\equiv (P \land Q) \lor (P \land Q) \tag{De Morgan} \\
+          &\equiv P \land Q \tag{idempotent}
+        \end{align*}
+      \end{solution}
+
+
+    \item Use the results of Example 2.4.7 and part (a) above to write $P \land ({\sim}Q \lor R)$ using only Sheffer strokes.
+
+      Example 2.4.7 has
+
+      \begin{enumerate}
+      \item
+        \begin{align*}
+          {\sim}P
+          &\equiv {\sim}(P \land P) \tag{idempotency} \\
+          &\equiv P|P \tag{definition of $|$}
+        \end{align*}
+      \item
+        \begin{align*}
+          P \lor Q
+          &\equiv {\sim}({\sim}(P \lor Q) \tag{double negative} \\
+          &\equiv {\sim}({\sim}P \land {\sim}Q) \tag{De Morgan} \\
+          &\equiv {\sim} ( (P|P) \land (Q|Q) ) \tag{first part} \\
+          &\equiv (P|P) | (Q|Q) \tag{definition of $|$}
+        \end{align*}
+      \end{enumerate}
+
+      \begin{solution}
+        \begin{align*}
+          P \land ({\sim}Q \lor R)
+          &\equiv P \land ( ({\sim}Q|{\sim}Q) | (R|R) ) \tag{from 2.4.7} \\
+          &\equiv (P | ( ({\sim}Q|{\sim}Q) | (R|R) )) | (P | ( ({\sim}Q|{\sim}Q) | (R|R) ) ) \tag{from part (a)} \\
+        \end{align*}
+      \end{solution}
+
+    \end{enumerate}
+
+\item[\textbf{34.}]
+  Show that the following logical equivalences hold for the Peirce arrow $\downarrow$, where $P \downarrow Q \equiv {\sim}(P \lor Q)$.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item ${\sim}P \equiv P \downarrow P$
+    \begin{solution}
+      \begin{align*}
+        {\sim}P
+        &\equiv P \downarrow P \\
+        &\equiv {\sim}(P \lor P) \tag{definition of $\downarrow$} \\
+        &\equiv {\sim}P \tag{idempotent}
+      \end{align*}
+    \end{solution}
+
+  \item $P \lor Q \equiv (P \downarrow Q) \downarrow (P \downarrow Q)$
+    \begin{solution}
+      \begin{align*}
+        P \lor Q
+        &\equiv (P \downarrow Q) \downarrow (P \downarrow Q) \\
+        &\equiv {\sim}( (P \downarrow Q) \lor (P \downarrow Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv {\sim}( {\sim}(P \lor Q) \lor {\sim}(P \lor Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv (P \lor Q) \land (P \lor Q) \tag{De Morgan} \\
+        &\equiv P \lor (Q \land Q) \tag{distributive} \\
+        &\equiv P \lor Q \tag{idempotent}
+      \end{align*}
+    \end{solution}
+
+  \item $P \land Q \equiv (P \downarrow P) \downarrow (Q \downarrow Q)$
+    \begin{solution}
+      \begin{align*}
+        P \land Q
+        &\equiv (P \downarrow P) \downarrow (Q \downarrow Q) \\
+        &\equiv {\sim}( (P \downarrow P) \lor (Q \downarrow Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv {\sim}( {\sim}(P \lor P) \lor {\sim}(Q \lor Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv (P \lor P) \land (Q \lor Q) \tag{De Morgan} \\
+        &\equiv P \land Q \tag{idempotency}
+      \end{align*}
+    \end{solution}
+  \end{enumerate}
+
+\end{enumerate}
+
+
+\pagebreak
+\section*{Chapter 2.5}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+\item[\textbf{1.}]
+  Represent the decimal integers in 1--6 in binary notation.
+
+  $19$
+
+  \begin{solution}
+    \begin{align*}
+      19 &= 16 + 2 + 1 \\
+         &= 1 \cdot 2^4 + 0 \cdot 2^3 + 0 \cdot 2^2 + 1 \cdot 2^1 + 1 \cdot 2^0 \\
+         &= \boxed{ 10011_2 }
+    \end{align*}
+  \end{solution}
+
+\item[\textbf{9.}]
+  Represent the integers in 7--12 in decimal notation.
+
+  $110110_2$
+
+  \begin{solution}
+    \begin{align*}
+      110110_2
+      &= 1 \cdot 2^5 + 1 \cdot 2^4 + 0 \cdot 2^3  + 1 \cdot 2^2 + 1 \cdot 2^1 + 0 \cdot 2^0 \\
+      &= 32 + 16 + 4 + 2 = \boxed{54}
+    \end{align*}
+  \end{solution}
+
+\item[\textbf{15.}]
+  Perform the arithmetic in 13--20 using binary notation.
+
+    \[
+      \begin{array}[t]{r}
+        101101_2 \\
+        + 11101_2 \\         \hline
+      \end{array}
+    \]
+
+  \begin{solution}
+    \[
+      \arraycolsep=2pt
+      \begin{array}{r@{\;}ccccccc}
+        & \scriptstyle 1 & \scriptstyle 1 & \scriptstyle 1 & \scriptstyle 1 & \scriptstyle 0 & \scriptstyle 1 &   \\
+        &   & 1 & 0 & 1 & 1 & 0 & 1 \\
+        + &   & 0 & 1 & 1 & 1 & 0 & 1 \\ \hline
+        & 1 & 0 & 0 & 1 & 0 & 1 & 0
+      \end{array}
+    \]
+  \end{solution}
+
+
+\item[\textbf{23.}]
+  Find the 8-bit two's complements for the integers in 23--26.
+
+  $-23$
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item Bit-flipping method
+      \begin{align*}
+        \intertext{Find binary representation of absolute value}
+        |-23| &= 23 = 00010111_2 \\
+        \intertext{Flip bits}
+        00010111_2 &\to 11101000_2 \\
+        \intertext{Add one}
+        11101000_2 + 1 &= \boxed{ 11101001_2 }
+      \end{align*}
+    \item Subtraction method.
+      \begin{align*}
+        \intertext{Subtract absolute value from 256}
+        256 - |-23| &= 256 - 23 = 233 \\
+        \intertext{Find binary representation}
+                    &= 1 \cdot 2^7 + 1 \cdot 2^6 + 1 \cdot 2^5 + 0 \cdot 2^4 + 1 \cdot 2^3 + 0 \cdot 2^2 + 0 \cdot 2^1 + 1 \cdot 2^0 \\
+                    &= \boxed{ 11101001_2 }
+      \end{align*}
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{27.}]
+  Find the decimal representations for the integers with the 8-bit two's complements given in 27--30.
+
+  $11010011$
+
+  \begin{solution}
+    The first bit is $1$, which means that the number is negative.
+    Convert using two's complement method.
+
+    \begin{align*}
+      \intertext{Flip bits}
+      11010011 &\to 00101100 \\
+      \intertext{Add one}
+      00101100 + 1 &= 00101101 \\
+      \intertext{Find decimal representation}
+               &= 1 \cdot 2^5 + 0 \cdot 2^4 + 1 \cdot 2^3 + 1 \cdot 2^2 + 0 \cdot 2^1 + 1 \cdot 2^0 = 32 + 8 + 4 + 1 = 45 \\
+    \end{align*}
+
+    Since the first bit is $1$, the number is $-45$.
+  \end{solution}
+
+
+\item[\textbf{31.}]
+  Use 8-bit two's complements to compute the sums in 31–36.
+
+  $57 + (-118)$
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+
+    \item Find binary representation of 57.
+      \begin{align*}
+        57 &= 1 \cdot 2^5 + 1 \cdot 2^4 + 1 \cdot 2^3 + 0 \cdot 2^2 + 0 \cdot 2^1 + 1 \cdot 2^0= 32 + 16 + 8 + 1 \\
+           &= 00111001_2
+      \end{align*}
+
+    \item Find the binary representation of -118.
+      \begin{align*}
+        \intertext{Find binary representation of absolute value}
+        |-118| &= 118 = 64 + 32 + 16 + 4 + 2\\
+               & = 1 \cdot 2^6 + 1 \cdot 2^5 + 1 \cdot 2^4 + 0 \cdot 2^3 + 1 \cdot 2^2 + 1 \cdot 2^1 + 0 \cdot 2^0 \\
+               &= 01110110_2 \\
+        \intertext{Flip bits}
+        01110110_2 &\to 10001001_2 \\
+        \intertext{Add 1}
+        10001001_2 + 1 &= 10001010_2
+      \end{align*}
+
+    \item Add the two numbers.
+      \[
+        \begin{array}[t]{r}
+          00111001_2\\
+          + 10001010_2  \\         \hline
+          11000011_2
+        \end{array}
+      \]
+      Note that there is no carry out from the highest bit, so there is nothing to discard.
+
+    \item Verify result by converting $11000011_2$ to decimal.
+      The value should be $-61$ ($57 - 118 = -61$).
+      \begin{align*}
+        \intertext{Flip bits}
+        11000011_2 &\to 00111100_2 \\
+        \intertext{Add one}
+        00111100_2 + 1 &= 00111101_2 \\
+        \intertext{Convert}
+        00111101_2 &= 1 \cdot 2^5 + 1 \cdot 2^4 + 1 \cdot 2^3 + 1 \cdot 2^2 + 0 \cdot 2^1 + 1 \cdot 2^0 \\
+                   &= 32 + 16 + 8 + 4 + 1 = 61 \\
+      \end{align*}
+      Since the first bit is $1$, the number is negative: $-61$.
+    \end{enumerate}
+
+    The result:
+    \begin{align*}
+      57 + (-118) &= 00111001_2 + 10001010_2 = \boxed{ 11000011_2 = -61 }
+    \end{align*}
+  \end{solution}
+
+
+\item[\textbf{37.}]
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Show that when you apply the 8-bit two's complement procedure to the 8-bit two's complement for $-128$,
+    you get the 8-bit two’s complement for $-128$.
+  \item Show that if $a$, $b$, and $a + b$ are integers in the range 1 through 128, then
+    \[
+      (2^8 - a) + (2^8 - b) = (2^8 - (a + b)) + 2^8 \ge 2^8 + 2^7
+    \]
+    Explain why it follows that if integers $a$, $b$, and $a + b$ are all in the range 1 through 128,
+    then the 8-bit two's complement if $(-a) + (-b)$ is a negative number.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item The 8-bit two's complement of $-128$ is the binary representation of $2^8 - 128 = 128$, which is $10000000$.
+      \begin{align*}
+         256 - |-128| &= 10000000_2
+      \end{align*}
+      Applying the two's complement procedure to $10000000_2$:
+      \begin{align*}
+        \intertext{Flip bits}
+        10000000_2 &\to 01111111_2 \\
+        \intertext{Add one}
+        01111111_2 + 1 &= 10000000_2
+      \end{align*}
+
+      The procedure yields the initial value $10000000_2$.
+      This happens because there is no 8-bit representation of positive $128$ in a two's complement system.
+      The range that can be represented is $-128$ to $127$.
+
+    \item Show that $(2^8 - a) + (2^8 - b) = (2^8 - (a + b)) + 2^8 \ge 2^8 + 2^7$:
+
+      \begin{itemize}
+      \item The equality:
+        \begin{align*}
+          (2^8 - a) + (2^8 - b)
+          &= 2^8 + (-a) + 2^8 + (-b) \\
+          &= 2^8 + (-a) + (-b) + 2^8 \\
+          &= 2^8 - (a + b) + 2^8
+        \end{align*}
+
+      \item The inequality, given $1 \le a + b \le 2^7$:
+        \begin{align*}
+          -(a + b) &\ge -2^7 \\
+          2^8 - (a + b) &\ge 2^8 - 2^7 \\
+          2^8 - (a + b) &\ge 2^7 \\
+          \big(2^8 - (a + b)\big) + 2^8 &\ge 2^8 + 2^7
+        \end{align*}
+
+      \end{itemize}
+
+
+      Why it follows that if integers $a$, $b$, and $a + b$ are all in the range 1 through 128,
+      then the 8-bit two's complement of $(-a) + (-b)$ is a negative number:
+
+      \begin{itemize}
+      \item As represented above,
+        the 8-bit two's complements of $-a$ and $-b$ are $2^8 - a$ and $2^8 - b$.
+        When you add $a + b$, the 8-bit two's complement is $(2^8 - (a + b))$.
+      \item $2^8 - (a + b) \ge 2^7$ means that $a + b$ has a value in $[128, 255]$.
+        Numbers in that range have a 1 in the $2^7$ place,
+        which represents a negative number in 8-bit two's complement.
+      \item (The inequality adds $+ 2^8$, which I believe represents the carry out of the eighth bit when it is discarded,
+        which would otherwise be a 1 in the ninth column.)
+      \end{itemize}
+
+
+    \end{enumerate}
+  \end{solution}
+\end{enumerate}
+
+\end{document}

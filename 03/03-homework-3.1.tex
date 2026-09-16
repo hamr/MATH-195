@@ -1,0 +1,246 @@
+\section*{Chapter 3.1}
+% 1, 4, 7, 9, 13, 16, 22, 26, 31
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}]
+  A menagerie consists of
+  seven brown dogs,
+  two black dogs,
+  six gray cats,
+  ten black cats,
+  five blue birds,
+  six yellow birds,
+  and one black bird.
+  Determine which of the following statements are true and which are false.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item There is an animal in the menagerie that is red.
+  \item Every animal in the menagerie is a bird or a mammal.
+  \item Every animal in the menagerie is brown or gray or black.
+  \item There is an animal in the menagerie that is neither a cat nor a dog.
+  \item No animal in the menagerie is blue.
+  \item There are in the menagerie a dog, a cat, and a bird that all have the same color.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item False.  All animals in the menagerie are brown, gray, block, blue or
+      yellow.  None of them are red.
+
+    \item True.  Every animal in the menagerie is a bird, cat, or dog.
+      Dogs and cats are mammals.  Therefore every animal is a bird or a mammal.
+
+    \item False.  There are animals that are not brown, gray, or black: there are blue birds and yellow birds.
+
+    \item True.  There are birds in the menagerie, which are neither cats nor dogs.
+
+    \item False.  There are animals in the menagerie that are blue:  there are five blue birds.
+
+    \item True.  There are two black dogs, ten black cats, and one black bird in the menagerie.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{4.}]
+  Let $Q(x, y)$ be the predicate ``If $x < y$ then $x^2 < y^2$''
+  with domain for both $x$ and $y$ being $\R$ the set of real numbers.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Explain why $Q(x, y)$ is false if $x = -2$ and $y = 1$.
+  \item Give values different from those in part (a) for which $Q(x, y)$ is false.
+  \item Explain why $Q(x, y)$ is true if $x = 3$ and $y = 8$.
+  \item Give values different from those in part (c) for which $Q(x, y)$ is true.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+
+    \item $Q(x, y)$ is false when $x = -2$ and $y = 1$
+      because those values make the hypothesis $-2 < 1$ true but the conclusion $(-2)^2 < 1^2$, that is $4 < 1$, false.
+
+    \item $Q(x, y)$ is false when $x = -1$ and $y = 0$
+      because the hypothesis $-1 < 0$ is true but the conclusion $1 < 0$ is false.
+
+      Indeed, $Q(x, y)$ is false whenever $x < 0$ and the hypothesis $x < y$ is true.
+
+    \item $Q(x, y)$ is true if $x = 3$ and $y = 8$
+      because the hypothesis $3 < 8$ is true and the conclusion $3^2 < 8^2$, that is $9 < 64$, is also true.
+
+    \item $Q(x, y)$ is also true if $x = 0$ and $y = 1$
+      because the hypothesis $0 < 1$ is true and the conclusion $0 < 1$ is also true.
+
+      $Q(x, y)$ is vacuously true if $x = 1$ and $y = 0$
+      because the hypothesis $1 < 0$ is false.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{7.}]
+  Let $S$ be the set of all strings of length 3 consisting of $a$’s, $b$’s, and $c$’s.
+  List all the strings in $S$ that satisfy the following conditions:
+  \begin{enumerate}[label=(\arabic*)]
+  \item Every string in $S$ begins with $b$.
+  \item No string in $S$ has more than one $c$.
+  \end{enumerate}
+
+  \begin{solution}
+    Every string in $S$ begins with $b$.
+
+    baa \\
+    bab \\
+    bac \\
+    bba \\
+    bbb \\
+    bbc \\
+    bca \\
+    bcb \\
+    bcc
+
+    There are $3^2$ strings.
+
+    No string in $S$ has more than one $c$.
+
+    aaa \\
+    aab \\
+    aac \\
+    aba \\
+    abb \\
+    abc \\
+    aca \\
+    acb \\
+    baa \\
+    bab \\
+    bac \\
+    bba \\
+    bbb \\
+    bbc \\
+    bca \\
+    bcb \\
+    caa \\
+    cab \\
+    cba \\
+    cbb
+
+    There are 20 strings:  $2^3$ strings without $c$ and $3 \cdot 2^2$ strings with only one $c$.
+  \end{solution}
+
+
+\item[\textbf{9.}]
+  Find counterexamples to show that the statements in 9--12 are false.
+
+  $\forall x \in \R, x \ge 1/x$
+
+  For example, $1/2$ is a real number and when $x = 1/2$, the resulting statement is false: $\frac{1}{2} \ge 2$.
+
+
+\item[\textbf{13.}]
+  Consider the following statement:
+
+  $\forall$ basketball player $x$, $x$ is tall.
+
+  Which of the following are equivalent ways of expressing this statement?
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Every basketball player is tall.
+  \item Among all the basketball players, some are tall.
+  \item Some of all the tall people are basketball players.
+  \item Anyone who is tall is a basketball player.
+  \item All people who are basketball players are tall.
+  \item Anyone who is a basketball player is a tall person.
+  \end{enumerate}
+
+  \begin{solution}
+    a, e, and f are equivalent.
+  \end{solution}
+
+
+\item[\textbf{16.}]
+  Rewrite each of the following statements in the form ``$\forall$ \underline{\hspace{2em}} $x$, \underline{\hspace{2em}}.''
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item All dinosaurs are extinct.
+  \item Every real number is positive, negative, or zero.
+  \item No irrational numbers are integers.
+  \item No logicians are lazy.
+  \item The number 2,147,581,953 is not equal to the square of any integer.
+  \item The number $-1$ is not equal to the square of any real number.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item $\forall$ dinosaur $x$, $x$ is extinct.
+
+    \item $\forall$ real number $x$, $x$ is positive, negative, or zero.
+
+    \item $\forall$ irrational number $x$, $x$ is not an integer.
+
+    \item $\forall$ logician $x$, $x$ is not lazy.
+
+    \item $\forall x \in \Z, x^2 \ne 2{,}147{,}581{,}953$.
+
+    \item $\forall x \in \R, x^2 \ne -1$.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{22.}]
+  Rewrite each of the following statements in the form ``$\forall$ \underline{\hspace{2em}} $x$, if \underline{\hspace{2em}} then \underline{\hspace{2em}}.''
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item All Java programs have at least 5 lines.
+  \item Any valid argument with true premises has a true conclusion.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item
+      $\forall$ program $x$, if $x$ is written in Java, then $x$ has at least 5 lines.
+
+    \item
+      $\forall$ argument $x$, if $x$ has true premises and $x$ has a true conclusion, $x$ is valid.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{26.}]
+  Consider the statement ``All integers are rational numbers but some rational numbers are not integers.''
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Write this statement in the form ``$\forall$ \underline{\hspace{2em}} $x$, if \underline{\hspace{2em}} then \underline{\hspace{2em}}, but $\exists$ \underline{\hspace{2em}} $x$ such that \underline{\hspace{2em}}.''
+  \item Let Ratl($x$) be ``$x$ is a rational number'' and Int($x$) be ``$x$ is an integer.''
+    Write the given statement formally using only the symbols Ratl($x$), Int($x$), $\forall$, $\exists$, $\land$, $\lor$, $\sim$, and $\to$.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item $\forall$ number $x$, if $x$ is an integer, then $x$ is a rational number,
+      but $\exists$ rational number $x$ such that $x$ is not an integer.
+
+    \item
+      $\forall x ( \textrm{Int}(x) \to \textrm{Ratl}(x)) \land \exists x(\textrm{Ratl}(x) \land \sim \textrm{Int}(x))$.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{31.}]
+  In any mathematics or computer science text other than this book,
+  find an example of a statement that is universal but is implicitly quantified.
+  Copy the statement as it appears and rewrite it making the quantification explicit.
+  Give a complete citation for your example, including title, author, publisher, year, and page number.
+
+  \begin{solution}
+    When introducing the Power Rule, our calculus textbook states (p 175):
+    \begin{quote}
+      when $n$ is a positive integer, $(d/dx)(x^n) = nx^{n-1}$
+    \end{quote}
+
+    To quantify the statement explicitly, it could be rewritten as:
+    \begin{quote}
+      For all real numbers $x$ and all positive integers $n$, $(d/dx)(x^n) = nx^{n-1}$.
+    \end{quote}
+
+    Citation: Stewart, J., Clegg, D. K., and Watson, S. (2021). \textit{Calculus: Early Transcendentals} (9th ed.). Cengage Learning.
+  \end{solution}
+
+\end{enumerate}

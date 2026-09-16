@@ -1,0 +1,394 @@
+\section*{Chapter 3.3}
+% 2, 5, 8, 11, 12, 15, 21, 31, 32, 39, 41, 43, 44, 45
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{2.}]
+  Let $G(x, y)$ be ``$x^2 > y$.''
+  Indicate which of the following statements are true and which are false.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item $G(2, 3)$
+  \item $G(1, 1)$
+  \item $G(\frac{1}{2}, \frac{1}{2})$
+  \item $G(-2, 2)$
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item $G(2, 3)$ is true: $4 > 3$
+    \item $G(1, 1)$ is false: $1 \not > 1$
+    \item $G(\frac{1}{2}, \frac{1}{2})$ is false: $\frac{1}{4} \not > \frac{1}{2}$
+    \item $G(-2, 2)$ is false: $4 > 2$
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{5.}]
+  The statements in exercises 5--8 refer to the Tarski world given in Figure 3.3.1.
+  Explain why each is true.
+
+  \begin{figure}[h]
+    \centering
+    \includegraphics[width=0.4\textwidth]{03-figure-3.3.1} % Do not include .png extension
+  \end{figure}
+
+  For every circle $x$ there is a square $y$ such that $x$ and $y$ have the same color.
+
+  \begin{solution}
+    The statement is true.
+    The figure has three circles: $a$, $b$, and $c$.
+    Circle $b$ is gray and there are gray squares $g$ and $h$.
+    Circles $a$ and $c$ are blue and there is a blue square $j$.
+  \end{solution}
+
+
+\item[\textbf{8.}]
+  There is a triangle $x$ such that for every circle $y$, $y$ is above $x$.
+
+  \begin{solution}
+    The statement is true.
+    The figure has three circles: $a$, $b$, and $c$.
+    All three circles are above the triangles $f$ and $i$.
+  \end{solution}
+
+
+\item[\textbf{11.}]
+  Let $S$ be the set of students at your school,
+  let $M$ be the set of movies that have ever been released,
+  and let $V(s, m)$ be ``student s has seen movie m.''
+  Rewrite each of the following statements without using the symbol $\forall$, the symbol $\exists$, or variables.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item $\exists s \in S$ such that $V(s, \text{Casablanca})$.
+  \item $\forall s \in S, V(s, \text{Star Wars})$.
+  \item $\forall s \in S, \exists m \in M$ such that $V(s, m)$.
+  \item $\exists m \in M$ such that $\forall s \in S, V(s, m)$.
+  \item $\exists s \in S, \exists t \in S$, and $\exists m \in M$ such that $s \ne t$ and $V(s, m) \land V(t, m)$.
+  \item $\exists s \in S$ and $\exists t \in S$ such that $s \ne t$ and $\forall m \in M, V(s, m) \to V(t, m)$.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item There is a student at my school who has seen Casablanca.
+    \item Every student at my school has seen Star Wars.
+    \item Every student at my school has seen at least one movie.
+    \item There is a movie that all the students at my school have seen.
+    \item There is a movie that at least two different students at my school have seen.
+    \item There are two different students at my school such that, for every movie, if the first student has seen it, then the second has also seen it.
+      (In other words, the second student has seen all the movies the first student has seen.)
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{12.}]
+  Let $D = E = {-2, -1, 0, 1, 2}$.
+  Write negations for each of the following statements
+  and determine which is true, the given statement or its negation.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item $\forall x \text{ in } D, \exists y \text{ in } E$ such that $x + y = 1$.
+  \item $\exists x \text{ in } D$ such that $\forall y \text{ in } E, x + y = -y$.
+  \item $\forall x \text{ in } D, \exists y \text{ in } E$ such that $xy \ge y$.
+  \item $\exists x \text{ in } D$ such that $\forall y \text{ in } E, x \le y$.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item Negation:
+      \begin{align*}
+        & {\sim}( \forall x \in D, \exists y \in E \text{ such that } x + y = 1 ) \\
+        \equiv & \exists x \in D \text{ such that } {\sim}( \exists y \in E \text{ such that } x + y = 1) \\
+        \equiv & \exists x \in D \text{ such that } \forall y \in E, x + y \ne 1
+      \end{align*}
+
+      The negation is true.  If $x = -2$, $y = 3$, but 3 is not in the domain $D$.
+
+    \item Negation:
+      \begin{align*}
+        & {\sim}( \exists x \in D \text{ such that } \forall y \in E, x + y = -y ) \\
+        \equiv & \forall x \in D, {\sim}( \forall y \in E, x + y = -y ) \\
+        \equiv & \forall x \in D, \exists y \in E \text{ such that } x + y \ne -y
+      \end{align*}
+
+      The negation is true.
+      For every $x$ value, it is possible to find a value of $y$ for which $x + y \ne -y$ is true.
+
+    \item Negation:
+      \begin{align*}
+        & {\sim}( \forall x \in D,& \exists y \in E \text{ such that } xy \ge y ) \\
+        \equiv & \exists x \in D& \text{ such that } {\sim}(\exists y \in E \text{ such that } xy \ge y) \\
+        \equiv & \exists x \in D& \text{ such that } \forall y \in E, xy < y
+      \end{align*}
+
+      The statement $\forall x \text{ in } D, \exists y \text{ in } E$ such that $xy \ge y$ is true.
+      When $y = 0$, the predicate $xy \ge y$ is true for any number $x \in D$, since the result is $0 \ge 0$.
+
+    \item Negation:
+      \begin{align*}
+        & {\sim}( \exists x \in  D& \text{ such that} \forall y \in E, x \le y ) \\
+        \equiv & \forall x \in D,& {\sim}( \forall y \in E, x \le y ) \\
+        \equiv & \forall x \in D,& \exists y \in E \text{ such that } x > y
+      \end{align*}
+
+      The statement $\exists x \text{ in } D$ such that $\forall y \text{ in } E, x \le y$ is true.
+      When $x = -2$, the predicate $x \le y$ is true for all values of $y$.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{15.}]
+  In each of 13--19,
+  (a) rewrite the statement in English without using the symbol $\forall$ or $\exists$ or variables and expressing your answer as simply as possible,
+  and (b) write a negation for the statement.
+
+  $\forall$ odd integer $n$, $\exists$ an integer $k$ such that $n = 2k + 1$.
+
+  \begin{solution}
+    Rewrite: \\
+    % For every odd integer $n$, there is an integer $k$ such that $n = 2k + 1$.
+    Every odd integer is one more than twice some integer.
+
+    Negation: \\
+    $\exists$ odd integer $n$ such that $\forall$ integers $k$, $n \ne 2k + 1$.
+
+    % There is an odd integer $n$ such that $n \ne 2k + 1$ for all values of $k$.
+    There is an odd integer that is not one more than twice any integer.
+  \end{solution}
+
+
+\item[\textbf{21.}]
+  For each of the following equations, determine which of the following statements are true:
+  \begin{enumerate}[label=(\arabic*)]
+  \item For every real number $x$, there exists a real number $y$ such that the equation is true.
+  \item There exists a real number $x$, such that for every real number $y$, the equation is true.
+  \end{enumerate}
+  Note that it is possible for both statements to be true or for both to be false.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item $2x + y = 7$
+  \item $y + x = x + y$
+  \item $x^2 - 2xy + y^2 = 0$
+  \item $(x - 5)(y - 1) = 0$
+  \item $x^2 + y^2 = -1$
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item (1) is true, (2) is false.
+    \item (1) is true, (2) is true for any value of $x$ and $y$.
+    \item (1) is true, (2) is false.
+    \item (1) is true when $y = 1$, (2) is true when $x = 5$.
+    \item (1) is false, (2) is false because $x^2 + y^2 \ge 0$.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{31.}]
+  Consider the statement ``Everybody is older than somebody.''
+  Rewrite this statement in the form ``$\forall$ people $x$, $\exists$ \underline{\hspace{2em}}.''
+
+  \begin{solution}
+    $\forall$ people $x$, $\exists$ person $y$ such that $x$ is older than $y$.
+
+    Note that the statement is false because the youngest person in a population is not older than anyone.
+  \end{solution}
+
+
+\item[\textbf{32.}]
+  Consider the statement ``Somebody is older than everybody.''
+  Rewrite this statement in the form ``$\exists$ a person $x$ such that $\forall$ \underline{\hspace{2em}}.''
+
+  \begin{solution}
+    $\exists$ a person $x$ such that $\forall$ people $y$, $x$ is older than $y$.
+
+    Note that the statement is false because it compares $x = y$ and a person cannot be older than themselves.
+    Replacing ``older than'' with ``at least as old as'' would work.
+  \end{solution}
+
+
+% \item[\textbf{33.}]
+%   In 33--39,
+%   (a) rewrite the statement formally using quantifiers and variables,
+%   and (b) write a negation for the statement.
+
+%   Everybody loves somebody.
+
+%   \begin{solution}
+%     Statement:
+
+%     $\forall$ people $x$, $\exists$ person $y$ such that $y$ loves everyone.
+
+%     Someone loves everyone.
+
+%     Negation:
+
+%     $\exists$ person $x$, $\forall$ people $y$ such that $x$ does not anyone.
+
+%     Someone loves no one.
+%   \end{solution}
+
+
+\item[\textbf{39.}]
+  In 33--39,
+  (a) rewrite the statement formally using quantifiers and variables,
+  and (b) write a negation for the statement.
+
+  There is a program that gives the correct answer to every question that is posed to it.
+
+  \begin{solution}
+    Statement:
+    $\exists$ program $x$ such that $\forall$ questions $y$, $x$ gives the correct answer to $y$.
+
+    Negation:
+    \begin{align*}
+      & {\sim}( \exists \text{ program } x \text{ such that } \forall \text{ questions } y \text{ posed to } x, x \text{ gives the correct answer to } y ) \\
+      \equiv & \forall \text{ programs } x, {\sim} ( \forall \text{ questions } y \text{ posed to } x, x \text{ gives the correct answer to } y ) \\
+      \equiv & \forall \text{ programs } x, \exists \text{ question } y \text{ posed to } x \text{ such that } x \text{ does not give the correct answer to } y
+    \end{align*}
+
+    In other words, ``For every program, there is some question posed to it that it does not answer correctly.''
+  \end{solution}
+
+
+\item[\textbf{41.}]
+  Indicate which of the following statements are true and which are false.
+  Justify your answers as best you can.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item $\forall x \in \Z^+, \exists y \in \Z^+$ such that $x = y + 1$.
+  \item $\forall x \in \Z, \exists y \in \Z$ such that $x = y + 1$.
+  \item $\exists x \in \R$ such that $\forall y \in \R, x = y + 1$.
+  \item $\forall x \in \R^+, \exists y \in \R^+$ such that $xy = 1$.
+  \item $\forall x \in \R, \exists y \in \R$ such that $xy = 1$.
+  \item $\exists x \in \R$ such that $\forall y \in \R, x + y = y$.
+  \item $\forall x \in \R^+, \exists y \in \R^+$ such that $y < x$.
+  \item $\exists x \in \R^+$ such that $\forall y \in \R^+, x \le y$.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item False.  When $x = 1$, $y = 0$, but 0 is not a positive integer.
+    \item True.  Given any $x \in \Z$, it is possible to find $y$ such that $x = y + 1$.
+    \item False.  For any $x$, if $x = y$, then it cannot be true that $x = y + 1$.
+    \item True.  $y$ is the reciprocal of $x$.  $x$ and $y$ cannot be 0 because the domain is positive real numbers.
+    \item False.  When $x = 0$, there is no value of $y$ such that $xy = 1$.
+    \item True.  When $x = 0$, $x + y = y$ for every value of $y$.
+    \item True.  For any $x \in \R^+$, the number $y = x/2$ is also a positive real number and $y < x$.
+    \item False.  For any $x \in \R^+$, the number $y = x/2$ is also a positive real number and $y < x$.
+      Thus, $y = x/2$ is a counterexample to $\forall y \in \R^+, x \le y$.
+      Therefore, there is no value of $x$ can make the statement true.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{43.}]
+  The following is the definition for \( \lim_{x \to a} f(x) = L \):
+
+  For every real number $\epsilon > 0$,
+  there exists a real number $\delta > 0$
+  such that for every real number $x$,
+  if \( a - \delta < x < a + \delta \) and \( x \ne a \) then
+  \[
+    L - \epsilon < f(x) < L + \epsilon
+  \]
+
+  Write what it means for \( \lim_{x \to a} f(x) \ne L \).
+  In other words, write the negation of the definition.
+
+  \begin{solution}
+    Statement:
+    \begin{multline*}
+      \forall \text{ real number } \epsilon > 0, \\
+      \exists \text{ real number } \delta > 0, \text{ such that } \\
+      \forall \text{ real number } x,
+      ( a - \delta < x < a + \delta \land x \ne a ) \to L - \epsilon < f(x) < L + \epsilon
+    \end{multline*}
+
+    Negation:
+    \begin{align*}
+      & \begin{aligned}[t]
+        & {\sim}\bigl( \forall \text{ real number } \epsilon > 0, \bigr. \\
+        & \exists \text{ real number } \delta > 0 \text{ such that } \\
+        & \forall \text{ real number } x, \\
+        & \bigl. ( a - \delta < x < a + \delta \land x \ne a ) \to L - \epsilon < f(x) < L + \epsilon \bigr) \\
+        \end{aligned} \\
+      \equiv& \begin{aligned}[t]
+        & \exists \text{ real number } \epsilon > 0 \text{ such that } \\
+        & {\sim} \bigl( \exists \text{ real number } \delta > 0, \bigr. \text{ such that } \\
+        & \forall \text{ real number } x, \\
+        & \bigl. ( a - \delta < x < a + \delta \land x \ne a ) \to L - \epsilon < f(x) < L + \epsilon \bigr) \\
+      \end{aligned} \\
+      \equiv& \begin{aligned}[t]
+        & \exists \text{ real number } \epsilon > 0 \text{ such that } \\
+        & \forall \text{ real number } \delta > 0, \\
+        & {\sim} \bigl( \forall \text{ real number } x, \bigr. \\
+        & \bigl. ( a - \delta < x < a + \delta \land x \ne a ) \to L - \epsilon < f(x) < L + \epsilon \bigr) \\
+      \end{aligned} \\
+      \equiv& \begin{aligned}[t]
+        & \exists \text{ real number } \epsilon > 0 \text{ such that } \\
+        & \forall \text{ real number } \delta > 0, \\
+        & \exists \text{ real number } x \text{ such that } \\
+        & ( a - \delta < x < a + \delta \land x \ne a ) \land {\sim} \left( L - \epsilon < f(x) < L + \epsilon \right) \\
+      \end{aligned} \\
+      \equiv& \begin{aligned}[t]
+        & \exists \text{ real number } \epsilon > 0 \text{ such that } \\
+        & \forall \text{ real number } \delta > 0, \\
+        & \exists \text{ real number } x \text{ such that } \\
+        & ( a - \delta < x < a + \delta \land x \ne a ) \land ( f(x) \le L - \epsilon \lor f(x) \ge L + \epsilon ) \\
+      \end{aligned}
+    \end{align*}
+  \end{solution}
+
+
+\item[\textbf{44.}]
+  The notation $\exists!$ stands for the words ``there exists a unique.''
+  Thus, for instance, ``$\exists! x$ such that $x$ is prime and $x$ is even''
+  means there is one and only one even prime number.
+  Which of the following statements are true and which are false?
+  Explain.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item $\exists!$ real number $x$ such that $\forall$ real number $y$, $xy = y$.
+  \item $\exists!$ integer $x$ such that $1/x$ is an integer.
+  \item $\forall$ real number $x$, $\exists!$ real number $y$ such that $x + y = 0$.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item True.
+      $xy = y$ is true in two cases: (1) when $x = 1$ and $y$ is any number; and (2) when $y = 0$ and $x$ is any number.
+      Case (1) has an $x$ that works for all $y$ values in the domain.
+      And it is the only $x$ value that works for all $y$ values in the domain.
+
+    \item False.  $\exists!$ requires that there is only one integer $x$ that makes the predicate true, but there are two cases that make ``$1/x$ is an integer'' true: $x = -1, x = 1$.
+    \item True.  $x + y = 0$ if and only if $y = -x$.
+      That is, for any real number $x$, there exists a real number $y = -x$ such that $x + y = 0$.
+      Furthermore, if $x + y = 0$, then $y = -x$ since no other value works.
+      $y = -x$ is therefore the unique value that makes $x + y = 0$ true.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{45.}]
+  Suppose that $P(x)$ is a predicate and $D$ is the domain of $x$.
+  Rewrite the statement ``$\exists! x \in D$ such that $P(x)$'' without using the symbol $\exists!$.
+  (See exercise 44 for the meaning of $\exists!$.)
+
+  \begin{solution}
+    First, take the basic statement that asserts existence.  \[
+      \exists x \in D \text{ such that } P(x)
+    \]
+
+    Second, to add uniqueness, make another statement that considers all the values and $D$ and asserts that $P$ is true for $x$ and only for $x$.
+    \[
+      \forall y \in D, P(y) \to y = x
+    \]
+    That is, for all values of $y$ in domain $D$, if $P(y)$ is true, then $y = x$.
+
+    Finally, put the statements together:
+    \[
+      \exists x \in D \text{ such that } ( P(x) \land \forall y \in D, P(y) \to y = x )
+    \]
+  \end{solution}
+\end{enumerate}

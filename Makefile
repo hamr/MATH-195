@@ -1,14 +1,32 @@
 PROJECT_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
+SRCS := 01/01-homework.tex 02/02-homework.tex 03/03-homework.tex
+TARGETS := $(patsubst %.tex, %.pdf, $(SRCS))
+INCLUDES := include/preamble.tex
 
 .PHONY: help
 help: ## Display available commands
-	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-20s\033[0m %s\n", $$1, $$2}'
+	@grep -E '^[^:^\t^#]+:.*? ## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-20s\033[0m %s\n", $$1, $$2}'
+
+.PHONY: all
+all: $(TARGETS)  ## Make all targets
+
+# OBJ = $(patsubst src/%.c, obj/%.o, $(SRC))
+.PHONY: clean
+clean:  ## Remove generated files
+	@echo rm -v $(TARGETS) $(patsubst %.tex, %.aux, $(SRCS)) $(patsubst %.tex, %.log, $(SRCS))
 
 # Use phony target 'hooks' to run scripts/make-gitHeadInfo.gin every time.
-.git/gitHeadInfo.gin: hooks
+.PHONY: hooks
+.git/gitHeadInfo.gin: hooks  ## cache git info for latex
 
 hooks:
 	$(PROJECT_DIR)/scripts/make-gitHeadInfo.gin
 
-01/homework.pdf: 01/homework.tex .git/gitHeadInfo.gin ## homework for module 1
+01/01-homework.pdf: 01/01-homework.tex .git/gitHeadInfo.gin ## homework for module 1
+	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
+
+02/02-homework.pdf: 02/02-homework.tex .git/gitHeadInfo.gin ## homework for module 2
+	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
+
+03/03-homework.pdf: 03/03-homework.tex 03/03-homework-3.1.tex 03/03-homework-3.2.tex 03/03-homework-3.3.tex .git/gitHeadInfo.gin $(INCLUDES) ## homework for module 2
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error

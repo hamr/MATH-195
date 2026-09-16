@@ -1,0 +1,47 @@
+\documentclass[12pt,fleqn]{article}
+
+\usepackage{graphicx}			% Use this package to include images
+\usepackage{amsmath}			% A library of many standard math expressions
+\usepackage[margin=1in]{geometry}% Sets 1in margins.
+\usepackage{fancyhdr}			% Creates headers and footers
+\usepackage{enumerate}          %These two package give custom labels to a list
+\usepackage[shortlabels]{enumitem}
+\usepackage{amssymb}
+\usepackage[]{gitinfo2}
+\usepackage{amsthm}
+\theoremstyle{definition}
+\setlength{\mathindent}{2em}
+\newtheorem*{solution}{Solution}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{circuitikz}
+% The first option gives you the distinctive-shape gates that Epp uses (the
+% D-shaped AND, the curved-back OR) rather than the IEC rectangles. The second
+% makes the node's coordinate refer to the middle of the gate body, which makes
+% hand-placing gates much easier to reason about.
+\ctikzset{logic ports=american, logic ports origin=center}
+
+% Creates the header and footer. You can adjust the look and feel of these here.
+\pagestyle{fancy}
+\setlength{\headheight}{15pt} %Sets enough space for the header
+% \usepackage{centernot}  % for negating relations
+\usepackage[table]{xcolor} % Required for table coloring
+\usepackage{tikz}
+\usetikzlibrary{positioning, calc}
+
+% https://tex.stackexchange.com/questions/38168/best-pattern-for-adding-commentary-in-align-environment
+\newcommand{\mathcomment}[1]{%
+  \text{\phantom{(#1)}} \tag{#1}
+}
+\newcommand{\Q}{\ensuremath{\mathbb{Q}}}
+\newcommand{\R}{\ensuremath{\mathbb{R}}}
+\newcommand{\Z}{\ensuremath{\mathbb{Z}}}
+
+% from kaobook
+\renewcommand{\labelitemi}{\footnotesize$\blacktriangleright$} % Use a black triangle for the first level of \item's
+\renewcommand{\labelitemii}{\textbullet} % Use a bullet for the second level of \item's
+% \RequirePackage[inline]{enumitem} % Used to customise lists (in particular, we don't want to put whitespace between items)
+\setlist[itemize]{noitemsep}
+% \setlist[enumerate]{noitemsep}
+% \setlist[description]{noitemsep}
+
