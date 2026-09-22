@@ -1,0 +1,365 @@
+\section*{Chapter 4.1}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}]
+  In 1--4 justify your answers by using the definitions of even, odd, prime, and composite numbers.
+
+  Assume that $k$ is a particular integer.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Is $-17$ an odd integer?
+  \item Is 0 neither even nor odd?
+  \item Is $2k - 1$ odd?
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item
+      % answer
+      Yes, $-17$ is an odd integer.
+
+      % definition, what to produce
+      An integer $n$ is odd if, and only if, $n$ equals twice some integer plus one.
+      So find an integer $r$ such that $-17 = 2r + 1$.
+      % scratch work (backwards: goal -> witness)
+      \begin{align*}
+        -17 &= 2r + 1 \\
+        -18 &= 2r \\
+        -9 &= r
+      \end{align*}
+      % proof (forwards: witness -> goal)
+      Let $r = -9$.  Then $r$ is an integer and $2r + 1 = 2(-9) + 1 = -17$.
+      Therefore $-17$ is an odd integer.
+
+    \item
+      No, $0$ is even so the statement ``$0$ is neither even nor odd'' is false.
+
+      % definition, plan
+      The statement ``$0$ is neither even nor odd'' is equivalent to ``$0$ is not even and $0$ is not odd.''
+      Show that it is false by showing that $0$ is even.
+
+      An integer $n$ is even if, and only if, $n$ equals twice some integer.
+      % scratch
+      Find an integer $r$ such that $2r = 2(0) = 0$
+      \begin{align*}
+         0 &= 2r \\
+         0 &= r
+      \end{align*}
+      % proof
+      Let $r = 0$.  Then $r$ is an integer and $2r = 0$.
+      Therefore $0$ is an even integer and the statement ``0 is neither even nor odd'' is false.
+
+    \item
+      Yes, $2k - 1$ is odd.
+
+      An integer $n$ is odd if, and only if, $n$ equals twice some integer plus one.
+      $2k - 1$ is a particular integer because it is given that $k$ is a particular integer and the product and difference of integers is an integer.
+      So find an integer $r$ such that $2k - 1 = 2r + 1$.
+      % scratch
+      \begin{align*}
+        2k - 1 &= 2r + 1 \\
+        2k - 2 &= 2r \\
+        k - 1 &= r
+      \end{align*}
+      % proof
+      Let $r = k - 1$.  $r$ is an integer because it is the difference of two integers.
+      And $2r + 1 = 2(k - 1) + 1 = 2k -2 + 1 = 2k - 1$.
+      Therefore $2k - 1$ is odd.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{4.}]
+  Assume that $r$ and $s$ are particular integers.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Is $4rs$ even?
+  \item Is $6r + 4s^2 + 3$ odd?
+  \item If $r$ and $s$ are both positive, is $r^2 + 2rs + s^2$ composite?
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item
+      Yes, $4rs$ is even.
+
+      An integer $n$ is even if, and only if, $n$ equals twice some integer.
+      Find an integer $m$ such that $4rs = 2m$.
+      % scratch
+      \begin{align*}
+        4rs &= 2m \\
+        2rs &= m
+      \end{align*}
+
+      % proof
+      Let $m = 2rs$.
+      Then $m$ is an integer because products of integers are integers and $2m = 2(2rs) = 4rs$.
+      Therefore $4rs$ is even.
+
+    \item
+      Yes, $6r + 4s^2 + 3$ is odd.
+
+      An integer $n$ is odd if, and only if, $n$ equals twice some integer plus one.
+      Find an integer $m$ such that $6r + 4s^2 + 3 = 2m + 1$.
+      % scratch
+      \begin{align*}
+        6r + 4s^2 + 3 &= 2m + 1 \\
+        6r + 4s^2 + 2 &= 2m \\
+        3r + 2s^2 + 1 &= m
+      \end{align*}
+
+      % prrof
+      Let $m = 3r + 2s^2 + 1$.
+      Then $m$ is an integer because products and sums of integers are integers
+      and $2m + 1 = 2(3r + 2s^2 + 1) + 1 = 6r + 4s^2 + 2 + 1 = 6r + 4s^2 + 3$.
+      Therefore $6r + 4s^2 + 3$ is odd.
+
+
+    \item
+      Yes, $r^2 + 2rs + s^2$ is composite.
+
+      An integer $n$ is composite
+      if, and only if, $n > 1$ and $n = ab$
+      for some integers $a$ and $b$ with $1 < a < n$ and $1 < b < n$.
+
+      Given that $r$ and $s$ are positive integers, show that
+      \begin{enumerate}
+      \item $r^2 + 2rs + s^2$ is an integer
+      \item $r^2 + 2rs + s^2 > 1$
+      \item there are integers $a$ and $b$ such that $n = ab$, $1 < a < n$, and $1 < b < n$.
+      \end{enumerate}
+      % scratch
+      Considering $ab$:
+      \begin{align*}
+        r^2 +  2rs + s^2 &= ab \\
+        (r + s)^2 &= ab
+      \end{align*}
+      Possible factorings are:
+      \begin{itemize}
+      \item \( a = 1, b = (r + s)^2 \), but we need $1 < a$.
+      \item \( a = (r + s)^2, b = 1 \), but we need $1 < b$.
+      \item \( a = r + s, b = r + s \)
+      \end{itemize}
+
+      % proof
+      Let \( n = r^2 + 2rs + s^2, a = r + s, b = r + s \).
+      Then \( ab = (r + s)(r + s) = r^2 + 2rs + s^2 = n \).
+
+      \begin{enumerate}
+      \item
+        The products and sums of integers are integers.
+        And $r$, $s$, and $2$ are integers.
+        Therefore $n$ is an integer.
+
+      \item
+        Given that $r \ge 1$ and $s \ge 1$, then $a = r + s \ge 2$ and $b = r + s \ge 2$.
+        Since $a > 1$ and $b > 1$, then $ab > 1$.
+        Therefore $n > 1$.
+
+      \item
+        Because $a$ and $b$ are positive integers that are greater than 1, it follows that
+        \( 1 < a < ab \) and \( 1 < b < ab \).
+        Therefore \( 1 < a < n \) and \( 1 < b < n \).
+      \end{enumerate}
+
+      Thus \( r^2 +  2rs + s^2 \) is composite.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{7.}]
+  Prove the statements in 5--11.
+
+  There are integers $m$ and $n$
+  such that $m > 1$ and $n > 1$ and $\frac{1}{m} + \frac{1}{n}$ is an integer.
+
+  \begin{solution}
+    Find integers $m$ and $n$ such that
+    $m > 1$
+    and $n > 1$
+    and $\frac{1}{m} + \frac{1}{n}$ is an integer.
+
+    Let $m = 2, n = 2$.
+    Then $m$ and $n$ are integers, $m = 2 > 1$, $n = 2 > 1$, and $\frac{1}{m} + \frac{1}{n} = \frac{1}{2} + \frac{1}{2} = 1$.
+    The sum $1$ is an integer.
+
+    Therefore, there exist integers $m$ and $n$
+  such that $m > 1$ and $n > 1$ and $\frac{1}{m} + \frac{1}{n}$ is an integer.
+  \end{solution}
+
+
+\item[\textbf{10.}]
+  There is a perfect square that can be written as a sum of two other perfect squares.
+
+  Definition: An integer $n$ is called a perfect square if, and only if, $n = k^2$ for some integer $k$.
+
+  \begin{solution}
+    The statement is equivalent to:  $\exists$ integers $k$, $l$, $m$ such that $k^2 = l^2 + m^2$ and $k^2 \ne l^2 \ne m^2$.
+
+    Show that there are integers $k$, $l$, $m$ such that $k^2 = l^2 + m^2$.
+
+    Let \( k = 5, l = 3, m = 4, n = 25 \).
+    Then \( n = 25 = 5^2 = k^2 \), which is a perfect square,
+    and \( l^2 + m^2 = 3^2 + 4^2 = 9 + 16 = 25 = n \).
+
+    Therefore the statement is true:
+    there is a perfect square that can be written as a sum of two other perfect squares.
+  \end{solution}
+
+
+\item[\textbf{11.}]
+  There is an integer $n$ such that $2n^2 - 5n + 2$ is prime.
+
+  \begin{solution}
+    An integer $x$ is prime
+    if, and only if, $x > 1$
+    and for all positive integers $r$ and $s$, if $x = rs$ then either $r$ or $s$ equals $x$.
+
+    Show that there is an integer $n$ such that $2n^2 - 5n + 2 > 1$
+    and for all positive integers $r$ and $s$,
+    if $2n^2 - 5n + 2 = rs$ then either $r$ or $s$ equals $2n^2 - 5n + 2$.
+
+    % scratch
+    Note that $2n^2 - 5n + 2 = rs$ shows that the statement is not always prime.:
+    \begin{align*}
+      2n^2 - 5n + 2 &= rs \\
+      (2n - 1)(n - 2) &= rs
+    \end{align*}
+    The possible factors are:
+    \begin{itemize}
+    \item \( r = 2n^2 - 5n + 2, s = 1 \)
+    \item \( r = 1, s = 2n^2 - 5n + 2 \)
+    \item \( r = 2n - 1, s= n - 2 \)
+    \item \( s = n - 2, r = 2n - 1 \)
+    \end{itemize}
+    So the equation will only be prime if \( 2n - 1 = \pm 1 \) or if \( n - 2 = \pm 1 \).
+
+    % proof
+    Let $n = 0$.  $0$ is an integer.
+    Then \( n^2 - 5n + 2 = 2(0)^2 - 5(0) + 2 = 0 - 0 + 2 = 2 \).
+    $2 > 1$ and the only factors of $2$ are $1$ and $2$.
+    Therefore, there is an integer $n$ such that $2n^2 - 5n + 2$ is prime.
+  \end{solution}
+
+
+\item[\textbf{14.}]
+  Disprove each of the statements in 14--16 by giving a counterexample.
+  In each case explain how the counterexample actually disproves the statement.
+
+  For all integers $m$ and $n$, if $2m + n$ is odd then $m$ and $n$ are both odd.
+
+  \begin{solution}
+    The statement has the form $\forall$ integers $m$ and $n$, \( 2m + n \text{ is odd } \to m \text{ is odd } \land n \text{ is odd } \).
+
+    Disprove it by finding a counterexample that satisfies the negation:
+    \( \exists m, n \) such that ``\( 2m + n \) is odd'' is true ``$m$ and $n$ are both odd'' is false.
+
+    % scratch
+    Note that $2m$ is always even so whether \( 2m + n \) is odd or even depends only on the value of $n$.
+
+    % proof
+    An integer $x$ is odd if, and only if, $x$ equals twice some integer plus one.
+
+    Let \( m = 2, n = 1 \).
+    Then \( 2m + n = 2(2) + 1 = 5 \).
+    The hypothesis that \( 2m + n \) is odd is true in this case because $5 = 2(2) + 1$.
+    However, conclusion that $m$ and $n$ are both odd is false.
+    $m = 2$ is not odd because if \( 2 = 2r + 1 \), \( r = 1/2 \), which is not an integer.
+
+    Therefore the statement that for all integers $m$ and $n$, if $2m + n$ is odd then $m$ and $n$ are both odd is false.
+  \end{solution}
+
+
+\item[\textbf{17.}]
+  In 17--20, determine whether the property is true for all integers,
+  true for no integers,
+  or true for some integers and false for other integers.
+  Justify your answers.
+
+  \( (a + b)^2 = a^2 + b^2 \)
+
+  \begin{solution}
+    \( (a + b)^2 = a^2 + b^2 \) is true for some integers and false for other integers.
+
+    % scratch
+    Note that \( (a + b)^2 = a^2 + 2ab + b^2 \).
+    So \( a^2 + 2ab + b^2 \) will equal \( a^2 + b^2 \) only when either $a$ or $b$ is $0$.
+
+    % proof
+    \begin{enumerate}
+    \item $\exists$ integers $a, b$ such that \( (a + b)^2 = a^2 + b^2 \).
+
+      Let \( a = 0, b = 0 \), which are both integers.
+      Then \( (a + b)^2 = (0 + 0)^2 = 0^2 = 0 \) and \( a^2 + b^2 = 0^2 + 0^2 = 0 + 0 = 0 \).
+      \( 0 = 0 \).
+      Therefore, \( (a + b)^2 = a^2 + b^2 \) is true for some integers.
+
+    \item $\exists$ integers $a, b$ such that \( (a + b)^2 \ne a^2 + b^2 \).
+
+      Let \( a = 1, b = 1 \), which are both integers.
+      Then \( (a + b)^2 = (1 + 1)^2 = 2^2 = 4 \) and \( a^2 + b^2 = 1^2 + 1^2 = 1 + 1 = 2 \).
+      \( 4 \ne 2 \).
+      Therefore, \( (a + b)^2 = a^2 + b^2 \) is false for some integers.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{23.}]
+  Each of the statements in 23--26 is true.
+  For each, (a) rewrite the statement with the quantification implicit as
+  If \underline{\hspace{2em}}, then \underline{\hspace{2em}},
+  and (b) write the first sentence of a proof (the ``starting point'')
+  and the last sentence of a proof (the “conclusion to be shown”).
+  (Note that you do not need to understand the statements in order to be able to do these exercises.)
+
+  For every integer $m$, if $m > 1$ then $0 < \frac{1}{m} < 1$.
+
+  \begin{solution}
+    \begin{enumerate}
+    \item If $m$ is an integer and $m > 1$, then $0 < \frac{1}{m} < 1$.
+    \item Starting point:  Suppose $m$ is any integer such that $m > 1$.
+
+      Conclusion to be shown:  $0 < \frac{1}{m} < 1$.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{30.}]
+  In each of 28--31:
+  a. rewrite the theorem in three different ways:
+  as $\forall$ \underline{\hspace{2em}}, if \underline{\hspace{2em}} then \underline{\hspace{2em}},
+  as $\forall$ \underline{\hspace{2em}}, \underline{\hspace{2em}} (without using the words \emph{if} or \emph{then}),
+  and as If \underline{\hspace{2em}}, then \underline{\hspace{2em}} (without using an explicit universal quantifier). \\
+  b. Fill in the blanks in the proof of the theorem.
+
+  \textbf{Theorem 4.1.2:} The sum of any even integer and any odd integer is odd.
+
+  \textbf{Proof:} Suppose m is any even integer and n is \underline{(a)}.
+  By definition of even, \( m = 2r \) for some \underline{(b)},
+  and by definition of odd, \( n = 2s + 1 \) for some integer $s$.
+  By substitution and algebra, \[
+    m + n = \textrm{\underline{(c)}} = 2(r + s) + 1
+  \]
+  Since $r$ and $s$ are both integers, so their sum is $r + s$.
+  Hence $m + n$ has the form twice some integer plus one,
+  and so \underline{(d)} by definition of odd.
+
+  \begin{solution}
+    \begin{enumerate}
+    \item
+      \begin{itemize}
+      \item $\forall$ integers $x, y$, if $x$ is even and $y$ is odd, then $x + y$ is odd.
+      \item $\forall$ even integers $x$, $\forall$ odd integers $y$, $x + y$ is odd.
+      \item If $x$ is an even integer and $y$ is an odd integer, then $x + y$ is odd.
+      \end{itemize}
+    \item
+      \begin{enumerate}[label=(\alph*)]
+      \item any odd integer
+      \item integer $r$
+      \item \( 2r + 2s + 1 \)
+      \item the sum of $m$ and $n$ is odd
+      \end{enumerate}
+    \end{enumerate}
+  \end{solution}
+\end{enumerate}

@@ -1,0 +1,232 @@
+\section*{Chapter 3.4}
+% 2, 5, 7, 11, 13, 16, 19, 22, 28
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{2.}]
+  Use universal instantiation or universal modus ponens to fill in valid conclusions for the arguments in 2--4.
+
+  \begin{itemize}[label={}, leftmargin=*]
+  \item If an integer $n$ equals $2 \cdot k$ and $k$ is an integer, then $n$ is even.
+  \item 0 equals $2 \cdot 0$ and 0 is an integer.
+  \item[$\therefore$] \underline{\hspace{6em}}
+  \end{itemize}
+
+  \begin{solution}
+    $\therefore$ 0 is even.
+  \end{solution}
+
+\item[\textbf{5.}]
+
+  Use universal modus tollens to fill in valid conclusions for the arguments in 5 and 6.
+
+  \begin{itemize}[label={}, leftmargin=*]
+  \item All irrational numbers are real numbers.
+  \item $\frac{1}{0}$ is not a real number.
+  \item[$\therefore$] \underline{\hspace{6em}}
+  \end{itemize}
+
+  \begin{solution}
+    $\frac{1}{0}$ is not an irrational number.
+  \end{solution}
+
+
+\item[\textbf{7.}]
+  Some of the arguments in 7-18 are valid by universal modus ponens or universal modus tollens;
+  others are invalid and exhibit the converse or the inverse error.
+  State which are valid and which are invalid. Justify your answers.
+
+  \begin{itemize}[label={}, leftmargin=*]
+  \item All healthy people eat an apple a day.
+  \item Keisha eats an apple a day.
+  \item[$\therefore$] Keisha is a healthy person.
+  \end{itemize}
+
+  \begin{solution}
+    The argument is invalid.  It exhibits the converse error.
+  \end{solution}
+
+
+\item[\textbf{11.}]
+  \begin{itemize}[label={}, leftmargin=*]
+  \item All cheaters sit in the back row.
+  \item Monty sits in the back row.
+  \item[$\therefore$] Monty is a cheater.
+  \end{itemize}
+
+  \begin{solution}
+    The argument is invalid.  It exhibits the converse error.
+  \end{solution}
+
+
+\item[\textbf{13.}]
+  \begin{itemize}[label={}, leftmargin=*]
+  \item For every student $x$, if $x$ studies discrete mathematics, then $x$ is good at logic.
+  \item Tarik studies discrete mathematics.
+  \item[$\therefore$] Tarik is good at logic.
+  \end{itemize}
+
+  \begin{solution}
+    The argument is valid by universal modus ponens.
+  \end{solution}
+
+
+\item[\textbf{16.}]
+  \begin{itemize}[label={}, leftmargin=*]
+  \item If a number is even, then twice that number is even.
+  \item The number $2n$ is even, for a particular number $n$.
+  \item[$\therefore$] The particular number $n$ is even.
+  \end{itemize}
+
+  \begin{solution}
+    The argument is invalid.  It exhibits the converse error.
+  \end{solution}
+
+
+% \item[\textbf{18.}]
+%   If an infinite series converges, then its terms go to 0. \\
+%   The terms of the infinite series \( \sum_{n=1}^{\infty} \frac{n}{n+1} \) do not got to 0. \\
+%   $\therefore$ infinite series \( \sum_{n=1}^{\infty} \frac{n}{n+1} \) does not converge.
+
+
+\item[\textbf{19.}]
+  Rewrite the statement ``No good cars are cheap'' in the form $\forall x$, if $P(x)$ then ${\sim}Q(x)$.
+  Indicate whether each of the following arguments is valid or invalid, and justify your answers.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+
+  \item
+    \begin{itemize}[label={}, leftmargin=*]
+    \item No good car is cheap.
+    \item A Rimbaud is a good car.
+    \item[$\therefore$] A Rimbaud is not cheap.
+    \end{itemize}
+
+  \item
+    \begin{itemize}[label={}, leftmargin=*]
+    \item No good car is cheap.
+    \item A Simbaru is not cheap.
+    \item[$\therefore$] A Simbaru is a good car.
+    \end{itemize}
+
+  \item
+    \begin{itemize}[label={}, leftmargin=*]
+    \item No good car is cheap.
+    \item A VX Roadster is cheap.
+    \item[$\therefore$] A VX Roadster is not good.
+    \end{itemize}
+
+  \item
+    \begin{itemize}[label={}, leftmargin=*]
+    \item No good car is cheap.
+    \item An Omnex is not a good car.
+    \item[$\therefore$] An Omnex is cheap.
+    \end{itemize}
+
+  \end{enumerate}
+
+  \begin{solution}
+    Let notCheap($x$) = ``$x$ is not cheap.''
+
+    ``No good cars are cheap'': $\forall x \in$ good cars, notCheap($x$).
+
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item The argument is valid by universal modus ponens.
+      \begin{itemize}[label={}, leftmargin=*]
+      \item $\forall x \in$ good cars, notCheap($x$).
+      \item $a \in$ good cars.
+      \item[$\therefore$] notCheap($a$).
+      \end{itemize}
+
+    \item The argument is invalid.  It exhibits the converse error.
+      \begin{itemize}[label={}, leftmargin=*]
+      \item $\forall x \in$ good cars, notCheap($x$).
+      \item notCheap($a$).
+      \item[$\therefore$] $a \in$ good cars
+      \end{itemize}
+
+    \item The argument is valid by universal modus tollens.
+      \begin{itemize}[label={}, leftmargin=*]
+      \item $\forall x \in$ good cars, notCheap($x$).
+      \item ${\sim}$notCheap($a$).
+      \item[$\therefore$] ${\sim}(a \in \text{ good cars })$
+      \end{itemize}
+
+    \item The argument is invalid.  It exibits the inverse error.
+      \begin{itemize}[label={}, leftmargin=*]
+      \item $\forall x \in$ good cars, notCheap($x$).
+      \item \( a \not \in \text{ good cars } \)
+      \item[$\therefore$] ${\sim}$notCheap($a$)
+      \end{itemize}
+
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{22.}]
+  Indicate whether the arguments in 21--27 are valid or invalid.
+  Support your answers by drawing diagrams.
+
+  \begin{itemize}[label={}, leftmargin=*]
+  \item All discrete mathematics students can tell a valid argument from an invalid one.
+  \item All thoughtful people can tell a valid argument from an invalid one.
+  \item[$\therefore$] All discrete mathematics students are thoughtful.
+  \end{itemize}
+
+  \begin{solution}
+    The argument is invalid.
+
+    Let V($x$) = ``can tell a valid argument from an invalid one,''
+    $D$ = ``discrete mathematics students,''
+    and $T$ = ``thoughtful people.''
+
+    The argument has the form
+    \begin{itemize}[label={}, leftmargin=*]
+    \item \( \forall x \in D, V(x) \)
+    \item \( \forall x \in T, V(x) \)
+    \item[$\therefore$] \( \forall x \in D, x \in T \)
+    \end{itemize}
+
+    \begin{itemize}[label={}, leftmargin=*]
+    \item \( \forall x, D(x) \to V(x) \)
+    \item \( \forall x, T(x) \to V(x) \)
+    \item[$\therefore$] \( \forall x, D(x) \implies T(x) \)
+    \end{itemize}
+
+    The conclusion claims that discrete mathematics students are a subset of thoughtful people.
+    However, the hypotheses leave open the possibility that there are discrete mathematics students who are not thoughtful people or thoughtful people who are not discrete mathematics students.
+
+    If the second statement had been \( \forall x, V(x) \to T(x) \) the argument form would have been valid by universal transitivity.
+
+    % There is no hypothesis about the relationship beteen discrete mathematics students and thoughtful people.
+    % There could be discrete mathematics students who are not thoughtful people and there could be thoughtful people who are not discrete mathematics students.
+  \end{solution}
+
+
+\item[\textbf{28.}]
+  In exercises 28–32, reorder the premises in each of the arguments to show that the conclusion follows as a valid consequence from the premises.
+  It may be helpful to rewrite the statements in if-then form and replace some of them by their contrapositives.
+  Exercises 28--30 refer to the kinds of tarski worlds discussed in examples 3.1.13 and 3.3.1.
+  Exercises 31 and 32 are adapted from \textit{Symbolic Logic} by Lewis Carroll.
+
+  \begin{enumerate}[label=\arabic*.]
+  \item Every object that is to the right of all the blue objects is above all the triangles.
+  \item If an object is a circle, then it is to the right of all the blue objects.
+  \item If an object is not a circle, then it is not gray.
+  \item[$\therefore$] All the gray objects are above all the triangles.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label=\arabic*.]
+    \item If an object is gray, then it is a circle.  (contrapositive to 3)
+    \item If an object is a circle, then it is to the right of all the blue objects.
+    \item Every object that is to the right of all the blue objects is above all the triangles.
+    \item[$\therefore$] All the gray objects are above all the triangles.
+    \end{enumerate}
+  \end{solution}
+
+  % Let C(x) = ``x is a circle'', G(x) = ``x is gray'', R(x, y) = ``x is to the right of y''
+
+  The argument has the form of a universal transitive argument and is therefore valid.
+
+\end{enumerate}

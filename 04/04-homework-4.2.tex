@@ -1,0 +1,239 @@
+\section*{Chapter 4.2}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}]
+  Prove the statements in 1--11.
+  In each case use only the definitions of the terms and the assumptions listed on page 161,
+  not any previously established properties of odd and even integers.
+  Follow the directions given in this section for writing proofs of universal statements.
+
+  For every integer $n$, if $n$ is odd then $3n + 5$ is even.
+
+  \begin{solution}
+    An integer $x$ is even if, and only if, $x$ equals twice some integer.
+    Show that $3n + 5$ is even by the definition of even:
+    $3n + 5 = 2r$ for some integer $r$.
+
+    \begin{enumerate}[label=\arabic*.]
+    \item Suppose that $n$ is any [particular but arbitrarily chosen] odd integer.
+    \item By definition of odd, \( n = 2r + 1 \) for some integer $r$.
+    \item Then \( 3n + 5 = 3(2r + 1) + 5 \) by substitution.
+    \item \( = 6r + 3 + 5 \) by distribution.
+    \item \( = 6r + 8 \) by addition.
+    \item \( = 2(3r + 4) \) by factoring out 2.
+    \item Let \( t = 3r + 4 \).
+    \item Then $t$ is an integer because the products and sums of integers are integers.
+    \item And \( 3n + 5 = 2(3r + 4) = 2t \) by substitution.
+    \item Therefore, \( 3n + 5 \) is even by the definition of even.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{7.}]
+  The difference between the squares of any two consecutive integers is odd.
+
+  \begin{solution}
+    An integer $x$ is odd if, and only if, $x$ equals twice some integer plus one.
+    Consecutive integers are $n$ and $n + 1$ and the difference between the squares of two consecutive integers can be written as \( (n + 1)^2 - n^2\).
+    Show that \( (n + 1)^2 - n^2 \) is odd for any integer $n$ by the definition of odd:
+    \( (n + 1)^2 - n^2 = 2r + 1 \) for some integer $r$.
+
+    \begin{enumerate}[label=\arabic*.]
+    \item Suppose that $n$ is any [particular but arbitrarily chosen] integer.
+    % \item Then $n$ and $n + 1$ are consecutive integers by the definition of consecutive integers.
+    \item Refactor the difference of the two squares so that it conforms to the one used to define odd integers:
+      \begin{align*}
+        (n + 1)^2 - n^2
+        &= n^2 + 2n + 1 - n^2 \tag*{expand} \\
+        &= 2n + 1 \tag*{combine like terms}
+      \end{align*}
+    \item Let \( r = n \).
+    \item Then $r$ is an integer.
+    \item  \( (n + 1)^2 - n^2 = 2r + 1 \) by substitution.
+    \item Therefore, \( (n + 1)^2 - n^2 \) is odd by the definition of odd.
+    \end{enumerate}
+
+    PS Using \( n^2 - (n + 1)^2 \) for the difference formula also works, but it was less intuitive because it simplified to \( 2(-n - 1) + 1 \) (instead of \( 2n + 1 \)).
+    \begin{align*}
+      n^2 - (n + 1)^2
+      &= n^2 - (n^2 + 2n + 1) \\
+      &= n^2 - n^2 - 2n - 1 \\
+      &= -2n - 1 \\
+      &= -2n - 1 - 1 + 1 \\
+      &= -2n - 2 + 1 \\
+      &= 2(-n - 1) + 1
+    \end{align*}
+  \end{solution}
+
+
+\item[\textbf{12.}]
+  Prove that the statements in 12--14 are false.
+
+  There exists an integer $m \ge 3$ such that $m^2 - 1$ is prime.
+
+  \begin{solution}
+    To disprove a statement, prove its negation is true.
+    \begin{quote}
+      For all integers $m$, if $m \ge 3$, then $m^2 - 1$ is not prime.
+    \end{quote}
+    % That is, demonstrate that $m^2 - 1$ is composite for any integer $m \ge 3$.
+
+    % By definition, an integer $x$ is composite if, and only if, $x > 1$ and $x = rs$ for some integers $r$ and $s$ with $1 < r < x$ and $1 < s < x$.
+
+    % So demonstrate that $m^2 - 1$ can be factored into $r$ and $s$ where $1 < r < m^2 - 1$ and $1 < s < m^2 - 1$.
+
+
+    By definition, an integer $x$ is prime if, and only if,
+    $x > 1$ and for all positive integers $r$ and $s$, if $x = rs$, then either $r$ or $s$ equals $x$.
+    So demonstrate that $m^2 - 1$ can be factored into $r$ and $s$ where $r \ne m^2 - 1$ and $s \ne m^2 - 1$.
+
+
+    \begin{enumerate}[label=\arabic*.]
+    \item Suppose that $m$ is any [particular but arbitrarily chosen] integer such that $m \ge 3$.
+    \item $m^2 - 1$ factors to \( (m + 1)(m - 1) \).
+    \item Let $r = m + 1$ and $s = m - 1$.
+    \item Then $r$ and $s$ are integers because the sums and differences of integers are integers.
+    \item And \( m^2 - 1 = (m + 1)(m - 1) = rs \) by substitution.
+    \item Since $m \ge 3$, $1 < r$ because $r = m + 1 \ge 4$ and $1 < s$ because $s = m - 1 \ge 2$.
+    \item Since $s \ge 2$, $r < rs$ because $rs \ge r \cdot 2$
+      and since $r \ge 4$, $s < rs$ because $rs \ge 4 \cdot s$.
+    \item Therefore, $m^2 - 1$ is the product of two integers $rs$, $r \ne m^2 - 1$, $s \ne m^2 - 1$.  That is, $m^2 - 1$ is not prime by definition of prime.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{15.}]
+  Find the mistakes in the “proofs” shown in 15--19.
+
+  \textbf{Theorem:} For every integer $k$, if $k > 0$ then $k^2 + 2k + 1$ is composite.
+
+  \textbf{``Proof'':} For $k = 2$, $k > 0$, and $k^2 + 2k + 1 = 2^2 + 2 \cdot 2 + 1 = 9$.
+  And since $9 = 3 \cdot 3$, then $9$ is composite.
+  Hence the theorem is true.
+
+  \begin{solution}
+    The proof makes the mistake of ``arguing from examples.''
+    That is, it demonstrates that $k^2 + 2k + 1$ is composite for the particular value $k = 2$,
+    but not for any value of $k > 0$.
+
+    The argument should begin by assuming nothing about $k$ except that it is a positive integer
+    and demonstrate that the form \( k^2 + 2k + 1 = (k + 1)^2 \) is composite when $k > 0$.
+  \end{solution}
+
+
+\item[\textbf{16.}]
+  \textbf{Theorem:}
+  The difference between any odd integer and any even integer is odd.
+
+  \textbf{``Proof:''}
+  Suppose $n$ is any odd integer, and $m$ is any even integer.
+  By definition of odd, $n = 2k + 1$ where $k$ is an integer,
+  and by definition of even, $m = 2k$ where $k$ is an integer.
+  Then
+  \[
+    n - m = (2k + 1) - 2k = 1
+  \]
+  and $1$ is odd.
+  Therefore, the difference between any odd integer and any even integer is odd.
+
+  \begin{solution}
+    The proof makes the mistake of ``using the same letter to mean two different things.''
+
+    It should use $n = 2k + 1$ for the odd integer and $m = 2j$ for the even integer.
+    And the resulting equation should be
+    \begin{align*}
+      n - m &= (2k + 1) - 2j \\
+            &= 2k - 2j + 1 \\
+            &= 2(k - j) + 1
+    \end{align*}
+    which has the form $2r + 1$ from the definition of odd.
+  \end{solution}
+
+
+\item[\textbf{17.}]
+  \textbf{Theorem:}
+  For every integer $k$, if $k > 0$ then $k^2 + 2k + 1$ is composite.
+
+  \textbf{``Proof:''}
+  Suppose $k$ is any integer such that $k > 0$.
+  If $k^2 + 2k + 1$ is composite,
+  then $k^2 + 2k + 1 = rs$
+  for some integers $r$ and $s$ such that
+  \[
+    1 < r < k^2 + 2k + 1
+  \]
+  and
+  \[
+    1 < s < k^2 + 2k + 1
+  \]
+  Since \( k^2 + 2k + 1 = rs \)
+  and both $r$ and $s$ are strictly between $1$ and $k^2 + 2k + 1$,
+  then $k^2 + 2k + 1$ is not prime.
+  Hence, $k^2 + 2k + 1$ is composite as was to be shown.
+
+  \begin{solution}
+    The proof makes the mistake of ``confusion between what is to be known and what is still to be shown.''
+
+    The proof needs to demonstrate that there are, in fact, integers  $r$ and $s$ such that $1 < r < rs$ and $1 < s < rs$.
+  \end{solution}
+
+
+\item[\textbf{22.}]
+  In 20--38 determine whether the statement is true or false.
+  Justify your answer with a proof or a counterexample, as appropriate.
+  In each case use only the definitions of the terms and the assumptions listed on page 161,
+  not any previously established properties.
+
+  For all integers $a$ and $b$, $4a + 5b + 3$ is even.
+
+  \begin{solution}
+    The statement is:
+    \begin{quote}
+      $\forall$ integers $a$, $\forall$ integers $b$, $4a + 5b +3$ is even.
+    \end{quote}
+    The statement is false and can be disproved by proving the negation:
+    \begin{quote}
+      $\exists$ integer $a$, $\exists$ integer $b$ such that $4a + 5b + 3$ is not even.
+    \end{quote}
+
+    A sum is even when it has an even number of odd terms and odd when it has an odd number of odd terms.
+    So $4a + 5b + 3$ will be even when $5b$ is odd and odd when $5b$ is even, since $4a$ is always even and $3$ is always odd.
+    Prove the negation using any integer for $a$ and an integer $b$ that makes $5b$ even.
+
+    \begin{enumerate}[label=\arabic*.]
+    \item Let $a = 0$ and $b = 0$, which are both integers.
+    \item Then $4(0) + 5(0) + 3 = 0 + 0 + 3 = 3$ by substitution and arithmetic.
+    \item Suppose $3$ is even.  By definition of even, $3 = 2r$ for some integer $r$.
+    \item But then $r = 3/2$, which is not an integer.  Thus $3$ is not even.
+    \item Therefore, there are integers $a$ and $b$ such that $4a + 5b + 3$ is not even.
+    \item Since, the negation is proved, the initial statement is false.
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{29.}]
+  For every integer $n$, if $n$ is prime then $(-1)^n = -1$.
+
+  \begin{solution}
+    The statement is false and can be disproved by proving the negation.
+
+    The statement is
+    \begin{quote}
+      $\forall$ integer $n$, $n$ is prime $\to$ $(-1)^n = -1$
+    \end{quote}
+    and the negative is
+    \begin{quote}
+      $\exists$ integer $n$ such that $n$ is prime and $(-1)^n \ne -1$.
+    \end{quote}
+
+    \begin{enumerate}[label=\arabic*.]
+    \item Let $n = 2$, which is an integer.
+    \item $n = 2$ is prime by the definition of prime:
+      $n = 2 > 1$ and for all positive integers $r$ and $s$, if $2 = rs$ then $r = 2$ or $s= 2$.  The only ways to factor $2$ are $2 = 1 \cdot 2$ and $2 = 2 \cdot 1$.
+    \item $(-1)^n = (-1)^2 = 1 \ne -1$ by substitution and arithmetic.
+    \item Therefore, $n = 2$ is an integer that is prime and $(-1)^n \ne -1$.
+    \item Since the negative is proved, the original statement is false.
+    \end{enumerate}
+  \end{solution}
+\end{enumerate}

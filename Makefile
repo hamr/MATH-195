@@ -1,7 +1,7 @@
 PROJECT_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
-SRCS := 01/01-homework.tex 02/02-homework.tex 03/03-homework.tex
+SRCS := 01/01-homework.tex 02/02-homework.tex 03/03-homework.tex 04/04-homework.tex
 TARGETS := $(patsubst %.tex, %.pdf, $(SRCS))
-INCLUDES := include/preamble.tex
+INCLUDES := .git/gitHeadInfo.gin include/preamble.tex
 
 .PHONY: help
 help: ## Display available commands
@@ -22,11 +22,15 @@ clean:  ## Remove generated files
 hooks:
 	$(PROJECT_DIR)/scripts/make-gitHeadInfo.gin
 
-01/01-homework.pdf: 01/01-homework.tex .git/gitHeadInfo.gin ## homework for module 1
+01/01-homework.pdf: 01/01-homework.tex .git/gitHeadInfo.gin ## Module 1 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
 
-02/02-homework.pdf: 02/02-homework.tex .git/gitHeadInfo.gin ## homework for module 2
+02/02-homework.pdf: 02/02-homework.tex .git/gitHeadInfo.gin ## Module 2 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
 
-03/03-homework.pdf: 03/03-homework.tex 03/03-homework-3.1.tex 03/03-homework-3.2.tex 03/03-homework-3.3.tex .git/gitHeadInfo.gin $(INCLUDES) ## homework for module 2
+03/03-homework.pdf: 03/03-homework.tex 03/03-homework-3.1.tex 03/03-homework-3.2.tex 03/03-homework-3.3.tex $(INCLUDES) ## Module 3 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
+
+04/04-homework.pdf: 04/04-homework.tex 04/04-homework-3.4.tex 04/04-homework-4.1.tex 04/04-homework-4.2.tex 04/04-homework-4.3.tex $(INCLUDES) ## Module 4 homework
+	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
+

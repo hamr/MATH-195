@@ -1,0 +1,385 @@
+\section*{Chapter 4.3}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{2.}]
+  The numbers in 1--7 are all rational.
+  Write each number as a ratio of two integers.
+
+  $4.6037$
+
+  \begin{solution}
+    \[
+      \frac{46037}{10000}
+    \]
+  \end{solution}
+
+
+\item[\textbf{4.}]
+  $0.37373737\ldots$
+
+  \begin{solution}
+    \begin{align*}
+      x &= 0.37373737\ldots \\
+      100x &= 37.37373737\ldots \\
+      100x - x &= 37.37373737\ldots = 0.37373737\ldots \\
+      99x &= 37 \\
+      x &= \boxed{ \frac{37}{99} }
+    \end{align*}
+  \end{solution}
+
+
+\item[\textbf{7.}]
+  $52.4672167216721\ldots$
+
+  \begin{solution}
+    \begin{align*}
+      52.4672167216721\ldots &= 52.4 + 0.0672167216721\ldots \\
+                        &= 52.4 + 0.1 \cdot 0.672167216721\ldots \\
+                        &= \frac{524}{10} + \frac{1}{10} \cdot 0.672167216721\ldots \\
+      \intertext{$0.672167216721\ldots$ as a rational number}
+      x &= 0.672167216721\ldots \\
+      10000x &= 6721.67216721\ldots \\
+      10000x - x &= 6721 \\
+      9999x &= 6721 \\
+      x &= \frac{6721}{9999} \\
+      % 0.0672167216721\ldots &= \frac{6721}{9999}  \cdot \frac{1}{10} = \frac{6721}{99990} \\
+      \intertext{$52.4672167216721\ldots$ as a rational number}
+      52.4672167216721\ldots &= \frac{524}{10} + \frac{1}{10} \cdot \frac{6721}{9999} \\
+                        &= \frac{524 \cdot 9999}{99990} + \frac{6721}{99990} \\
+                        &= \frac{5239476}{99990} + \frac{6721}{99990} \\
+                        &= \boxed{\frac{5246197}{99990}}
+    \end{align*}
+  \end{solution}
+
+
+\item[\textbf{15.}]
+  Determine which of the statements in 15--19 are true and which are false.
+  Prove each true statement directly from the definitions,
+  and give a counterexample for each false statement.
+  For a statement that is false, determine whether a small change would make it true.
+  If so, make the change and prove the new statement.
+  Follow the directions for writing proofs on page 173.
+
+  The product of any two rational numbers is a rational number.
+
+  \begin{solution}
+    The statement is true.
+
+    This problem is almost the same as Theorem 4.3.2,
+    ``The sum of any two rational numbers is rational.''
+    It uses multiplication instead of addition.
+
+    \textbf{Theorem.}
+    $\forall$ rational numbers $r$ and $s$, $r \cdot s$ is a rational number.
+
+    \textbf{Proof.}
+    \begin{enumerate}[label=\arabic*., noitemsep]
+    \item Suppose that $r$ and $s$ are any rational numbers.
+
+    \item By definition of rational,
+      \( r = \frac{a}{b} \) where $a$ and $b$ are integers and $b \ne 0$
+      and \( s = \frac{c}{d} \) where $c$ and $d$ are integers and $d \ne 0$.
+
+    \item Thus by substitution and arithmetic:
+      \[
+        r \cdot s = \frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}
+      \]
+
+    \item Let $p = ac$ and $q = bd$.
+
+    \item Then $p = ac$ and $q = bd$ are integers because the products of integers are integers.
+
+    \item And $q = bd \ne 0$ by the Zero Product Property.
+
+    \item We have \[ r \cdot s = \frac{ac}{bd} = \frac{p}{q} \] where $p$ and $q$ are integers and $q \ne 0$.
+
+    \item Therefore $r \cdot s$ is rational by the definition of a rational number. $\qed$
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{18.}]
+  If $r$ and $s$ are any two rational numbers, then $\frac{r + s}{2}$ is rational.
+
+  \begin{solution}
+    The statement is true.
+
+    The solution is the same as Theorem 4.3.2 ``The sum of any two rational numbers is rational''
+    except that it divides the sum by the integer two.
+
+    \textbf{Theorem.} For all rational numbers $r$ and $s$, \( \frac{r + s}{2} \) is rational.
+
+    \textbf{Proof.}
+    \begin{enumerate}[label=\arabic*., noitemsep]
+    \item Suppose that $r$ and $s$ are any rational numbers.  [Show that \( \frac{r + s}{2} \) is rational.]
+
+    \item By definition of rational,
+      $r = \frac{a}{b}$ and $s = \frac{c}{d}$ for some integers $a$, $b$, $c$, $d$ with $b \ne 0$ and $d \ne 0$.
+
+    \item Likewise, $2$ is an integer.
+
+    \item Thus by substitution and arithmetic:
+      \begin{align*}
+        \frac{r + s}{2} &= \frac{\frac{a}{b} + \frac{c}{d}}{2} = \left( \frac{a}{b} + \frac{c}{d} \right) \cdot \frac{1}{2}\\
+                        &= \frac{ad + cb}{bd} \cdot \frac{1}{2} = \frac{ad + cb}{2bd}
+      \end{align*}
+
+    \item Let $p = ad + cb$ and $q = 2bd$.
+
+    \item Then $p$ and $q$ are integers because sums and products of integers are integers.
+
+    \item And $q = 2bd \ne 0$ by the Zero Product Property since $2 \ne 0$, $b \ne 0$, and $d \ne 0$.
+
+    \item We have \[
+        \frac{r + s}{2} = \frac{ad + cb}{2bd} = \frac{p}{q}
+      \] where $p$ and $q$ are integers and $q \ne 0$.
+
+    \item Therefore $\frac{r + s}{2}$ is rational by definition of a rational number. $\qed$
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{28.}]
+  Suppose $a$, $b$, $c$, and $d$ are integers and $a \ne c$.
+  Suppose also that $x$ is a real number that satisfies the equation
+  \[
+    \frac{ax + b}{cx + d} = 1
+  \]
+  Must $x$ be rational? If so, express $x$ as a ratio of two integers.
+
+  \begin{solution}
+    Yes, $x$ is rational.  $x$ is the ratio: \( \frac{d - b}{a - c} \).
+
+    \textbf{Theorem.}
+    $\forall$ integers $a$, $b$, $c$, $d$ and real number $x$
+    if $a \ne c$ and \( \frac{ax + b}{cx + d} = 1 \),
+    then $x$ is rational.
+
+    \textbf{Proof.}
+    \begin{enumerate}[label=\arabic*., noitemsep]
+    \item Suppose $a$, $b$, $c$, and $d$ are integers and $a \ne c$.
+      Suppose also that $x$ is a real number that satisfies the equation
+      \[
+        \frac{ax + b}{cx + d} = 1
+      \]
+      [Show that $x$ is rational.]
+
+    \item We have
+      \begin{align*}
+        \frac{ax + b}{cx + d} &= 1 \\
+        ax + b &= cx + d \tag*{multiply both sides by $cx + d$} \\
+        ax - cx &= d - b \tag*{subtract} \\
+        x(a - c) &= d - b \tag*{factor} \\
+        x &= \frac{d - b}{a - c} \tag*{divide}
+      \end{align*}
+
+    \item Let \( p = d - b \) and \( q = a - c \).
+
+    \item Then \( p = d - b \) and \( q = a - c \) are integers because differences of integers are integers.
+
+    \item And \( q = a - c \ne 0 \) because it is hypothesized that \( a \ne c \) by subtraction
+      \begin{align*}
+        a &\ne c \\
+        a - c &\ne 0
+      \end{align*}
+
+    \item We have \( x = \frac{d - b}{a - c} = \frac{p}{q} \) where $p$ and $q$ are integers and $q \ne 0$.
+
+    \item Therefore,
+      $\forall$ integers $a$, $b$, $c$, $d$ and real number $x$
+      if $a \ne c$ and \( \frac{ax + b}{cx + d} = 1 \),
+      then $x$ is rational.
+      $\qed$
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{31.}]
+  Prove that if a real number $c$ satisfies a polynomial equation of the form
+  \[
+    r_3x^3 + r_2x^2 + r_1x + r_0 = 0
+  \]
+  where $r_0$, $r_1$, $r_2$, and $r_3$ are rational numbers,
+  then $c$ satisfies an equation of the form
+  \[
+    n_3x^3 + n_2x^2 + n_1x + n_0 = 0
+  \]
+  where $n_0$, $n_1$, $n_2$, and $n_3$ are integers.
+
+  \begin{solution}
+    \textbf{Theorem.}
+    $\forall$ rational numbers $r_3$, $r_2$, $r_1$, $r_0$ and real numbers $c$,
+    if \( r_3c^3 + r_2c^2 + r_1c + r_0 = 0 \),
+    then $\exists$ integers $n_3$, $n_2$, $n_1$, $n_0$
+    such that \( n_3c^3 + n_2c^2 + n_1c + n_0 = 0 \).
+
+    \textbf{Proof.}
+    \begin{enumerate}[label=\arabic*., noitemsep]
+    \item Suppose that $r_3$, $r_2$, $r_1$, $r_0$ are any rational numbers
+      and $c$ is any real number
+      such that \( r_3c^3 + r_2c^2 + r_1c + r_0 = 0 \).
+      [Show that there are integers $n_0$, $n_1$, $n_2$, and $n_3$ such that \( n_3c^3 + n_2c^2 + n_1c + n_0 = 0 \).]
+
+    \item By the definition of rational,
+      for each $i$ in $3, 2, 1, 0$,
+      there are integers $a_i$ and $b_i$ such that \( b_i \ne 0 \) and \( r_i = \frac{a_i}{b_i} \).
+
+    \item By substitution and arithmetic, we have
+      \begin{align*}
+        0 &= r_3c^3 + r_2c^2 + r_1c + r_0 \\
+          &= \frac{a_3}{b_3} c^3 + \frac{a_2}{b_2} c^2 + \frac{a_1}{b_1} c + \frac{a_0}{b_0} \tag*{substitute} \\
+          &= \frac{a_3 b_2 b_1 b_0 c^3 + a_2 b_3 b_1 b_0 c^2 + a_1 b_3 b_2 b_0 c + a_0 b_3 b_2 b_1 }{b_0 b_1 b_2 b_3} \tag*{common denominator} \\
+        \intertext{The numerator must equal zero because \( b_0 b_1 b_2 b_3 \ne 0 \)}
+        0  &= a_3 b_2 b_1 b_0 c^3 + a_2 b_3 b_1 b_0 c^2 + a_1 b_3 b_2 b_0 c + a_0 b_3 b_2 b_1
+      \end{align*}
+
+    \item Let
+      \begin{align*}
+        n_3 &= a_3 b_2 b_1 b_0 \\
+        n_2 &= a_2 b_3 b_1 b_0 \\
+        n_1 &= a_1 b_3 b_2 b_0 \\
+        n_0 &= a_0 b_3 b_2 b_1
+      \end{align*}
+
+    \item Then $n_3$, $n_2$, $n_1$, and $n_0$ are integers because the products of integers are integers.
+
+    \item By substitution, we have
+      \begin{align*}
+        &= a_3 b_2 b_1 b_0 c^3 + a_2 b_3 b_1 b_0 c^2 + a_1 b_3 b_2 b_0 c + a_0 b_3 b_2 b_1 \\
+        &= n_3c^3 + n_2c^2 + n_1c + n_0 = 0
+      \end{align*}
+
+    \item Therefore,
+      $\forall$ rational numbers $r_3$, $r_2$, $r_1$, $r_0$ and real numbers $c$,
+      if \( r_3c^3 + r_2c^2 + r_1c + r_0 = 0 \),
+      then $\exists$ integers $n_3$, $n_2$, $n_1$, $n_0$
+      such that \( n_3c^3 + n_2c^2 + n_1c + n_0 = 0 \).
+      $\qed$
+    \end{enumerate}
+  \end{solution}
+
+
+\item[\textbf{32.}]
+  Definition: A number $c$ is called a \textbf{root} of a polynomial $p(x)$ if, and only if, $p(c) = 0$.
+
+  Prove that for every real number $c$,
+  if $c$ is a root of a polynomial with rational coefficients,
+  then $c$ is a root of a polynomial with integer coefficients.
+
+  \begin{solution}
+    The statement is literally,
+    \begin{quote}
+      $\forall$ real number $c$,
+      if $\exists$ a polynomial $p$ with rational coefficients such that $p(c) = 0$,
+      then $\exists$ a polynomial $q$ with integer coefficients such that $q(c) = 0$.
+    \end{quote}
+    Since the hypothesis asserts that the polynomial exists,
+    the statement can be rewritten with a universal quantifier
+    \begin{quote}
+      $\forall$ real number $c$,
+      $\forall$ polynomials $p$ with rational coefficients such that $p(c) = 0$,
+      $\exists$ a polynomial $q$ with integer coefficients such that $q(c) = 0$.
+    \end{quote}
+
+    \textbf{Theorem}.
+    $\forall$ real numbers $c$,
+    $\forall$ polynomials $p$ with rational coefficients,
+    if $p(c) = 0$,
+    then $\exists$ a polynomial $q$ with integer coefficients such that $q(c) = 0$.
+
+    \textbf{Proof.}
+    \begin{enumerate}[label=\arabic*., noitemsep]
+    \item Suppose that $c$ is any real number
+      and $p$ is any polynomial with rational coefficients such that $p(c) = 0$.
+      [Show that there is a polynomial $q$ with integer coefficients such that \( q(c) = 0 \).]
+
+    \item By definition of polynomial,
+      $p(x)$ has $n$ number of rational coefficients \( r_0, r_1, r_2, \dots,  r_n, \)
+      such that
+      \[
+        p(x) = r_n x^n + \cdots + r_2 x^2 + r_1 x + r_0
+      \]
+      where $n$ is some non-negative integer.
+
+      For $x = c$
+      \[
+        p(c) = r_n c^n + \cdots + r_2 c^2 + r_1 c + r_0 = 0
+      \]
+
+    \item By definition of rational, for each $i$ in $0 \ldots n$ we have
+      \( r_i = \frac{a_i}{b_i} \) where $a_i$ and $b_i$ are integers and $b_i \ne 0$.
+
+    \item By substitution and arithmetic, we have
+      \begin{align*}
+        0
+        &= r_n c^n + \cdots + r_2 c^2 + r_1 c + r_0 \\
+        &= \frac{a_n}{b_n} c^n + \cdots + \frac{a_2}{b_2} c^2 + \frac{a_1}{b_1} c + \frac{a_0}{b_0}
+          \tag*{substitute} \\
+        &= \frac{a_n \cdots  b_2 b_1 b_0 c^n + \cdots + a_2 b_{n} \cdots b_1 b_0 c^2 + a_1 b_n \cdots b_2 b_0 c + a_0 b_n \cdots b_2 b_1 }{b_0 b_1 b_2 \cdots b_n}
+          \tag*{common denominator}
+      \end{align*}
+
+    \item Since \( b_n \ne 0, \ldots, b_2 \ne 0, b_1 \ne 0, b_0 \ne 0 \), the denominator is not zero because of the Zero Product Property.
+
+    \item Multiply both sides by the value of the denominator.
+      \[
+        0 = a_n \cdots  b_2 b_1 b_0 c^3 + a_2 b_{n} \cdots b_1 b_0 c^2 + a_1 b_n \cdots b_2 b_0 c + a_0 b_n \cdots b_2 b_1
+      \]
+
+    \item Let
+      \begin{align*}
+        m_n &= a_n b_{\cdots} b_2 b_1 b_0 \\
+        \cdots & \\
+        m_2 &= a_2 b_n b_{\cdots} b_1 b_0 \tag{without $b_2$}\\
+        m_1 &= a_1 b_n b_{\cdots} b_2 b_0 \tag{without $b_1$}\\
+        m_0 &= a_0 b_n b_{\cdots} b_2 b_1 \tag{without $b_0$}
+      \end{align*}
+
+    \item Then $m_n$, $\ldots$, $m_2$, $m_1$, and $m_0$ are integers because the products of integers are integers.
+
+    \item By substitution, we have
+      \[
+        p(c) = m_nc^n + \cdots + m_2c^2 + m_1c + m_0 = 0
+      \]
+ % r_nc^n + \cdots + r_2c^2 + r_1c + r_0 \\
+ %        &= a_n \cdots b_2 b_1 b_0 c^n + \cdots + a_2 b_n \cdots b_1 b_0 c^2 + a_1 b_n \cdots b_2 b_0 c + a_0 b_n \cdots b_2 b_1 \\
+ %        &= i_nc^n + \cdots + i_2c^2 + i_1c + i_0 = 0
+
+ %        p(c) &= r_nc^n + \cdots + r_2c^2 + r_1c + r_0 \\
+ %        &= a_n \cdots b_2 b_1 b_0 c^n + \cdots + a_2 b_n \cdots b_1 b_0 c^2 + a_1 b_n \cdots b_2 b_0 c + a_0 b_n \cdots b_2 b_1 \\
+ %        &= i_nc^n + \cdots + i_2c^2 + i_1c + i_0 = 0
+      % \end{align*}
+
+    \item Therefore,
+      $\forall$ real numbers $c$,
+      if $\exists$ polynomial function $p$ with rational coefficients and $p(c) = 0$,
+      then $\exists$ polynomial function $p$ with integer coefficients and $p(c) = 0$.
+    \end{enumerate}
+  \end{solution}
+
+
+
+\item[\textbf{38.}]
+  In 35--39 find the mistakes in the ``proofs'' that the sum of any two rational numbers is a rational number.
+
+  \textbf{``Proof:''}
+  Suppose r and s are rational numbers.
+  Then $r = a/b$ and $s = c/d$ for some integers $a$, $b$, $c$, and $d$ with $b \ne 0$ and $d \ne 0$ (by definition of rational).
+  Then
+  \[
+    r + s = \frac{a}{b} + \frac{c}{d}
+  \]
+  But this is a sum of two fractions, which is a fraction.
+  So $r - s$ is a rational number since a rational number is a fraction.
+
+  \begin{solution}
+    The proof jumps to the conclusion.  It has the following problems:
+    \begin{itemize}
+    \item It does not use algebra to derive the fractional form of $r + s$.
+    \item It does not establish that the sums and products are integers.
+    \item It does not establish that the denominator is not zero.
+    \item It confuses ``fraction'' with ``rational numbers.''  Fractions can be irrational numbers.
+    \end{itemize}
+  \end{solution}
+\end{enumerate}
