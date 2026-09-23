@@ -533,47 +533,156 @@
 
     $W$ and $Y$ are knights and the rest are knaves.
 
-    \textbf{Solution:}
-    Suppose $U$ is a knight. \\
-    What $U$ says is true:  none of us is a knight.  That is, $U$ is not a knight and $V$ is not a knight and $W$ is not a knight and $X$ is not a knight and $Y$ is not a knight and $Z$ is not a knight. \\
-    Contradiction: $U$ is a knight and $U$ is not a knight. \\
-    The supposition is false. \\
-    $U$ is not a knight. \\
-    $U$ is a knave. \\
-    % What $U$ says is false: it is not the case that none of them is a knight. \\
-    % $U$ is a knight
-    % or $V$ is a knight
-    % or $W$ is a knight
-    % or $X$ is a knight
-    % or $Y$ is a knight
-    % or $Z$ is a knight. (De Morgan) \\
+    \begin{solution}
+      The following takes the textbook's hint that $W$ and $Y$ are knights and that the rest are knaves.
 
-    Suppose $X$ is a knight. \\
-    What $X$ says is true: exactly five of us are knights. (definition of kight) \\
-    ${V, W, X, Y, Z}$ are knights (since $U$ is a knave) \\
-    What ${V, W, X, Y, Z}$ say is true (definition of kight)  \\
-    % What $V$ says is true: ``at least three of us are knights.'' \\
-    What $W$ says is true: ``at most three of us are knights.'' \\
-    Contradiction: ``exactly five'' vs ``at most three'' \\
-    What $X$ says is false. \\
-    $X$ is not a knight. \\
-    $X$ is a knave.
+      I'm pretty sure this isn't what is expected, but I wasn't sure how to handle something this complicated.
 
-    Suppose $V$ is a knight. \\
-    What $V$ says is true:  at least three of us are knights. \\
-    There are either three knights or four knights (since there are at least two knaves) \\
-    What two of ${W, Y, Z}$ say is true: at most three of us are knights; exactly two of us are knights; exactly one of us is a knight \\
-    Contradiction:  ``at least three'' contradicts ``exactly two'' and ``exactly one'' \\
-    % At least two of ${W, Y, Z}$ 
-    What $V$ says is false. \\
-    $V$ is a knave.
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose that $Y$ is a knight.
+                             & supposition \\
+          If $Y$ is a knight, they tell the truth.
+                             & definition of knight. \\
+          Therefore, what $Y$ says is true: there are exactly two knights.
+                             & modus ponens \\
+          Suppose the rest are knaves.
+                             & supposition \\
+          If $U$, $V$, $W$, $X$, $Z$ are knaves, they lie.
+                             & definition of knave \\
+          What $U$ says is false, so it is not the case that there are no knights.
+                             & modus ponens \\
+          What $V$ says is false, so it is not the case that there are at least three knights.
+                             & modus ponens \\
+          What $X$ says is false, so it is not the case that there are five knights.
+                             & modus ponens \\
+          What $Z$ says is false, so it is not the case that there is one knight.
+                             & modus ponens \\
+          What $W$ says is false, so it is not the case that there are at most three knights.
+                             & modus ponens \\
+          Contradiction:  there are exactly two knights vs it is false that there are at most three knights.
+                             & \\
+          A supposition is false: either $Y$ is not a knight or $W$ is not a knave.
+                             & rule of contradiction. \\
+          Suppose $W$ is not a knave.
+                             & Supposition \\
+          $W$ is a knight.
+                             & elimination \\
+          If $W$ is a knight, they tell the truth.
+                             & definition of knight. \\
+          What $W$ says is true: there are at most three knights.
+                             & modus ponens \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
 
-    Suppose $W$ is a knight. \\
-    One of ${Y, Z}$ are knights because if ``at most three'' is true then either ``exactly two'' or ``exactly one'' could be true. \\
-    But if ``exactly one'' is true, then ``at most three'' is also true. \\
-    $Z$ is a knave.
+    % For future reference, the following is a Claude-generated solution.
+    %
+    % \item
+    %   Finally, you meet a group of six natives, $U, V, W, X, Y, Z$, who speak to you as follows:
 
-    ${W, Y}$ are knights.
+    %   $U$ says: None of us is a knight. \\
+    %   $V$ says: At least three of us are knights. \\
+    %   $W$ says: At most three of us are knights. \\
+    %   $X$ says: Exactly five of us are knights. \\
+    %   $Y$ says: Exactly two of us are knights. \\
+    %   $Z$ says: Exactly one of us is a knight. \\
+    %   Which are knights and which are knaves?
+
+    %   \begin{solution}
+    %     $W$ and $Y$ are knights, and $U$, $V$, $X$, $Z$ are knaves.
+
+    %     \medskip
+    %     \noindent\textit{Step 1: $W$ is a knight, and at most three natives are knights.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         1. & Suppose $W$ is a knave. & supposition \\
+    %         2. & If $W$ is a knave, then what $W$ says is false. & definition of knave \\
+    %         3. & It is not the case that at most three of the natives are knights; that is, at least four are knights. & 1, 2, modus ponens \\
+    %         4. & What $Y$ says, ``exactly two of us are knights,'' is false. & 3 \\
+    %         5. & $Y$ is a knave. & 4, definition of knight (modus tollens), elimination \\
+    %         6. & What $Z$ says, ``exactly one of us is a knight,'' is false. & 3 \\
+    %         7. & $Z$ is a knave. & 6, definition of knight (modus tollens), elimination \\
+    %         8. & $W$, $Y$, and $Z$ are knaves, so only $U$, $V$, and $X$ could be knights; hence at most three are knights. & 1, 5, 7 \\
+    %         9. & Contradiction: at least four are knights and at most three are knights. & 3, 8 \\
+    %         10. & $W$ is not a knave. & 1--9, contradiction rule \\
+    %         11. & $W$ is a knight. & 10, elimination \\
+    %         12. & If $W$ is a knight, then what $W$ says is true. & definition of knight \\
+    %         13. & At most three of the natives are knights. & 11, 12, modus ponens \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Step 2: $V$ is a knave, and at most two natives are knights.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         14. & Suppose $V$ is a knight. & supposition \\
+    %         15. & If $V$ is a knight, then what $V$ says is true. & definition of knight \\
+    %         16. & At least three of the natives are knights. & 14, 15, modus ponens \\
+    %         17. & Exactly three of the natives are knights. & 13, 16 \\
+    %         18. & What $U$, $X$, $Y$, and $Z$ say are all false. & 17 \\
+    %         19. & $U$, $X$, $Y$, and $Z$ are knaves. & 18, definition of knight (modus tollens), elimination \\
+    %         20. & Only $V$ and $W$ could be knights, so at most two are knights. & 19 \\
+    %         21. & Contradiction: exactly three are knights and at most two are knights. & 17, 20 \\
+    %         22. & $V$ is not a knight. & 14--21, contradiction rule \\
+    %         23. & $V$ is a knave. & 22, elimination \\
+    %         24. & If $V$ is a knave, then what $V$ says is false. & definition of knave \\
+    %         25. & It is not the case that at least three are knights; that is, at most two are knights. & 23, 24, modus ponens \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Step 3: $Z$ is a knave, and exactly two natives are knights.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         26. & Suppose $Z$ is a knight. & supposition \\
+    %         27. & If $Z$ is a knight, then what $Z$ says is true. & definition of knight \\
+    %         28. & Exactly one of the natives is a knight. & 26, 27, modus ponens \\
+    %         29. & $W$ and $Z$ are two different knights, so at least two are knights. & 11, 26 \\
+    %         30. & Contradiction: exactly one is a knight and at least two are knights. & 28, 29 \\
+    %         31. & $Z$ is not a knight, so $Z$ is a knave. & 26--30, contradiction rule, elimination \\
+    %         32. & If $Z$ is a knave, then what $Z$ says is false. & definition of knave \\
+    %         33. & It is not the case that exactly one of the natives is a knight. & 31, 32, modus ponens \\
+    %         34. & At least one native is a knight, namely $W$. & 11 \\
+    %         35. & At least two of the natives are knights. & 33, 34 \\
+    %         36. & Exactly two of the natives are knights. & 25, 35 \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Step 4: $Y$ is a knight, and $U$ and $X$ are knaves.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         37. & What $Y$ says, ``exactly two of us are knights,'' is true. & 36 \\
+    %         38. & If $Y$ is a knave, then what $Y$ says is false. & definition of knave \\
+    %         39. & $Y$ is not a knave. & 37, 38, modus tollens \\
+    %         40. & $Y$ is a knight. & 39, elimination \\
+    %         41. & What $U$ says, ``none of us is a knight,'' is false. & 11 \\
+    %         42. & $U$ is a knave. & 41, definition of knight (modus tollens), elimination \\
+    %         43. & What $X$ says, ``exactly five of us are knights,'' is false. & 36 \\
+    %         44. & $X$ is a knave. & 43, definition of knight (modus tollens), elimination \\
+    %         45. & $W$ and $Y$ are knights, and $U$, $V$, $X$, and $Z$ are knaves. & 11, 23, 31, 40, 42, 44 \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Verification.} With $W$ and $Y$ knights and $U$, $V$, $X$, $Z$ knaves,
+    %     exactly two of the six natives are knights.
+    %     Then $U$'s statement (``none'') is false, $V$'s (``at least three'') is false,
+    %     $W$'s (``at most three'') is true, $X$'s (``exactly five'') is false,
+    %     $Y$'s (``exactly two'') is true, and $Z$'s (``exactly one'') is false.
+    %     Each knight speaks truly and each knave speaks falsely, so this assignment is consistent.
+    %     Since every step above was forced, it is the only possible assignment.
+    %   \end{solution}
 
 
   \end{enumerate}

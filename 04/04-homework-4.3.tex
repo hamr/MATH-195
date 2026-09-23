@@ -338,10 +338,15 @@
 
     \item Then $m_n$, $\ldots$, $m_2$, $m_1$, and $m_0$ are integers because the products of integers are integers.
 
-    \item By substitution, we have
+    \item By substitution, we have the poynomial
       \[
-        p(c) = m_nc^n + \cdots + m_2c^2 + m_1c + m_0 = 0
+        m_nc^n + \cdots + m_2c^2 + m_1c + m_0 = 0
       \]
+      where the polynomial function $q$ is
+      \[
+        q(x) = m_nx^n + \cdots + m_2x^2 + m_1x + m_0 = 0
+      \]
+
  % r_nc^n + \cdots + r_2c^2 + r_1c + r_0 \\
  %        &= a_n \cdots b_2 b_1 b_0 c^n + \cdots + a_2 b_n \cdots b_1 b_0 c^2 + a_1 b_n \cdots b_2 b_0 c + a_0 b_n \cdots b_2 b_1 \\
  %        &= i_nc^n + \cdots + i_2c^2 + i_1c + i_0 = 0
@@ -353,8 +358,9 @@
 
     \item Therefore,
       $\forall$ real numbers $c$,
-      if $\exists$ polynomial function $p$ with rational coefficients and $p(c) = 0$,
-      then $\exists$ polynomial function $p$ with integer coefficients and $p(c) = 0$.
+      $\forall$ polynomials $p$ with rational coefficients,
+      if $p(c) = 0$,
+      then $\exists$ a polynomial $q$ with integer coefficients such that $q(c) = 0$.
     \end{enumerate}
   \end{solution}
 

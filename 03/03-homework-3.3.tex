@@ -116,9 +116,9 @@
 
     \item Negation:
       \begin{align*}
-        & {\sim}( \forall x \in D,& \exists y \in E \text{ such that } xy \ge y ) \\
-        \equiv & \exists x \in D& \text{ such that } {\sim}(\exists y \in E \text{ such that } xy \ge y) \\
-        \equiv & \exists x \in D& \text{ such that } \forall y \in E, xy < y
+        & {\sim}( \forall x \in D, \exists y \in E \text{ such that } xy \ge y ) \\
+        \equiv & \exists x \in D \text{ such that } {\sim}(\exists y \in E \text{ such that } xy \ge y) \\
+        \equiv & \exists x \in D \text{ such that } \forall y \in E, xy < y
       \end{align*}
 
       The statement $\forall x \text{ in } D, \exists y \text{ in } E$ such that $xy \ge y$ is true.
@@ -126,9 +126,9 @@
 
     \item Negation:
       \begin{align*}
-        & {\sim}( \exists x \in  D& \text{ such that} \forall y \in E, x \le y ) \\
-        \equiv & \forall x \in D,& {\sim}( \forall y \in E, x \le y ) \\
-        \equiv & \forall x \in D,& \exists y \in E \text{ such that } x > y
+        & {\sim}( \exists x \in  D \text{ such that} \forall y \in E, x \le y ) \\
+        \equiv & \forall x \in D, {\sim}( \forall y \in E, x \le y ) \\
+        \equiv & \forall x \in D, \exists y \in E \text{ such that } x > y
       \end{align*}
 
       The statement $\exists x \text{ in } D$ such that $\forall y \text{ in } E, x \le y$ is true.
@@ -380,7 +380,8 @@
       \exists x \in D \text{ such that } P(x)
     \]
 
-    Second, to add uniqueness, make another statement that considers all the values and $D$ and asserts that $P$ is true for $x$ and only for $x$.
+    Second, to add uniqueness, make another statement that considers all the values in $D$
+    and asserts that $P$ is true for $x$ and only for $x$.
     \[
       \forall y \in D, P(y) \to y = x
     \]
@@ -388,7 +389,7 @@
 
     Finally, put the statements together:
     \[
-      \exists x \in D \text{ such that } ( P(x) \land \forall y \in D, P(y) \to y = x )
+      \exists x \in D \text{ such that } \big( P(x) \land \forall y \in D, P(y) \to y = x \big)
     \]
   \end{solution}
 \end{enumerate}
