@@ -1,0 +1,433 @@
+\section*{Chapter 2.4}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}]
+  Give the output signals for the circuits in 1--4 if the input signals are as indicated.
+
+  \begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{2.4.1-diag} % Do not include .png extension
+  \end{figure}
+
+  Input signals $P = 1$ and $Q = 1$.
+
+  \begin{solution}
+    $R = 1$
+
+    The circuit models the statement ``P or not Q''.
+
+    With input signals $P = 1$ and $Q = 1$, the statement evaluates to:
+    ``1 or not 1'' $\equiv$ ``1 or 0'' $\equiv$ ``1''.
+  \end{solution}
+
+\item[\textbf{5.}]
+  In 5–8, write an input/output table for the circuit in the referenced exercise.
+
+  Exercise 1.
+
+  \begin{solution}
+    $R$ is ``P or not Q'' evaluates to the following truth table.
+
+    \begin{center}
+      \begin{tabular}{c c | c}
+        \multicolumn{2}{c}{\textbf{input}} & \textbf{output} \\
+        $P$ & $Q$ & $R$ \\ \hline
+        1 & 1 & 1 \\
+        1 & 0 & 1 \\
+        0 & 1 & 0 \\
+        0 & 0 & 1 \\
+      \end{tabular}
+  \end{center}
+  \end{solution}
+
+\item[\textbf{9.}]
+  In 9–12, find the Boolean expression that corresponds to the circuit in the referenced exercise.
+
+  Exercise 1.
+
+  \begin{solution}
+    ``P or not Q'' is $P \lor {\sim}Q$.
+  \end{solution}
+
+
+\item[\textbf{15.}]
+  Construct circuits for the Boolean expressions in 13–17.
+
+  $P \lor ({\sim}P \land {\sim}Q)$
+
+  \begin{solution}
+    The following circuit diagram models $P \lor ({\sim}P \land {\sim}Q)$.
+
+    % \begin{center}
+    %   \begin{circuitikz}
+    %     % 1. Place the final OR gate (Stage 2)
+    %     \draw (6, 0.5) node[or port, label=above:\textbf{OR}] (myor) {};
+    %     % 2. Place the AND gate (Stage 1) aligned with the lower input of the OR gate
+    %     \draw (3.5, -0.5) node[and port, label=above:\textbf{AND}] (myand) {};
+    %     % 3. Place the NOT gates spread out vertically to prevent overlap
+    %     \draw (0.5, 0.2) node[not port, label=above:\textbf{NOT}] (notP) {};
+    %     \draw (0.5,-1.2) node[not port, label=above:\textbf{NOT}] (notQ) {};
+
+    %     % Connect NOT outputs to the AND gate
+    %     \draw (notP.out) --++(0.3,0) |- (myand.in 1);
+    %     \draw (notQ.out) --++(0.3,0) |- (myand.in 2);
+    %     % Connect AND gate output to the lower input of the OR gate
+    %     \draw (myand.out) --++(0.3,0) |- (myor.in 2);
+    %     % Connect the primary 'P' input to both the top OR input and the upper NOT gate
+    %     \draw (notP.in) -- (-1, 0.2) node[left] {$P$};
+    %     \draw (-0.5, 0.2) node[circle, fill, inner sep=1pt] (branchP) {}
+    %     (branchP.center) -- (-0.5, 1.5) |- (myor.in 1);
+    %     % Connect the primary 'Q' input
+    %     \draw (notQ.in) node[left] {$Q$};
+
+    %     % --- LABELS ---
+    %     \node[right] at (myor.out) {$P \lor (\neg P \land \neg Q)$};
+    %   \end{circuitikz}
+    % \end{center}
+
+    \begin{circuitikz}
+      \node[not port, label={[font=\small]left:NOT}] (notP) at (0.5,-1.2) {};
+      \node[not port, label={[font=\small]left:NOT}] (notQ) at (0.5,-2.8) {};
+      \node[and port, label={[font=\small]left:AND}] (and1) at (3,-2)     {};
+      \node[or port, label={[font=\small]left:OR}]  (or1)  at (5.5,-0.5) {};
+
+      % P runs straight into the OR gate, with a tap dropping to the upper NOT
+      %
+      % The line \coordinate (tap) ... names a point sitting at $x = -2$ but at
+      % exactly the height of the OR gate's first input, so the $P$ wire is one
+      % unbroken horizontal run from the label to the gate with no jog in it.
+      \coordinate (tap) at (-2,0 |- or1.in 1);
+      \draw (-3,0 |- or1.in 1) node[left] {$P$} -- (or1.in 1);
+      % Drop straight down from tap to the NOT gate's input height and turns
+      % right.
+      \draw (tap) -- (tap |- notP.in 1) -- (notP.in 1);
+      % \fill puts the junction dot at the tap.
+      \fill (tap) circle[radius=1.5pt];
+
+      % Q goes straight into the lower NOT
+      \draw (-3,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+
+      % NOTs into the AND, AND into the OR
+      \draw (notP.out) -- ++(0.4,0) |- (and1.in 1);
+      \draw (notQ.out) -- ++(0.4,0) |- (and1.in 2);
+      \draw (and1.out) -- ++(0.4,0) |- (or1.in 2);
+
+      \draw (or1.out) -- ++(1,0) node[right] {$P \lor ({\sim}P \land {\sim}Q)$};
+    \end{circuitikz}
+
+    $P \lor ({\sim}P \land {\sim}Q)$ is equivalent to $P \lor {\sim}Q$:
+    \begin{align*}
+      P \lor ({\sim}P \land {\sim}Q)
+      &\equiv (P \lor {\sim}P) \land (P \lor {\sim}Q) \tag{distributive} \\
+      &\equiv \mathbf{t} \land (P \lor {\sim}Q) \tag{negative} \\
+      &\equiv P \lor {\sim}Q \tag{identity}
+    \end{align*}
+    which is a simpler circuit:
+
+    \begin{circuitikz}
+      \node[or port, label={[font=\small]left:OR}]  (or0)  at (5,0)    {};
+      \node[not port, label={[font=\small]left:NOT}] (notQ) at (2,-1.5) {};
+
+      \draw (-1,0 |- or0.in 1)  node[left] {$P$} -- (or0.in 1);
+      \draw (-1,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+
+      \draw (notQ.out) -- ++(0.4,0) |- (or0.in 2);
+
+      \draw (or0.out) -- ++(1,0) node[right] {$P \lor {\sim}Q$};
+    \end{circuitikz}
+  \end{solution}
+
+
+\item[\textbf{20.}]
+  For each of the tables in 18–21, construct
+  (a) a Boolean expression having the given table as its truth table and
+  (b) a circuit having the given table as its input/output table.
+
+  \begin{center}
+    \begin{tabular}{c c c | c}
+      $P$ & $Q$ & $R$ & $S$ \\ \hline
+      1 & 1 & 1 & 1 \\
+      1 & 1 & 0 & 0 \\
+      1 & 0 & 1 & 1 \\
+      1 & 0 & 0 & 0 \\
+      0 & 1 & 1 & 0 \\
+      0 & 1 & 0 & 0 \\
+      0 & 0 & 1 & 0 \\
+      0 & 0 & 0 & 1 \\
+    \end{tabular}
+  \end{center}
+
+  \begin{solution}
+    $S = 1$ when $P$ and $R = 1$ or when $P$, $Q$, and $R = 0$.
+    The boolean expression is
+    \begin{align*}
+      (P \land R) \lor ({\sim}P \land {\sim}Q \land {\sim}R)
+      % &\equiv (P \land R) \lor {\sim}(P \lor Q \lor R)
+    \end{align*}
+
+    The circuit diagram:
+    
+    \begin{circuitikz}[scale=0.85, transform shape]
+      % gates
+      \node[and port]                  (and1) at (2, 1.5) {};
+      \node[not port]                  (notP) at (0,-0.5) {};
+      \node[not port]                  (notQ) at (0,-2)   {};
+      \node[not port]                  (notR) at (0,-3.5) {};
+      \node[and port, number inputs=3] (and2) at (3,-2)   {};
+      \node[or port]                   (or1)  at (6, 0)   {};
+
+      % input lines, each running straight into its NOT gate
+      \draw (-4,0 |- notP.in 1) node[left] {$P$} -- (notP.in 1);
+      \draw (-4,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+      \draw (-4,0 |- notR.in 1) node[left] {$R$} -- (notR.in 1);
+
+      % risers taking P and R up to the top AND gate
+      \coordinate (tapP) at (-3,  0 |- notP.in 1);
+      \coordinate (tapR) at (-2.5,0 |- notR.in 1);
+      \draw (tapP) -- (tapP |- and1.in 1) -- (and1.in 1);
+      \draw (tapR) -- (tapR |- and1.in 2) -- (and1.in 2);
+      \fill (tapP) circle[radius=1.5pt];
+      \fill (tapR) circle[radius=1.5pt];
+
+      % the three NOT gates into the 3-input AND
+      \draw (notP.out) -- ++(0.4,0) |- (and2.in 1);
+      \draw (notQ.out) -- (and2.in 2);
+      \draw (notR.out) -- ++(0.4,0) |- (and2.in 3);
+
+      % both AND gates into the OR
+      \draw (and1.out) -- ++(0.4,0) |- (or1.in 1);
+      \draw (and2.out) -- ++(0.4,0) |- (or1.in 2);
+
+      \draw (or1.out) -- ++(1,0)
+      node[right] {$(P \land R) \lor ({\sim}P \land {\sim}Q \land {\sim}R)$};
+    \end{circuitikz}
+  \end{solution}
+
+
+\item[\textbf{22.}]
+  Design a circuit to take input signals $P$, $Q$, and $R$
+  and output a 1 if, and only if, $P$ and $Q$ have the same value
+  and $Q$ and $R$ have opposite values.
+
+  \begin{solution}
+    Input-output table for outputting a 1 if, and only if, $P$ and $Q$ have the same value
+    and $Q$ and $R$ have opposite values
+
+    \begin{center}
+      \begin{tabular}{c c c | c}
+        \multicolumn{3}{c}{\textbf{input}} & \textbf{output} \\
+        $P$ & $Q$ & $R$ & \\ \hline
+        1 & 1 & 1 & 0 \\
+        1 & 1 & 0 & 1 \\
+        1 & 0 & 1 & 0 \\
+        1 & 0 & 0 & 0 \\
+        0 & 1 & 1 & 0 \\
+        0 & 1 & 0 & 0 \\
+        0 & 0 & 1 & 1 \\
+        0 & 0 & 0 & 0 \\
+      \end{tabular}
+    \end{center}
+
+    Logical form: $(P \land Q \land {\sim}R) \lor ({\sim}P \land {\sim}Q \land R)$
+
+    \begin{circuitikz}[scale=0.85, transform shape]
+      % gates
+      \node[not port]                  (notP) at (0, 0)   {};
+      \node[not port]                  (notQ) at (0,-1.2) {};
+      \node[not port]                  (notR) at (0,-2.4) {};
+      \node[and port, number inputs=3] (and1) at (4, 1.8) {};
+      \node[and port, number inputs=3] (and2) at (4,-4)   {};
+      \node[or port]                   (or1)  at (7,-1.1) {};
+
+      % input lines, each running straight into its own NOT gate
+      \draw (-2.8,0 |- notP.in 1) node[left] {$P$} -- (notP.in 1);
+      \draw (-2.8,0 |- notQ.in 1) node[left] {$Q$} -- (notQ.in 1);
+      \draw (-2.8,0 |- notR.in 1) node[left] {$R$} -- (notR.in 1);
+
+      % taps carrying the uncomplemented signals off to the AND gates
+      \coordinate (tapP) at (-2.2,0 |- notP.in 1);
+      \coordinate (tapQ) at (-1.8,0 |- notQ.in 1);
+      \coordinate (tapR) at (-1.4,0 |- notR.in 1);
+      \draw (tapP) -- (tapP |- and1.in 1) -- (and1.in 1);
+      \draw (tapQ) -- (tapQ |- and1.in 2) -- (and1.in 2);
+      \draw (tapR) -- (tapR |- and2.in 3) -- (and2.in 3);
+      \fill (tapP) circle[radius=1.5pt];
+      \fill (tapQ) circle[radius=1.5pt];
+      \fill (tapR) circle[radius=1.5pt];
+
+      % complemented signals
+      \draw (notR.out) -- ++(0.5,0) |- (and1.in 3);
+      \draw (notP.out) -- ++(1.1,0) |- (and2.in 1);
+      \draw (notQ.out) -- ++(1.7,0) |- (and2.in 2);
+
+      % the two AND gates into the OR
+      \draw (and1.out) -- ++(0.4,0) |- (or1.in 1);
+      \draw (and2.out) -- ++(0.4,0) |- (or1.in 2);
+
+      \draw (or1.out) -- ++(1,0)
+      node[right] {$(P \land Q \land {\sim}R) \lor ({\sim}P \land {\sim}Q \land R)$};
+    \end{circuitikz}
+
+    A simpler, equivalent logical form is $(P \leftrightarrow Q) \lor (Q \oplus R)$ (or $(P \leftrightarrow Q) \lor {\sim}(P \leftrightarrow Q)$),
+    but converting the expressions to use $\land, \lor, \sim$
+    and modeling the relations as circuits results in a more complicated diagram.
+  \end{solution}
+
+
+\item[\textbf{27.}]
+  Use the properties listed in Theorem 2.1.1
+  to show that each pair of circuits in 26--29 have the same input/output table.
+  (Find the Boolean expressions for the circuits
+  and show that they are logically equivalent when regarded as statement forms.)
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item
+    \begin{center}
+      \centering
+      \includegraphics[width=0.5\textwidth]{2.4.27a-diag} % Do not include .png extension
+    \end{center}
+  \item
+    \begin{center}
+      \centering
+      \includegraphics[width=0.5\textwidth]{2.4.27b-diag} % Do not include .png extension
+    \end{center}
+  \end{enumerate}
+
+  \begin{solution}
+    The boolean expressions for the two circuits:
+    \begin{enumerate}[label={\bfseries \alph*.}]
+    \item ${\sim}P \land {\sim}({\sim}P \land Q)$
+    \item ${\sim}(P \lor Q)$
+    \end{enumerate}
+
+    The two expressions are equivalent:
+    \begin{align*}
+      {\sim}P \land {\sim}({\sim}P \land Q)
+      &\equiv {\sim}P \land (P \lor {\sim}Q) \tag{De Morgan} \\
+      &\equiv ({\sim}P \land P) \lor ({\sim}P \land {\sim}Q) \tag{distributive} \\
+      &\equiv \mathbf{c} \lor ({\sim}P \land {\sim}Q) \tag{negation} \\
+      &\equiv {\sim}P \land {\sim}Q \tag{identity} \\
+      &\equiv {\sim}(P \lor Q) \tag{De Morgan}
+    \end{align*}
+
+    The input-output table for ${\sim}P \land {\sim}({\sim}P \land Q)$:
+
+    \begin{center}
+      \begin{tabular}{c c | c c c | c}
+        \multicolumn{2}{c}{\textbf{input}} & \multicolumn{3}{c}{} & \textbf{output} \\
+        $P$ & $Q$ & ${\sim}P$ & ${\sim}P \land Q$ & ${\sim}({\sim}P \land Q)$ & ${\sim}P \land {\sim}({\sim}P \land Q)$ \\ \hline
+        1 & 1 & 0 & 0 & 1 & 0 \\
+        1 & 0 & 0 & 0 & 1 & 0 \\
+        0 & 1 & 1 & 1 & 0 & 0 \\
+        0 & 0 & 1 & 0 & 1 & 1 \\
+      \end{tabular}
+    \end{center}
+
+    The input-output table for ${\sim}(P \lor Q)$:
+
+    \begin{center}
+      \begin{tabular}{c c | c | c}
+        \multicolumn{2}{c}{\textbf{input}} & & \textbf{output} \\
+        $P$ & $Q$ & $P \lor Q$ & $~(P \lor Q)$ \\ \hline
+        1 & 1 & 1 & 0 \\
+        1 & 0 & 1 & 0 \\
+        0 & 1 & 1 & 0 \\
+        0 & 0 & 0 & 1 \\
+      \end{tabular}
+    \end{center}
+
+    The output column of both tables is identical.
+  \end{solution}
+
+
+\item[\textbf{33.}]
+
+    \begin{enumerate}[label={\bfseries \alph*.}]
+
+    \item Show that for the Sheffer stroke $|$, $P \land Q \equiv (P | Q) | (P | Q)$.
+
+      \begin{solution}
+        \begin{align*}
+          P \land Q
+          &\equiv (P | Q) | (P | Q) \\
+          &\equiv {\sim}( (P | Q) \land (P | Q) ) \tag{definition of $|$} \\
+          &\equiv {\sim}( {\sim}(P \land Q) \land {\sim}(P \land Q) ) \tag{definition of $|$} \\
+          &\equiv (P \land Q) \lor (P \land Q) \tag{De Morgan} \\
+          &\equiv P \land Q \tag{idempotent}
+        \end{align*}
+      \end{solution}
+
+
+    \item Use the results of Example 2.4.7 and part (a) above to write $P \land ({\sim}Q \lor R)$ using only Sheffer strokes.
+
+      Example 2.4.7 has
+
+      \begin{enumerate}
+      \item
+        \begin{align*}
+          {\sim}P
+          &\equiv {\sim}(P \land P) \tag{idempotency} \\
+          &\equiv P|P \tag{definition of $|$}
+        \end{align*}
+      \item
+        \begin{align*}
+          P \lor Q
+          &\equiv {\sim}({\sim}(P \lor Q) \tag{double negative} \\
+          &\equiv {\sim}({\sim}P \land {\sim}Q) \tag{De Morgan} \\
+          &\equiv {\sim} ( (P|P) \land (Q|Q) ) \tag{first part} \\
+          &\equiv (P|P) | (Q|Q) \tag{definition of $|$}
+        \end{align*}
+      \end{enumerate}
+
+      \begin{solution}
+        \begin{align*}
+          P \land ({\sim}Q \lor R)
+          &\equiv P \land ( ({\sim}Q|{\sim}Q) | (R|R) ) \tag{from 2.4.7} \\
+          &\equiv (P | ( ({\sim}Q|{\sim}Q) | (R|R) )) | (P | ( ({\sim}Q|{\sim}Q) | (R|R) ) ) \tag{from part (a)} \\
+        \end{align*}
+      \end{solution}
+
+    \end{enumerate}
+
+\item[\textbf{34.}]
+  Show that the following logical equivalences hold for the Peirce arrow $\downarrow$, where $P \downarrow Q \equiv {\sim}(P \lor Q)$.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item ${\sim}P \equiv P \downarrow P$
+    \begin{solution}
+      \begin{align*}
+        {\sim}P
+        &\equiv P \downarrow P \\
+        &\equiv {\sim}(P \lor P) \tag{definition of $\downarrow$} \\
+        &\equiv {\sim}P \tag{idempotent}
+      \end{align*}
+    \end{solution}
+
+  \item $P \lor Q \equiv (P \downarrow Q) \downarrow (P \downarrow Q)$
+    \begin{solution}
+      \begin{align*}
+        P \lor Q
+        &\equiv (P \downarrow Q) \downarrow (P \downarrow Q) \\
+        &\equiv {\sim}( (P \downarrow Q) \lor (P \downarrow Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv {\sim}( {\sim}(P \lor Q) \lor {\sim}(P \lor Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv (P \lor Q) \land (P \lor Q) \tag{De Morgan} \\
+        &\equiv P \lor (Q \land Q) \tag{distributive} \\
+        &\equiv P \lor Q \tag{idempotent}
+      \end{align*}
+    \end{solution}
+
+  \item $P \land Q \equiv (P \downarrow P) \downarrow (Q \downarrow Q)$
+    \begin{solution}
+      \begin{align*}
+        P \land Q
+        &\equiv (P \downarrow P) \downarrow (Q \downarrow Q) \\
+        &\equiv {\sim}( (P \downarrow P) \lor (Q \downarrow Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv {\sim}( {\sim}(P \lor P) \lor {\sim}(Q \lor Q) ) \tag{definition of $\downarrow$} \\
+        &\equiv (P \lor P) \land (Q \lor Q) \tag{De Morgan} \\
+        &\equiv P \land Q \tag{idempotency}
+      \end{align*}
+    \end{solution}
+  \end{enumerate}
+
+\end{enumerate}

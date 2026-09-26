@@ -25,7 +25,7 @@ hooks:
 01/01-homework.pdf: 01/01-homework.tex .git/gitHeadInfo.gin ## Module 1 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
 
-02/02-homework.pdf: 02/02-homework.tex .git/gitHeadInfo.gin ## Module 2 homework
+02/02-homework.pdf: 02/02-homework.tex 02/02-homework-2.3.tex 02/02-homework-2.4.tex 02/02-homework-2.5.tex $(INCUDES) ## Module 2 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
 
 03/03-homework.pdf: 03/03-homework.tex 03/03-homework-3.1.tex 03/03-homework-3.2.tex 03/03-homework-3.3.tex $(INCLUDES) ## Module 3 homework

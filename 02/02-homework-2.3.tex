@@ -1,0 +1,634 @@
+\section*{Chapter 2.3}
+
+\begin{enumerate}[label={\bfseries \arabic*.}]
+
+\item[\textbf{1.}]
+  Use modus ponens or modus tollens to fill in the blanks in the arguments of 1–5 so as to produce valid inferences.
+
+  If $\sqrt{2}$ is rational,
+  then $\sqrt{2} = a/b$ for some integers $a$ and $b$. \\
+  It is not true that $\sqrt{2} = a/b$ for some integers $a$ and $b$ \\
+  $\therefore$ \underline{$\sqrt{2}$ is not rational.}
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``$\sqrt{2}$ is rational''
+    \item $q$ is ``$\sqrt{2} = a/b$ for some integers $a$ and $b$''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      ~ & p \to q \\
+      ~ & {\sim}q \\
+      \therefore{} & {\sim}p
+    \end{align*}
+    which is modus tollens.
+  \end{solution}
+
+
+\item[\textbf{4.}]
+  If this graph can be colored with three colors,
+  then it can be colored with four colors. \\
+  This graph cannot be colored with four colors. \\
+  $\therefore$ \underline{This graph cannot be colored with three colors.}
+
+  \begin{solution}
+  If
+  \begin{itemize}
+  \item $p$ is ``this graph can be colored with three colors''
+  \item $q$ is ``it can be colored with four colors''
+  \end{itemize}
+  then the argument has the form
+  \begin{align*}
+    & p \to q \\
+    & {\sim}q \\
+    \therefore{} & {\sim}p
+  \end{align*}
+  which is modus tollens.
+  \end{solution}
+
+
+\item[\textbf{5.}]
+  If they were unsure of the address,
+  then they would have telephoned. \\
+  \underline{They did not telephone.} \\
+  $\therefore$ They were sure of the address.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``they were unsure of the address''
+    \item $q$ is ``they telephoned''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      & p \to q \\
+      & {\sim}q \\
+      \therefore{} & {\sim}p
+    \end{align*}
+    which is modus tollens.
+  \end{solution}
+
+
+\item[\textbf{6.}]
+  Use truth tables to determine whether the argument forms in 6–11 are valid.
+  Indicate which columns represent the premises and which represent the conclusion,
+  and include a sentence explaining how the truth table supports your answer.
+  Your explanation should show that you understand what it means for a form of argument to be valid or invalid.
+  \begin{align*}
+    & p \to q \\
+    & q \to p \\
+    \therefore{} & p \lor q
+  \end{align*}
+
+  \begin{solution}
+
+    Truth table:
+    \begin{center}
+      \begin{tabular}{c c | c c | c}
+        \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+        $p$ & $q$ & $p \to q$ & $q \to p$ & $p \lor q$ \\ \hline
+        \rowcolor{gray!20} T & T & T & T & T \\
+        T & F & F & T & \\
+        F & T & T & F & \\
+        \rowcolor{gray!20} F & F & T & T & F \\
+      \end{tabular}
+    \end{center}
+
+    The argument is invalid because the critical row where $p$ is false and $q$ is false has true premises but a false conclusion.
+  \end{solution}
+
+
+\item[\textbf{9.}]
+  \begin{align*}
+    & p \land q \to {\sim}r \\
+    & p \lor {\sim}q \\
+    & {\sim}q \to p \\
+    \therefore{} & {\sim}r
+  \end{align*}
+
+  \begin{solution}
+    Truth table:
+    \begin{center}
+      \begin{tabular}{c c c | c c c | c}
+        \multicolumn{3}{c}{} & \multicolumn{3}{c}{\textbf{premises}} & \textbf{conclusion} \\
+        $p$ & $q$ & $r$ & $p \land q \to {\sim}r$ & $p \lor {\sim}q$ & ${\sim}q \to p$ & ${\sim}r$ \\ \hline
+        T & T & T & F & T & T & \\
+        \rowcolor{gray!20} T & T & F & T & T & T & T \\
+        \rowcolor{gray!20} T & F & T & T & T & T & F \\
+        \rowcolor{gray!20} T & F & F & T & T & T & T \\
+        F & T & T & T & F & T & \\
+        F & T & F & T & F & T & \\
+        F & F & T & T & T & F & \\
+        F & F & F & T & T & F & \\
+      \end{tabular}
+    \end{center}
+
+    The argument is invalid because the critical row where $p$ is true, $q$ is false, and $r$ is true premises but a false conclusion.
+  \end{solution}
+
+
+\item[\textbf{12.}]
+  Use truth tables to show that the following forms of argument are invalid.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item
+    \begin{align*}
+      & p \to q \\
+      & q \\
+      \therefore{} & p
+    \end{align*}
+
+    \begin{solution}
+
+      This is the converse error.
+
+      \begin{center}
+        \begin{tabular}{c c | c c | c}
+          \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+          $p$ & $q$ & $p \to q$ & $q$ & $p$ \\ \hline
+          \rowcolor{gray!20} T & T & T & T & T \\
+          T & F & F & F & \\
+          \rowcolor{gray!20} F & T & T & T & F \\
+          F & F & T & F & \\
+        \end{tabular}
+      \end{center}
+
+      The argument is invalid because the critical row where $p$ is false and $q$ is true has true premises but a false conclusion.
+    \end{solution}
+
+  \item
+    \begin{align*}
+      & p \to q \\
+      & {\sim}p \\
+      \therefore{} & {\sim}q
+    \end{align*}
+
+    \begin{solution}
+      This is the inverse error.
+
+      \begin{center}
+        \begin{tabular}{c c | c c | c}
+          \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+          $p$ & $q$ & $p \to q$ & ${\sim}p$ & ${\sim}q$ \\ \hline
+          T & T & T & F & \\
+          T & F & F & F & \\
+          \rowcolor{gray!20} F & T & T & T & F \\
+          \rowcolor{gray!20} F & F & T & T & T \\
+        \end{tabular}
+      \end{center}
+
+      The argument is invalid because the critical row where $p$ is false and $q$ is true has true premises but a false conclusion.
+    \end{solution}
+  \end{enumerate}
+
+
+\item[\textbf{14.}]
+  Use truth tables to show that the argument forms referred to in 13–21 are valid.
+  Indicate which columns represent the premises and which represent the conclusion,
+  and include a sentence explaining how the truth table supports your answer.
+  Your explanation should show that you understand what it means for a form of argument to be valid.
+
+  The following is from example 2.3.3(a):
+  \begin{align*}
+    & p \\
+    \therefore{} & p \lor q
+  \end{align*}
+
+  \begin{solution}
+    Truth table:
+
+    \begin{center}
+      \begin{tabular}{c c | c | c}
+        \multicolumn{2}{c}{} & \textbf{premise} & \textbf{conclusion} \\
+        $p$ & $q$ & $p$ & $p \lor q$ \\ \hline
+        \rowcolor{gray!20} T & T & T & T \\
+        \rowcolor{gray!20} T & F & T & T \\
+        F & T & F & \\
+        F & F & F & \\
+      \end{tabular}
+    \end{center}
+
+    The argument form $p \therefore{} p \lor q$ is called generalization.
+
+    The argument is valid because there are rows no where the premise $p$ is true and the conclusion $p \lor q$ is false.
+  \end{solution}
+
+
+\item[\textbf{22.}]
+  Use symbols to write the logical form of each argument in 22 and 23,
+  and then use a truth table to test the argument for validity.
+  Indicate which columns represent the premises and which represent the conclusion,
+  and include a few words of explanation showing that you understand the meaning of validity.
+
+  If Tom is not on team A, then Hua is on team B. \\
+  If Hua is not on team B, then Tom is on team A. \\
+  $\therefore$ Tom is not on team A or Hua is not on team B.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``Tom is on team A''
+    \item $q$ is ``Hua is on team B''
+    \end{itemize}
+    then the form of the argument is
+    \begin{align*}
+      & {\sim}p \to q \\
+      & {\sim}q \to p \\
+      \therefore{}& {\sim}p \lor {\sim}q
+    \end{align*}
+    which has the truth table
+    \begin{center}
+      \begin{tabular}{c c | c c | c}
+        \multicolumn{2}{c}{} & \multicolumn{2}{c}{\textbf{premises}} & \textbf{conclusion} \\
+        $p$ & $q$ & ${\sim}p \to q$ & ${\sim}q \to p$ & ${\sim}p \lor {\sim}q$ \\ \hline
+        \rowcolor{gray!20} T & T & T & T & F \\
+        \rowcolor{gray!20} T & F & T & T & T \\
+        \rowcolor{gray!20} F & T & T & T & T \\
+        F & F & F & F & \\
+      \end{tabular}
+    \end{center}
+
+    The argument is invalid because the critical row where $p$ is true and $q$ is true has true premises but has a false conclusion.
+  \end{solution}
+
+
+\item[\textbf{25.}]
+  Some of the arguments in 24–32 are valid, whereas others exhibit the converse or the inverse error.
+  Use symbols to write the logical form of each argument.
+  If the argument is valid, identify the rule of inference that guarantees its validity.
+  Otherwise, state whether the converse or the inverse error is made.
+
+  % This real number is rational or it is irrational. \\
+  % This real number is not rational. \\
+  % $\therefore$ This real number is irrational.
+
+  % If $p$ is ``this real number is not rational,''
+  % ${\sim}p$ is ``This number is rational,''
+  % and $q$ is ``this number is irrational'':
+
+  % \begin{align*}
+  %   & {\sim}p \lor q \equiv p \to q \tag{If-then as or} \\
+  %   & p \tag{minor premise} \\
+  %   \therefore{} & q \tag{modus ponens}
+  % \end{align*}
+
+  % The argument is valid by modus ponens.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``this real number is rational''
+    \item $q$ is ``this real number is irrational''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      & p \lor q \\
+      & {\sim}p \\
+      \therefore{} & q
+    \end{align*}
+
+    The argument form $p \lor q,  {\sim}p, \therefore{} q$ is called elimination.
+    Arguments by elimination are valid.
+  \end{solution}
+
+
+\item[\textbf{27.}]
+  If this number is larger than 2, then its square is larger than 4. \\
+  This number is not larger than 2. \\
+  $\therefore$ The square of this number is not larger than 4.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``this number is larger than 2''
+    \item  $q$ is ``the square of this number is larger than 4''
+    \end{itemize}
+    then the argument has the form
+    \begin{align*}
+      & p \to q \\
+      & {\sim}p \\
+      \therefore{} & {\sim}q
+    \end{align*}
+
+    The argument form $p \to q, {\sim}p, \therefore{} {\sim}q$ makes the inverse error.
+    Arguments that make the inverse error are invalid.
+  \end{solution}
+
+
+\item[\textbf{30.}]
+  If this computer program is correct,
+  then it produces the correct output when run with the test data my teacher gave me. \\
+  This computer program produces the correct output when run with the test data my teacher gave me. \\
+  $\therefore$ This computer program is correct.
+
+  \begin{solution}
+    If
+    \begin{itemize}
+    \item $p$ is ``this computer program is correct''
+    \item $q$ is ``this computer program produces the correct output when run with the test data my teacher gave me''
+    \end{itemize}
+    the argument has the form
+    \begin{align*}
+      & p \to q \\
+      & q \\
+      \therefore{} & p
+    \end{align*}
+
+    The argument form $p \to q, q, \therefore{} p$ makes the converse error.
+    Arguments that make the converse error are invalid.
+    % Dijkstra: Program testing can be used to show the presence of bugs, but never to show their absence!
+  \end{solution}
+
+
+\item[\textbf{38.}]
+  You are visiting the island described in Example 2.3.14 and have the following encounters with natives.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item
+    Two natives $A$ and $B$ address you as follows:
+
+    $A$ says: Both of us are knights. \\
+    $B$ says: $A$ is a knave. \\
+    What are $A$ and $B$?
+
+    \begin{solution}
+      $A$ is a knave, which makes ``Both of us are knights'' false.
+      $B$ is a knight, which makes ``$A$ is a knave'' true.
+
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose $A$ is a knight.
+                             & supposition \\
+          If $A$ is a knight, their statement is true.
+                             & definition of knight \\
+          What $A$ says is true: both $A$ and $B$ are knights.
+                             & modus ponens \\
+          $B$ is a knight
+                             & specialization \\
+          If $B$ is a knight, the statement is true.
+                             & definition of knight \\
+          What $B$ says is true: $A$ is a knave.
+                             & modus ponens \\
+          Contradiction: $A$ is a knight and $A$ is a knave.
+                             & no one can be both \\
+          Supposition is false: $A$ is not a knight.
+                             & contradiction rule \\
+          $A$ is a knave.
+                             & elimination: there are only knights and knaves \\
+          If $B$ is a knave, their statement is false.
+                             & definition of knave \\
+          $B$ is not a knave.
+                             & modus tollens (since $B$'s statement is true) \\
+          $B$ is a knight
+                             & elimination \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
+
+ \item
+    Another two natives $C$ and $D$ approach you but only $C$ speaks.
+
+    $C$ says: Both of us are knaves. \\
+    What are $C$ and $D$?
+
+    \begin{solution}
+      $C$ is a knave so the statement ``both of us are knaves'' is false.
+      While $D$ says nothing, it can be deduced that $D$ is a knight.
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose $C$ is a knight.
+                             & supposition \\
+          If $C$ is a knight, what $C$ says is true.
+                             & definition of knight \\
+          What $C$ says is true: $C$ is a knave and $D$ is a knave.
+                             & modus ponens \\
+          $C$ is a knave.
+                             & specialization \\
+          Contradiction: $C$ is a knight and $C$ is a knave.
+                             & no one can be both \\
+          Supposition is false: $C$ is not a knight.
+                             & contradiction rule \\
+          $C$ is a knave.
+                             & elimination: everyone is a knight or a knave. \\
+          If $C$ is a knave, what $C$ says is false.
+                             & definition of knave \\
+          What $C$ says is false: it is not the case that $C$ is a knave and $D$ is a knave.
+                             & modus ponens \\
+          Either $C$ is not a knave or $D$ is not a knave.
+                             & De Morgan's \\
+          $D$ is not a knave.
+                             & elimination, since $C$ is a knave \\
+          $D$ is a knight.
+                             & elimination: everyone is either a knight or a knave. \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
+
+  \item
+    You then encounter natives $E$ and $F$.
+
+    $E$ says: $F$ is a knave. \\
+    $F$ says: $E$ is a knave. \\
+    How many knaves are there?
+
+    \begin{solution}
+      There is one knave.
+      If $E$ is a knight, then ``$F$ is a knave'' is true.
+      Since $F$ is a knave, then ``$E$ is a knave'' is false.
+      That is, ``$E$ is a knight.''
+
+      On the other hand, if $F$ is a knight, then ``$E$ is a knave'' is true.
+      Since $E$ is a knave, then ``$F$ is a knave is false.
+      That is, ``$F$ is a knight.''
+
+      The form of the first argument:
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose $E$ is a knight.
+                             & supposition \\
+          If $E$ is a knight, then what $E$ says is true.
+                             & definition of knight \\
+          $F$ is a knave.
+                             & modus ponens \\
+          If $F$ is a knave, then what $F$ says is false.
+                             & definition of knave. \\
+          $E$ is not a knave.
+                             & modus ponens \\
+          $E$ is a knight.
+                             & elimination: everyone is either a knight or a knave \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
+
+  \item
+    Finally, you meet a group of six natives, $U, V, W, X, Y, Z$, who speak to you to as follows:
+
+    $U$ says: None of us is a knight. \\
+    $V$ says: At least three of us are knights. \\
+    $W$ says: At most three of us are knights. \\
+    $X$ says: Exactly five of us are knights. \\
+    $Y$ says: Exactly two of us are knights. \\
+    $Z$ says: Exactly one of us is a knight. \\
+    Which are knights and which are knaves?
+
+    $W$ and $Y$ are knights and the rest are knaves.
+
+    \begin{solution}
+      The following takes the textbook's hint that $W$ and $Y$ are knights and that the rest are knaves.
+
+      I'm pretty sure this isn't what is expected, but I wasn't sure how to handle something this complicated.
+
+      \begin{center}
+        \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+          \textbf{statement} & \textbf{reason} \\ \hline
+          Suppose that $Y$ is a knight.
+                             & supposition \\
+          If $Y$ is a knight, they tell the truth.
+                             & definition of knight. \\
+          Therefore, what $Y$ says is true: there are exactly two knights.
+                             & modus ponens \\
+          Suppose the rest are knaves.
+                             & supposition \\
+          If $U$, $V$, $W$, $X$, $Z$ are knaves, they lie.
+                             & definition of knave \\
+          What $U$ says is false, so it is not the case that there are no knights.
+                             & modus ponens \\
+          What $V$ says is false, so it is not the case that there are at least three knights.
+                             & modus ponens \\
+          What $X$ says is false, so it is not the case that there are five knights.
+                             & modus ponens \\
+          What $Z$ says is false, so it is not the case that there is one knight.
+                             & modus ponens \\
+          What $W$ says is false, so it is not the case that there are at most three knights.
+                             & modus ponens \\
+          Contradiction:  there are exactly two knights vs it is false that there are at most three knights.
+                             & \\
+          A supposition is false: either $Y$ is not a knight or $W$ is not a knave.
+                             & rule of contradiction. \\
+          Suppose $W$ is not a knave.
+                             & Supposition \\
+          $W$ is a knight.
+                             & elimination \\
+          If $W$ is a knight, they tell the truth.
+                             & definition of knight. \\
+          What $W$ says is true: there are at most three knights.
+                             & modus ponens \\
+        \end{tabularx}
+      \end{center}
+    \end{solution}
+
+    % For future reference, the following is a Claude-generated solution.
+    %
+    % \item
+    %   Finally, you meet a group of six natives, $U, V, W, X, Y, Z$, who speak to you as follows:
+
+    %   $U$ says: None of us is a knight. \\
+    %   $V$ says: At least three of us are knights. \\
+    %   $W$ says: At most three of us are knights. \\
+    %   $X$ says: Exactly five of us are knights. \\
+    %   $Y$ says: Exactly two of us are knights. \\
+    %   $Z$ says: Exactly one of us is a knight. \\
+    %   Which are knights and which are knaves?
+
+    %   \begin{solution}
+    %     $W$ and $Y$ are knights, and $U$, $V$, $X$, $Z$ are knaves.
+
+    %     \medskip
+    %     \noindent\textit{Step 1: $W$ is a knight, and at most three natives are knights.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         1. & Suppose $W$ is a knave. & supposition \\
+    %         2. & If $W$ is a knave, then what $W$ says is false. & definition of knave \\
+    %         3. & It is not the case that at most three of the natives are knights; that is, at least four are knights. & 1, 2, modus ponens \\
+    %         4. & What $Y$ says, ``exactly two of us are knights,'' is false. & 3 \\
+    %         5. & $Y$ is a knave. & 4, definition of knight (modus tollens), elimination \\
+    %         6. & What $Z$ says, ``exactly one of us is a knight,'' is false. & 3 \\
+    %         7. & $Z$ is a knave. & 6, definition of knight (modus tollens), elimination \\
+    %         8. & $W$, $Y$, and $Z$ are knaves, so only $U$, $V$, and $X$ could be knights; hence at most three are knights. & 1, 5, 7 \\
+    %         9. & Contradiction: at least four are knights and at most three are knights. & 3, 8 \\
+    %         10. & $W$ is not a knave. & 1--9, contradiction rule \\
+    %         11. & $W$ is a knight. & 10, elimination \\
+    %         12. & If $W$ is a knight, then what $W$ says is true. & definition of knight \\
+    %         13. & At most three of the natives are knights. & 11, 12, modus ponens \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Step 2: $V$ is a knave, and at most two natives are knights.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         14. & Suppose $V$ is a knight. & supposition \\
+    %         15. & If $V$ is a knight, then what $V$ says is true. & definition of knight \\
+    %         16. & At least three of the natives are knights. & 14, 15, modus ponens \\
+    %         17. & Exactly three of the natives are knights. & 13, 16 \\
+    %         18. & What $U$, $X$, $Y$, and $Z$ say are all false. & 17 \\
+    %         19. & $U$, $X$, $Y$, and $Z$ are knaves. & 18, definition of knight (modus tollens), elimination \\
+    %         20. & Only $V$ and $W$ could be knights, so at most two are knights. & 19 \\
+    %         21. & Contradiction: exactly three are knights and at most two are knights. & 17, 20 \\
+    %         22. & $V$ is not a knight. & 14--21, contradiction rule \\
+    %         23. & $V$ is a knave. & 22, elimination \\
+    %         24. & If $V$ is a knave, then what $V$ says is false. & definition of knave \\
+    %         25. & It is not the case that at least three are knights; that is, at most two are knights. & 23, 24, modus ponens \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Step 3: $Z$ is a knave, and exactly two natives are knights.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         26. & Suppose $Z$ is a knight. & supposition \\
+    %         27. & If $Z$ is a knight, then what $Z$ says is true. & definition of knight \\
+    %         28. & Exactly one of the natives is a knight. & 26, 27, modus ponens \\
+    %         29. & $W$ and $Z$ are two different knights, so at least two are knights. & 11, 26 \\
+    %         30. & Contradiction: exactly one is a knight and at least two are knights. & 28, 29 \\
+    %         31. & $Z$ is not a knight, so $Z$ is a knave. & 26--30, contradiction rule, elimination \\
+    %         32. & If $Z$ is a knave, then what $Z$ says is false. & definition of knave \\
+    %         33. & It is not the case that exactly one of the natives is a knight. & 31, 32, modus ponens \\
+    %         34. & At least one native is a knight, namely $W$. & 11 \\
+    %         35. & At least two of the natives are knights. & 33, 34 \\
+    %         36. & Exactly two of the natives are knights. & 25, 35 \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Step 4: $Y$ is a knight, and $U$ and $X$ are knaves.}
+
+    %     \begin{center}
+    %       \begin{tabularx}{\linewidth}{@{}r@{\quad}L{1.45}L{0.55}@{}}
+    %         & \textbf{statement} & \textbf{reason} \\ \hline
+    %         37. & What $Y$ says, ``exactly two of us are knights,'' is true. & 36 \\
+    %         38. & If $Y$ is a knave, then what $Y$ says is false. & definition of knave \\
+    %         39. & $Y$ is not a knave. & 37, 38, modus tollens \\
+    %         40. & $Y$ is a knight. & 39, elimination \\
+    %         41. & What $U$ says, ``none of us is a knight,'' is false. & 11 \\
+    %         42. & $U$ is a knave. & 41, definition of knight (modus tollens), elimination \\
+    %         43. & What $X$ says, ``exactly five of us are knights,'' is false. & 36 \\
+    %         44. & $X$ is a knave. & 43, definition of knight (modus tollens), elimination \\
+    %         45. & $W$ and $Y$ are knights, and $U$, $V$, $X$, and $Z$ are knaves. & 11, 23, 31, 40, 42, 44 \\
+    %       \end{tabularx}
+    %     \end{center}
+
+    %     \medskip
+    %     \noindent\textit{Verification.} With $W$ and $Y$ knights and $U$, $V$, $X$, $Z$ knaves,
+    %     exactly two of the six natives are knights.
+    %     Then $U$'s statement (``none'') is false, $V$'s (``at least three'') is false,
+    %     $W$'s (``at most three'') is true, $X$'s (``exactly five'') is false,
+    %     $Y$'s (``exactly two'') is true, and $Z$'s (``exactly one'') is false.
+    %     Each knight speaks truly and each knave speaks falsely, so this assignment is consistent.
+    %     Since every step above was forced, it is the only possible assignment.
+    %   \end{solution}
+
+
+  \end{enumerate}
+
+\end{enumerate}
