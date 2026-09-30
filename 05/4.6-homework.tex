@@ -1,0 +1,270 @@
+\input{../include/preamble.tex}
+
+\hwsetup{5}{4.6}{September 29, 2026}
+
+\begin{document}
+\begin{problems}
+
+  \prob{1}
+  Compute $\floor{x}$ and $\ceil{x}$ for each of the values of $x$ in 1-4.
+
+  37.999
+
+  \begin{solution}
+    \begin{align*}
+      \floor{37.999} &= 37 \\
+      \ceil{37.999} &= 38
+    \end{align*}
+  \end{solution}
+
+
+  \prob{4}
+  $-32/5$
+
+  \begin{solution}
+    \begin{align*}
+      \floor{- \frac{32}{5}} &= - \frac{35}{5} = -7 \\
+      \ceil{- \frac{32}{5}} &= - \frac{30}{5} = -6 \\
+    \end{align*}
+
+  \end{solution}
+
+
+  \prob{8}
+  Seven pounds of raw material are needed to manufacture each unit of a certain product.
+  Express the number of units that can be produced from $n$ pounds of raw material using either the floor or the ceiling notation.
+  Which notation is more appropriate?
+
+  \begin{solution}
+    The number of units that can be produced from $n$ pounds of raw material:
+    \[ \floor{\frac{n}{7}} \]
+
+    Using floor is appropriate because the remainder is \( < 7 \),
+    so it is not enough to be used to construct a unit.
+  \end{solution}
+
+
+  \prob{10}
+  If 0 = Sunday, 1 = Monday, 2 = Tuesday, $\ldots$, 6 = Saturday, then January 1 of year $n$ occurs on the day of the week given by the following formula:
+  \[
+    \left(n + \floor{\frac{n-1}{4}} - \floor{\frac{n-1}{100}} + \floor{\frac{n-1}{400}}\right) \bmod 7
+  \]
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Use this formula to find January 1 of
+    \begin{enumerate*}[label=\roman*.]
+    \item 2050
+    \item 2100
+    \item the year of your birth
+    \end{enumerate*}.
+
+  \item Interpret the different components of this formula.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label=\alph*.]
+    \item
+      \begin{enumerate}[label=\roman*.]
+      \item
+        \begin{align*}
+          & \left( 2050 + \floor{\frac{2050 - 1 }{4}}
+            - \floor{\frac{2050 - 1}{100}}
+            + \floor{\frac{2050 - 1}{400}} \right) \bmod 7 \\
+          &= \left( 2050 + \floor{\frac{2049}{4}}
+            - \floor{\frac{2049}{100}}
+            + \floor{\frac{2049}{400}}   \right) \bmod 7 \\
+          &= \left( 2050 + 512 - 20 + 5 \right) \bmod 7 \\
+          &= 2547 \bmod 7 = \boxed{6 \text{ (Saturday)}}
+        \end{align*}
+
+      \item
+        \begin{align*}
+          & \left( 2100 + \floor{\frac{2100 - 1 }{4}}
+            - \floor{\frac{2100 - 1}{100}}
+            + \floor{\frac{2100 - 1}{400}} \right) \bmod 7 \\
+          &= \left( 2100 + \floor{\frac{2099}{4}}
+            - \floor{\frac{2099}{100}}
+            + \floor{\frac{2099}{400}} \right) \bmod 7 \\
+          &= \left( 2100 + 524 - 20 + 5 \right) \bmod 7 \\
+          &= 2609 \bmod 7 = \boxed{ 5 \text{ (Friday)}}
+        \end{align*}
+
+      \item
+        \begin{align*}
+          & \left( 1972 + \floor{\frac{1972 - 1 }{4}}
+            - \floor{\frac{1972 - 1}{100}}
+            + \floor{\frac{1972 - 1}{400}} \right) \bmod 7 \\
+          &= \left( 1972 + \floor{\frac{1971}{4}}
+            - \floor{\frac{1971}{100}}
+            + \floor{\frac{1971}{400}} \right) \bmod 7 \\
+          &= \left( 1972 + 492 - 19 + 4  \right) \bmod 7 \\
+          &= 2449 \bmod 7 = \boxed{ 6 \text{ (Saturday)}}
+        \end{align*}
+      \end{enumerate}
+
+    \item
+      \begin{align*}
+        & n \tag*{Add one day for each year since 0.} \\
+        &+ \floor{\frac{n - 1}{4}} \tag*{Add one day for each leap years.} \\
+        &- \floor{\frac{n-1}{100}} \tag*{Subtract one day for each skipped leap year.} \\
+        &+ \floor{\frac{n-1}{400}} \tag*{Add one day back for each not-skipped leap year.}
+      \end{align*}
+      You might think that the first step should multiply \( n \cdot 365 \) to get the total number of days.
+      But it works to use \( n \) because  \( n = n \cdot 365 \bmod 7 \).
+      In other words, since \( 52 \cdot 7 = 364 \), using \( n \) adds one day per 365 day period.
+    \end{enumerate}
+  \end{solution}
+
+
+  \prob{12}
+  Let $S$ be the statement: For any odd integer $n$, $\floor{n/2} = (n - 1)/2$. Then $S$ is true, but the following “proof” is incorrect. Find the mistake.
+
+  “{\bf Proof:} Suppose $n$ is any odd integer. Then $n = 2k + 1$ for some integer $k$. Consequently,
+  \[
+    \floor{\frac{2k+1}{2}} = \frac{(2k+1)-1}{2} = \frac{2k}{2} = k.
+  \]
+  But $n = 2k + 1$. Solving for $k$ gives $k = (n - 1)/2$.
+  Hence, by substitution, $\floor{n/2} = (n - 1)/2$.”
+
+  \begin{solution}
+    It makes the mistake of assuming what is to be demonstrated.
+
+    This
+    \[
+      \floor{\frac{2k+1}{2}} = \frac{(2k+1)-1}{2}
+    \]
+    is what is supposed to be demonstrated.
+
+    Instead, it should derive the right side of the equation as:
+    \[
+      \floor{\frac{2k+1}{2}} = \floor{\frac{2k}{2} + \frac{1}{2}} = \floor{k + \frac{1}{2}} = k
+    \]
+    because $k$ is an integer and \( k \le k + \frac{1}{2} < k + 1 \).
+
+    And then the left as:
+    \[
+      \frac{2k + 1 - 1}{2} = \frac{2k}{2} = k
+    \]
+  \end{solution}
+
+
+  \prob{18}
+  Some of the statements in 15--22 are true and some are false.
+  Prove each true statement and find a counterexample for each false statement,
+  but do not use theorem 4.6.1 in your proofs.
+
+  For all real numbers $x$ and $y$, $\ceil{x + y} = \ceil{x} + \ceil{y}$.
+
+  \begin{solution}
+    The statement is false.
+
+    The following is a counterexample.
+    Let \( x = \frac{1}{2} \) and \( y = \frac{1}{4} \).
+    Then the left side of the equation is \( \ceil{ \frac{1}{2} + \frac{1}{4}} = \ceil{\frac{3}{4}} = 1 \)
+    and right side is \( \ceil{\frac{1}{2}} + \ceil{\frac{1}{4}} = 1 + 2 = 2 \).
+    Since \( 1 \ne 2 \), the statement is false.
+  \end{solution}
+
+  \prob{23}
+  Prove each of the statements in 23--33.
+
+  For any real number $x$, if $x$ is not an integer, then \( \floor{x} + \floor{-x} = -1 \).
+
+  \begin{solution}
+    \begin{proof}
+      Suppose that $x$ is a real number that is not an integer.
+      [Show that \( \floor{x} + \floor{-x} = -1 \).]
+
+      By definition of floor, the floor of $x$ and $-x$ are integers \( n \) and \( m \)
+      such that \( n \le x < n + 1 \) and \( m \le -x < m + 1 \).
+      Since $n$ and $m$ are not integers, \( n \ne x \) and \( m \ne -x \),
+      So the inequalities are more precisely \( n < x < n + 1 \) and \( m < -x < m + 1 \).
+
+      The floor of $-x$ can be expressed in terms of $n$ instead of $m$ by multiplying the terms of the inequality for $x$ by $-1$.
+      \begin{align*}
+        n &< x < n + 1 \\
+        (-1)n &> (-1)x > (-1)(n+1) \\
+        -n &> -x > -n - 1
+      \end{align*}
+      By substitution, the floor for $-x$ is \( m = -n - 1 \).
+      \begin{align*}
+        m &< -x < m + 1 \\
+        -n - 1 &< -x < -n
+      \end{align*}
+
+      Adding the terms together:
+      \[
+        \floor{x} + \floor{-x} = n + (-n - 1) = -1
+      \]
+
+      Thus \( \floor{x} + \floor{-x} = -1 \) when $x$ is a real number that is not an integer.
+    \end{proof}
+  \end{solution}
+
+
+  \prob{30}
+  For every integer $n$, \( \floor{\frac{n}{2}} + \ceil{\frac{n}{2}} = n \).
+
+  \begin{solution}
+    \begin{proof}
+      Suppose $n$ is any integer.
+      [Show that \( \floor{\frac{n}{2}} + \ceil{\frac{n}{2}} = n \).]
+
+      By definition of rational, \( \frac{n}{2} \) is a rational number with a divisor of $2$.
+
+      Since $n$ is an integer, and given a divisor of $2$,
+      by the Quotient-Remainder Theorem, there are integers $q$ and $r$ such that \( n = 2q + r \) and \( 0 \le r < 2 \).
+      This allows for two cases: \( n = 2q + 0 \) and \( n = 2q + 1 \), which match the definitions for even and odd.
+
+      Consider each case.
+
+      \begin{description}
+      \item[Case 1] \( n = 2q \) ($n$ is even).
+
+        Let \( n = 2q \), where $q$ is an integer.
+        Then use algebra:
+        \begin{align*}
+          \floor{\frac{n}{2}} + \ceil{\frac{n}{2}}
+          &= \floor{\frac{2q}{2}} + \ceil{\frac{2q}{2}} \\
+          &= \floor{q} + \ceil{q}
+        \end{align*}
+
+        Since $q$ is an integer in this case,
+        \( \floor{q} = q \) and \( \ceil{q} = q\) by the definitions of floor and ceiling:
+        the floor of $q$ is an integer $m$ such that \( m \le q < m + 1 \);
+        and the ceiling of $q$ is an integer $p$ such that \( p - 1 < q \le p \).
+        So we have:
+        \[
+          \floor{q} + \ceil{q} = q + q = 2q = n
+        \]
+
+        Thus, if \( n = 2q \), then \( \floor{\frac{n}{2}} + \ceil{\frac{n}{2}} = n \)
+
+      \item[Case 2] \( n = 2q + 1 \) ($n$ is odd).
+
+        Let \( n = 2q + 1 \), where $q$ is an integer.
+        Then use algebra:
+        \begin{align*}
+          \floor{\frac{n}{2}} + \ceil{\frac{n}{2}}
+          &= \floor{\frac{2q + 1}{2}} + \ceil{\frac{2q + 1}{2}} \\
+          &= \floor{\frac{2q}{2} + \frac{1}{2}} + \ceil{\frac{2q}{2} + \frac{1}{2}} \\
+          &= \floor{q + \frac{1}{2}} + \ceil{q + \frac{1}{2}}
+        \end{align*}
+
+        Since $q + \frac{1}{2}$ is not an integer in this case,
+        \( \floor{q + \frac{1}{2}} = q \) and \( \ceil{q + \frac{1}{2}} = q + 1\) by the definitions of floor and ceiling:
+        the floor of $q + \frac{1}{2}$ is an integer $m$ such that \( m \le q + \frac{1}{2} < m + 1 \)
+        and the ceiling of $q + \frac{1}{2}$ is an integer $p$ such that \( p - 1 < q + \frac{1}{2} \le p \).
+        So we have:
+        \[
+          \floor{q} + \ceil{q} = q + q + 1 = 2q + 1 = n
+        \]
+
+        Thus, if \( n = 2q + 1 \) is odd, then \( \floor{\frac{n}{2}} + \ceil{\frac{n}{2}} = n \)
+      \end{description}
+
+      Therefore, for both cases, \( \floor{\frac{n}{2}} + \ceil{\frac{n}{2}} = n \).
+    \end{proof}
+  \end{solution}
+
+\end{problems}
+\end{document}

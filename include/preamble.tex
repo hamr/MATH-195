@@ -2,16 +2,15 @@
 
 \usepackage{graphicx}			% Use this package to include images
 \usepackage{amsmath}			% A library of many standard math expressions
+\usepackage{amssymb}
+\usepackage{amsthm}
 \usepackage[margin=1in]{geometry}% Sets 1in margins.
 \usepackage{fancyhdr}			% Creates headers and footers
 \usepackage{enumerate}          %These two package give custom labels to a list
-\usepackage[shortlabels]{enumitem}
-\usepackage{amssymb}
+\usepackage[shortlabels, inline]{enumitem}
 \usepackage[]{gitinfo2}
-\usepackage{amsthm}
 \theoremstyle{definition}
 \setlength{\mathindent}{2em}
-\newtheorem*{solution}{Solution}
 \usepackage{array}
 \usepackage{tabularx}
 \usepackage{circuitikz}
@@ -29,6 +28,8 @@
 \usepackage{tikz}
 \usetikzlibrary{positioning, calc}
 
+%%%% My customizations
+\newtheorem*{solution}{Solution}
 % https://tex.stackexchange.com/questions/38168/best-pattern-for-adding-commentary-in-align-environment
 \newcommand{\mathcomment}[1]{%
   \text{\phantom{(#1)}} \tag{#1}
@@ -45,3 +46,30 @@
 % \setlist[enumerate]{noitemsep}
 % \setlist[description]{noitemsep}
 
+% header, footer for each assignment
+\newcommand{\hwsetup}[3]{%
+  \fancyhead[l]{Robert Hamrick}%
+  \fancyhead[c]{Math 195 Module #1, Chapter #2}%
+  \fancyhead[r]{#3}%
+  \fancyfoot[c]{\thepage}%
+  \fancyfoot[r]{\texttt{\gitAbbrevHash\gitDirty}}%
+  \renewcommand{\headrulewidth}{0.2pt}  % Creates a horizontal line underneath the header
+}
+
+% for list of problems
+\newenvironment{problems}
+  {\begin{enumerate}[label={\bfseries \arabic*.}]}
+  {\end{enumerate}}
+\newcommand{\prob}[1]{\item[\textbf{#1.}]}
+
+% bdiv with same spacing as bmod
+\makeatletter
+\newcommand*{\bdiv}{%
+  \nonscript\mskip-\medmuskip\mkern5mu%
+  \mathbin{\operator@font div}\penalty900\mkern5mu%
+  \nonscript\mskip-\medmuskip }
+\makeatother
+
+% floor, ceiling
+\newcommand{\floor}[1]{{\left\lfloor#1\right\rfloor}}
+\newcommand{\ceil}[1]{{\left\lceil#1\right\rceil}}

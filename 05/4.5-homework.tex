@@ -1,0 +1,463 @@
+\input{../include/preamble.tex}
+
+\hwsetup{5}{4.5}{September 29, 2026}
+
+\begin{document}
+\begin{problems}
+
+  \prob{1}
+  For each of the values of $n$ and $d$ given in 1--6,
+  find integers $q$ and $r$ such that \( n = dq + r \) and \( 0 \le r < d \).
+
+  \( n = 70, d = 9 \)
+
+  \begin{solution}
+    \( q = 7, r = 7 \) because \( n = 9 \cdot 7 + 7 = 63 + 7 = 70 \)
+  \end{solution}
+
+
+  \prob{7}
+  Evaluate the expressions in 7--10.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item \( 43 \bdiv 9 \)
+  \item \( 43 \bmod 9 \)
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label=\alph*.]
+    \item \( 43 \bdiv 9 = 4 \)
+    \item \( 43 \bmod 9 = 43 - 9 \cdot 4 = 43 - 36 = 7\)
+    \end{enumerate}
+  \end{solution}
+
+
+  \prob{11}
+  Check the correctness of formula (4.5.1) given in Example 4.5.3 for the following values of DayT and $N$.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item DayT \( = 6 \) (Saturday) and \( N = 15 \).
+  \item DayT \( = 0 \) (Sunday) and \( N = 7 \).
+  \item DayT \( = 4 \) (Thursday) and \( N = 12 \).
+  \end{enumerate}
+
+  \begin{solution}
+    The formula is:
+    \begin{quote}
+      If \textit{DayT} is the day of the week today and \textit{DayN} is the day of the week in $N$ days, then
+      \[
+        \mathit{DayN} = ( \mathit{DayT} + n ) \bmod 7
+      \]
+      where Sunday \( = 0\), Monday \( = 1 \), $\ldots$, Saturday \( = 6\).
+    \end{quote}
+    \begin{enumerate}[label=\alph*.]
+    \item True.  15 days from Saturday is Sunday (\( = 0 \)).
+      \[
+        (6 + 15) \bmod 7 = 21 \bmod 7 = 0
+      \]
+
+    \item
+      True.  7 days from Sunday is Sunday (\( = 0 \)).
+      \[
+        (0 + 7) \bmod 7 = 7 \bmod 7 = 0
+      \]
+
+    \item
+      True.  12 days from Thursday is Tuesday (\( = 2 \)).
+      \[
+        (4 + 12) \bmod 7 = 16 \bmod 7 = 2
+      \]
+    \end{enumerate}
+  \end{solution}
+
+
+  \prob{15}
+  January 1, 2000, was a Saturday, and 2000 was a leap year.
+  What day of the week will January 1, 2050, be?
+
+  \begin{solution}
+    There are 50 years and one day between January 1, 2000 and January 1, 2050 (inclusive).
+    \( 50 \bdiv 4 = 12 \) are leap years with 366 days
+    and \( 50 - 12 = 38 \) are years with 365 days.
+
+    Thus the total number of days $N$ in this period is
+    \[
+      N = 12 \cdot 366 + 38 \cdot 365 + = 4392 + 13870 + 1 = 18263
+    \]
+
+    Use $\bmod 7$ to calculate the day of the week given that January 1, 2000 was a Saturday (\( = 6\)).
+    \[
+      \mathit{DayN} = (6 + 18263) \bmod 7 = 18269 \bmod 7 = 6
+    \]
+    January 1, 2050 will be Saturday (\( = 6 \)).
+  \end{solution}
+
+
+  \prob{19}
+  Prove directly from the definitions that
+  for all integers $m$ and $n$,
+  if $m$ and $n$ have the same parity,
+  then \( 5m + 7n \) is even.
+  Divide into two cases:
+  $m$ and $n$ are both even
+  and $m$ and $n$ are both odd.
+
+  \begin{solution}
+    \begin{proof}
+      Suppose $m$ and $n$ are any integers and that $m$ and $n$ have the same parity.
+      [Show that if $m$ and $n$ are both even, then \( 5m + 7n \).
+      And show that if $m$ and $n$ are both odd, then  \( 5m + 7n \).]
+
+      \begin{description}
+      \item[Case 1:]
+        $m$ and $n$ are both even.
+
+        By definition of even, there are integers $r$ and $s$ such that \( m = 2r \) and \( n = 2s \).
+
+        Then by substitution and algebra
+        \begin{align*}
+          5m + 7n &= 5(2r) + 7(2s) \\
+                  &= 10t + 14s = 2(5t + 7s)
+        \end{align*}
+
+        Let \( t = 5t + 7s \).
+        Then $t$ is an integer because products and sums of integers are integers
+        and \( 5m + 7n = 2t \).
+
+        Therefore, if $m$ and $n$ are even, then \( 5m + 7n \) is even.
+
+      \item[Case 2:]
+        $m$ and $n$ are both odd.
+
+        By definition of odd, there are integers $r$ and $s$ such that \( m = 2r + 1 \) and \( n = 2s + 1\).
+
+        Then by substitution and algebra
+        \begin{align*}
+          5m + 7n &= 5(2r + 1) + 7(2s + 1) \\
+                  &= (10t + 5) + (14s + 7) = 10t + 14s + 12 = 2(5t + 7s + 6)
+        \end{align*}
+
+        Let \( t = 5t + 7s + 6 \).
+        Then $t$ is an integer because products and sums of integers are integers
+        and \( 5m + 7n = 2t \).
+
+        Therefore, if $m$ and $n$ are odd, then \( 5m + 7n \) is even.
+      \end{description}
+
+      Therefore, \( 5m + 7n \) is even in both cases.
+    \end{proof}
+  \end{solution}
+
+
+  \prob{20}
+  Suppose $a$ is any integer.
+  If \( a \bmod 7 = 4 \),
+  what is \( 5a \bmod 7\)?
+  In other words, if division of $a$ by $7$ gives a remainder of $4$,
+  what is the remainder when $5a$ is divided by $7$?
+  Your solution should show that you obtain the same answer no matter what integer you start with.
+
+  \begin{solution}
+    \begin{proof}
+      Suppose that $a$ is any integer and \( a \bmod 7 = 4 \).
+      [Show the value of \( 5a \bmod 7 \).]
+
+      By definition of $\bmod$, there is an integer $q$ such that \( a = 7q + 4 \).
+      Thus by substitution and algebra
+      \[
+        5a = 5(7q + 4) = 35q + 20 = 35q + 14 + 6 = 7(5q + 2) + 6
+      \]
+
+      Let \( t = 5q + 2 \).
+      Then $t$ is an integer because products of integers are integers and
+      \[
+        (7t + 20) \bmod 7 = 7t + 6 = 6
+      \]
+      Therefore, if \( a \bmod 7 = 4 \), then \( 5a \bmod 7 = 6\).
+    \end{proof}
+  \end{solution}
+
+
+  \prob{24}
+  Prove that for all integers $m$ and $n$,
+  if \( m \bmod 5 = 2 \) and \( n \bmod 5 = 1 \)
+  then \( mn \bmod 5 = 2 \).
+
+  \begin{solution}
+    \begin{proof}
+      Suppose that $m$ and $n$ are any integers
+      and \( m \bmod 5 = 2 \)
+      and \( n \bmod 5 = 1 \).
+      [Show that \( mn \bmod 5 = 2 \).]
+
+      By definition of \( \bmod \), there are integers \( p \) and \( q \)
+      such that \( m = 5p + 2 \) and \( n = 5q + 1 \).
+      By substitution and algebra:
+      \begin{align*}
+        mn &= (5p + 2) (n = 5q + 1) \\
+           &= 25pq + 5p + 10q + 2 \\
+           &= 5(5pq + p + 2q) + 2
+      \end{align*}
+
+      Let \( t = 5pq + p + 2q \).
+      Then \( t \) is an integer because the products and sums of integers are integers and
+      \( 5t + 2 \bmod 5 = 2 \).
+
+      Therefore, if \( m \bmod 5 = 2 \) and \( n \bmod 5 = 1 \), then \( mn \bmod 5 = 2 \).
+    \end{proof}
+  \end{solution}
+
+
+  \prob{29}
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Use the quotient-remainder theorem with divisor equal to $3$
+    to prove that the square of any integer has the form $3k$ or \( 3k + 1 \) for some integer $k$.
+  \item Use the $\bmod$ notation to rewrite the result of part (a).
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label=\alph*.]
+    \item
+      \begin{proof}
+        Suppose that $n$ is any integer.
+        [Show that \( n^2 = 3k \) or \( n^2 = 3k + 1 \).]
+
+        By the quotient-remainder theorem,
+        there are integers \( d \), \( q \) and \( r \)
+        such that \( n = dq + r \) with \( d > 0 \) and \( 0 \le r < d \).
+        With a divisor of $3$, the following are possible
+        \begin{align*}
+          n &= 3q \\
+          n &= 3q + 1 \\
+          n &= 3q + 2
+        \end{align*}
+
+        \begin{description}
+        \item[Case 1:] \( n = 3q \)
+
+          Using algebra:
+          \begin{align*}
+            n &= 3q \\
+            n^2 &= (3q)^2 = 9q^2 = 3(3q^2)
+          \end{align*}
+
+          Let \( k = 3q^2 \).
+          Then \( k \) is an integer because the products of integers are integers
+          and \( n^2 = 3k \).
+
+          Therefore, if \( n \) is divisible by \( 3 \),
+          then \( n^2 \) is divisible by three.
+
+        \item[Case 2:] \( n = 3q + 1 \)
+
+          Using algebra:
+          \begin{align*}
+            n &= 3q + 1 \\
+            n^2 &= (3q + 1)^2 = 9q^2 + 6q + 1 = 3(3q^2 + 2q) + 1
+          \end{align*}
+
+          Let \( k = 3q^2 + 2q \).
+          Then \( k \) is an integer because the sums and products of integers are integers
+          and \( n^2 = 3k + 1 \).
+
+          Therefore, if \( n \) has a remainder of \( 1 \) when it is divided by \( 3 \),
+          then \( n^2 \) also has a remainder of \( 1 \) when it is divided by \( 3 \).
+
+        \item[Case 3:] \( n = 3q + 2 \)
+
+          Using algebra:
+          \begin{align*}
+            n &= 3q + 2 \\
+            n^2 &= (3q + 2)^2 = 9q^2 + 12q + 4 \\
+              &= 9q^2 + 12q + 3 + 1 \\
+              &= 3(3q^2 + 6q + 1) + 1
+          \end{align*}
+
+          Let \( k = 3q^2 + 6q + 1 \).
+          Then \( k \) is an integer because the sums and products of integers are integers
+          and \( n^2 = 3k + 1 \).
+
+          Therefore, if \( n \) has a remainder of \( 2 \) when it is divided by \( 3 \),
+          then \( n^2 \) has a remainder of \( 1 \) when it is divided by \( 3 \).
+        \end{description}
+
+        In every case,
+        for all integers \( n \),
+        there is an integer \( k \)
+        such that \( n^2 = 3k \) or \( n^2 = 3k + 1 \).
+      \end{proof}
+
+    \item
+      For all integers \( n \), \( n^2 \bmod 3 = 0 \) or \( n^2 \bmod 3 = 1 \).
+    \end{enumerate}
+  \end{solution}
+
+
+  \prob{34}
+  Given any integer $n$, if \( n > 3 \), could $n$, \( n + 2 \), and \( n + 4 \) all be prime?
+  Prove or give a counterexample.
+
+  Hint: Express $n$ using the quotient-remainder theorem with \( d = 3 \).
+
+  \begin{solution}
+    \begin{proof}
+      Suppose that $n$ is any integer where \( n > 3 \).
+      [Show that, \( n \), \( n + 2 \), and \( n + 4 \) cannot all be prime.]
+
+      By the quotient-remainder theorem,
+      there are integers \( d \), \( q \), and \( r \)
+      such that \( n = dq + r \)
+      with \( d \ne 0 \).
+      If \( d = 3 \), then one of the following is true:
+      \begin{align*}
+        n &= 3q \\
+        n &= 3q + 1 \\
+        n &= 3q + 2
+      \end{align*}
+
+      Furthermore, since \( n > 3 \), \( q > 1 \).
+
+      % By definition of prime,
+      % $n$ is prime if \( n > 1 \) and for all positive integers \( r \) and \( s \),
+      % if \( n = rs \) then \( r = n \) or \( s = n \).
+
+      \begin{description}
+      \item[Case 1:] \( n = 3q \)
+
+        \( n \) cannot be prime because it divisible by \( 3 \) and \( q > 1 \).
+
+      \item[Case 2:] \( n = 3q + 1 \)
+
+        Using algebra, we have:
+        \begin{align*}
+          n &= 3q + 1 \\
+          n + 2 &= 3q + 3 = 3(q + 1)
+        \end{align*}
+
+        Let \( m = q + 1 \).
+        Then \( m \) is an integer because the sums of integers are integers
+        and \( n + 2 = 3m \)
+        and \( n + 2 > 5 \).
+
+        Therefore, \( n + 2 \) cannot be prime because it is a multiple of \( 3 \) where \( n + 2 > 3 \).
+
+      \item[Case 3:] \( n = 3q + 2 \)
+
+        Using algebra, we have:
+        \begin{align*}
+          n &= 3q + 2 \\
+          n + 2 &= 3q + 4 = 3q + 3 + 1 = 3(q+1) + 1 \\
+          n + 4 &= 3q + 6 = 3(q + 2)
+        \end{align*}
+
+        Let \( m = q + 2 \).
+        Then \( m \) is an integer because the sums of integers are integers
+        and \( n + 4 = 3m \)
+        and \( n + 4 > 7 \).
+
+        Therefore, \( n + 4 \) cannot be prime because it is a multiple of \( 3 \) where \( n + 4 > 7 \).
+      \end{description}
+
+      Therefore, there are no values of \( n \), \( n + 2 \), and \( n + 4 \) such that all are prime.
+    \end{proof}
+  \end{solution}
+
+
+  \prob{41}
+  Prove each of the statements in 35--43.
+
+  For all real numbers $x$ and $y$, \( |x| \cdot |y| = |xy| \).
+
+  \begin{solution}
+    \begin{proof}
+      Suppose that $x$ and $x$ are any real numbers.
+
+      By definition of absolute value.
+      \begin{align*}
+        |x| &= \begin{cases}
+          x & x \ge 0 \\
+          -x & x < 0 \\
+          \end{cases} \\
+        |y| &= \begin{cases}
+          y & y \ge 0 \\
+          -y & y < 0 \\
+        \end{cases} \\
+        |xy| &= \begin{cases}
+          xy & xy \ge 0 \\
+          -xy & xy < 0 \\
+          \end{cases}
+      \end{align*}
+
+      \begin{description}
+      \item[Case 1:] \( x \ge 0, y \ge 0 \)
+        \begin{align*}
+          |x| \cdot |y| &= xy \\
+          |xy| &= xy
+        \end{align*}
+
+      \item[Case 2:] \( x \ge 0, y < 0 \)
+        \begin{align*}
+          |x| \cdot |y| &= x \cdot -y = -xy\\
+          |xy| &= -xy
+        \end{align*}
+
+      \item[Case 3:] \( x < 0, y \ge 0 \)
+        \begin{align*}
+          |x| \cdot |y| &= -x \cdot y = -xy \\
+          |xy| &= -xy
+        \end{align*}
+
+      \item[Case 4:] \( x < 0, y < 0 \)
+        \begin{align*}
+          |x| \cdot |y| &= -x \cdot -y = xy \\
+          |xy| &= xy
+        \end{align*}
+      \end{description}
+
+      In every case, \( |x| \cdot |y| = |xy| \) for all real numbers $x$ and $y$.
+    \end{proof}
+  \end{solution}
+
+
+  \prob{44}
+  A matrix \textbf{M} has 3 rows and 4 columns.
+  \[
+    \begin{bmatrix}
+      a_{11} & a_{12} & a_{13} & a_{14} \\
+      a_{21} & a_{22} & a_{23} & a_{24} \\
+      a_{31} & a_{32} & a_{33} & a_{34} \\
+    \end{bmatrix}
+  \]
+  The 12 entries in the matrix are to be stored in row major form in locations 7,609 to 7,620 in a computer’s memory.
+  This means that the entries in the first row (reading left to right) are stored first,
+  then the entries in the second row,
+  and finally the entries in the third row.
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item Which location will $a_{22}$ be stored in?
+  \item Write a formula (in $i$ and $j$) that gives the integer $n$ so that $a_{ij}$ is stored in location 7,609 + $n$.
+  \item Find formulas (in $n$) for $r$ and $s$ so that $a_{rs}$ is stored in location 7,609 + $n$.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label=\alph*.]
+    \item Since $a_{22}$ is the 6th entry, it will be stored in \( 7609 + 5 = 7614 \).
+
+    \item $a_{ij}$ is stored in \( 7609 + n \) where
+      \[
+        n = 4 \big( (i - 1) \bmod 4 \big) + (j - 1) \bmod 4
+      \]
+      Thus for $a_{22}$, \( n = 4 (1 \bmod 4) + 1 \mod 4 = 4(1) + 1 = 5 \).
+    \item $a_{rs}$ is stored in location 7,609 + $n$ where
+      \[
+        r = n \bdiv 4 + 1
+      \]
+      and
+      \[
+        s = n \bmod 4 + 1
+      \]
+    \end{enumerate}
+
+  \end{solution}
+
+\end{problems}
+\end{document}

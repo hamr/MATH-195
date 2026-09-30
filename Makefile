@@ -1,5 +1,5 @@
 PROJECT_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
-SRCS := 01/01-homework.tex 02/02-homework.tex 03/03-homework.tex 04/04-homework.tex
+SRCS := 01/01-homework.tex 02/02-homework.tex 03/03-homework.tex 04/04-homework.tex 05/4.4-homework.tex 05/4.5-homework.tex 05/4.6-homework.tex
 TARGETS := $(patsubst %.tex, %.pdf, $(SRCS))
 INCLUDES := .git/gitHeadInfo.gin include/preamble.tex
 
@@ -34,3 +34,11 @@ hooks:
 04/04-homework.pdf: 04/04-homework.tex 04/04-homework-3.4.tex 04/04-homework-4.1.tex 04/04-homework-4.2.tex 04/04-homework-4.3.tex $(INCLUDES) ## Module 4 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
 
+05/4.4-homework.pdf: 05/4.4-homework.tex $(INCLUDES)
+	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
+
+05/4.5-homework.pdf: 05/4.5-homework.tex $(INCLUDES)
+	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
+
+05/4.6-homework.pdf: 05/4.6-homework.tex $(INCLUDES)
+	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error

@@ -1,0 +1,418 @@
+\input{../include/preamble.tex}
+
+\hwsetup{5}{4.4}{September 29, 2026}
+
+\begin{document}
+
+\begin{problems}
+
+  \prob{1}
+  Give a reason for your answer in each of 1--13.
+  Assume that all variables represent integers.
+
+  Is $52$ divisible by $13$?
+
+  \begin{solution}
+    Yes because \( 52 = 13 \cdot 4 \).
+  \end{solution}
+
+
+  \prob{4}
+  Does $3$ divide \( (3k + 1)(3k + 2)(3k + 3) \)?
+
+  \begin{solution}
+    \begin{align*}
+      (3k + 1)(3k + 2)(3k + 3) &= (9k^2 + 6k + 3k + 2)(3k + 3) \\
+                               &= 27k^3 + 27k^2 + 18k^2 + 18k + 9k^2 + 9k + 6k + 6 \\
+                               &= 27k^3 + 54k^2 + 33k + 6 \\
+                               &= 3 (9k^3 + 18k^2 + 11k + 2)
+    \end{align*}
+    Yes.  The divisor \( 3 \ne 0 \) and let \( k = (9k^3 + 18k^2 + 11k + 2) \).
+    Then \( (3k + 1)(3k + 2)(3k + 3) = 3 k \).
+  \end{solution}
+
+
+  \prob{7}
+  Is $-3$ a factor of $66$?
+
+  \begin{solution}
+    Yes because \( 66 = -3 \cdot -11 \).
+  \end{solution}
+
+
+  \prob{12}
+  If $n = 4k + 1$, does $8$ divide $n^2 - 1$?
+
+  \begin{solution}
+    Yes because and \( 8 \ne 0 \).
+    \begin{align*}
+      n &= 4k + 1 \\
+      n^2 - 1 &= (4k + 1)^2 - 1 \\
+        &= 16k^2 + 8k + 1 - 1 \\
+        &= 16k^2 + 8k \\
+        &= 8 (2k^2 + k)
+    \end{align*}
+    Let \( h = (2k^2 + k) \), then \( n^2 - 1 = 8h \).
+  \end{solution}
+
+
+  \prob{16}
+  Prove statements 15 and 16 directly from the definition of divisibility.
+
+  For all integers $a$, $b$, and $c$, if $a | b$ and $a | c$ then $a | (b - c)$.
+
+  \begin{solution}
+    \textbf{Proof.}
+    Suppose that $a$, $b$, and $c$ are any integers such that $a$ divides $b$ and $a$ divides $c$.
+    [Show that $a$ divides $b - c$.]
+
+    By definition of divisibility, $b = ar$ and $c = as$ for some integers $r$ and $s$ and $a \ne 0$.
+
+    Then by substitution and algebra, \( b - c = ar - as = a(r - s) \).
+
+    Let \( k = r - s \).
+    Then $k$ is an integer because differences of integers are integers and \( b - c = a(r - s) = ak \).
+
+    Thus $a$ divides $b - c$ by the definition of divisibility.
+    $\qed$
+  \end{solution}
+
+
+  \prob{20}
+  For each statement in 20--32, determine whether the statement is true or false.
+  Prove the statement directly from the definitions if it is true, and give a counterexample if it is false.
+
+  The sum of any three consecutive integers is divisible by $3$.
+
+  \begin{solution}
+    True.
+
+    \textbf{Proof.}
+    Suppose that $a$, $b$, and $c$ are any consecutive integers.
+    [Show that \( a + b + c \) is divisible by $3$.]
+
+    By definition of divisibility,
+    $\exists$ an integer $k$ such that \( a + b + c = 3k \) and \( 3 \ne 0 \).
+
+    Because $a$, $b$, $c$ are consecutive numbers, \(b = a + 1 \) and \( c = a + 2 \),
+    and by substitution and algebra
+    \begin{align*}
+      a + b + c &= a + (a + 1) + (a + 2) \\
+                &= 3a + 3 \\
+                &= 3(a + 1)
+    \end{align*}
+
+    Let \( k = a + 1 \).
+    Then $k$ is an integer because sums of integers are integers
+    and \( a + b + c = 3(a + 1) = 3k \).
+
+    Thus the sum of three consecutive integers $a + b + c$ is divisible by $3$.
+    $\qed$
+  \end{solution}
+
+
+  \prob{22}
+  A necessary condition for an integer to be divisible by 6 is that it be divisible by 2.
+
+  \begin{solution}
+    True.
+
+    The statement can be rewritten as:
+    $\forall$ integers $n$, $6|n \to 2|n$.
+
+    \textbf{Proof.}
+    Suppose that $n$ is any integer that is divisible by $6$.
+    [Show that $n$ is divisible by $2$.]
+
+    By definition of divisibility,
+    $\exists$ an integer $k$ such that $n = 6k$ and \( 6 \ne 0 \).
+    By basic algebra, $n = 6k = 2(3k)$
+
+    Let \( h = 3k \).
+    Then $h$ is an integer because the products of integers are integers.
+    and \( n = 6k = 2(3k) = 2h \).
+
+    Thus being divisible by 2 is a necessary condition for an integer being divisible by 6 by definition of divisibility.
+    $\qed$
+  \end{solution}
+
+
+  \prob{26}
+  For all integers $a$, $b$, and $c$, if $ab|c$ then $a|c$ and $b|c$.
+
+  \begin{solution}
+    True.
+
+    Suppose that $a$, $b$, and $c$ are any integers and $ab|c$.
+    [Show that $a|c$ and $b|c$.]
+
+    By the definition of divisibility, \( ab \ne 0 \) and $\exists$ integer $k$ such that \( c = ab \cdot k \).
+
+    Let \( h = bk \) and \( j = ak \).
+    Then \( a \ne 0 \) and \( b \ne 0 \) because \( ab \ne 0 \) by the Zero Product Property.
+    Furthermore, $h$ and $j$ are integers because the products of integers are integers
+    and \( c = abk = ah \) and \( c = abk = bj \) by substitution and commutativity.
+
+    Thus for all integers $a$, $b$, and $c$, if $ab|c$ then $a|c$ and $b|c$ by definition of divisibility.
+    $\qed$
+  \end{solution}
+
+
+  \prob{27}
+  For all integers $a$, $b$, and $c$, if $a|(b+c)$ then $a|b$ or $a|c$.
+
+  \begin{solution}
+    False.
+    See the following counterexample.
+
+    Let \( a = 3 \), \( b = 2 \), and \( c = 1 \).
+    Then \( a | (b + c) \).
+    By the definition of divisibility, \( a \ne 0 \) and \( k = 1 \) is an integer such that \( 3 = (2 + 1) \cdot k \).
+
+    However, \( a = 3 \not | b = 2 \) and \( a = 3 \not | c = 1 \).
+    Thus, the statement is false.
+    $\qed$
+  \end{solution}
+
+  \prob{32}
+  A fast-food chain has a contest in which a card with numbers on it is given to each customer who makes a purchase.
+  If some of the numbers on the card add up to $100$, then the customer wins \$100.
+  A certain customer receives a card containing the numbers
+  $72$, $21$, $15$, $36$, $69$, $81$, $9$, $27$, $42$, and $63$.
+  Will the customer win \$100?
+  Why or why not?
+
+  \begin{solution}
+    No.
+    All of the numbers are multiples of $3$, so they have to add up to something that is a multiple of $3$.
+    And $100$ is note a multiple of $3$.
+  \end{solution}
+
+
+  \prob{36}
+  It can be shown (see exercises 44–48) that
+  an integer is divisible by 3 if, and only if, the sum of its digits is divisible by 3;
+  an integer is divisible by 9 if, and only if, the sum of its digits is divisible by 9;
+  an integer is divisible by 5 if, and only if, its right-most digit is a 5 or a 0;
+  and an integer is divisible by 4 if, and only if, the number formed by its right-most two digits is divisible by
+  4.
+  Check the following integers for divisibility by 3, 4, 5, and 9.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item 637,425,403,705,125
+  \item 12,858,306,120,312
+  \item 517,924,440,926,512
+  \item 14,328,083,360,232
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label=\alph*.]
+    \item 637,425,403,705,125
+      \begin{itemize}
+      \item divisible by 3: 705, since \( 7 + 0 + 5 = 12 \).
+      \item divisible by 9: none.
+      \item divisible by 5: 705 and 125, since the right-most digit is $5$ or $0$.
+      \item divisible by 4: none.
+      \end{itemize}
+
+    \item 12,858,306,120,312
+      \begin{itemize}
+      \item divisible by 3: all.
+      \item divisible by 9: 306, since \( 3 + 0 + 6 = 9 \)
+      \item divisible by 5: 120.
+      \item divisible by 4: 12, 120, 312, since 12 and 20 are divisible by 4.
+      \end{itemize}
+
+    \item 517,924,440,926,512
+      \begin{itemize}
+      \item divisible by 3: 924, since \( 9 + 2 + 4 = 15 \)
+      \item divisible by 9: none.
+      \item divisible by 5: 440.
+      \item divisible by 4: 924, 440, 512.
+      \end{itemize}
+
+    \item 14,328,083,360,232
+      \begin{itemize}
+      \item divisible by 3: 360
+      \item divisible by 9: 360
+      \item divisible by 5: 360
+      \item divisible by 4: 328, 360, 232
+      \end{itemize}
+    \end{enumerate}
+  \end{solution}
+
+
+  \prob{39}
+  Suppose that in standard factored form
+  \( a = p_1^{e_1} p_2^{e_2} \ldots p_k^{e_k} \),
+  where $k$ is a postive integer;
+  \( p_1, p_2, \ldots, p_k \) are prime numbers;
+  and \( e_1, e_2, \ldots, e_k \) are positive numbers.
+
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item What is the standard factored form for $a^3$?
+  \item Find the least positive integer $k$ such that
+    \( 2^4 \cdot 3^5 \cdot 7 \cdot 11^2 \cdot k \) is a perfect cube (that is, it equals an integer to the third power).
+    Write the resulting product as a perfect cube.
+  \end{enumerate}
+
+  \begin{solution}
+    \begin{enumerate}[label=\alph*.]
+    \item
+      \begin{align*}
+        a &= p_1^{e_1} p_2^{e_2} \ldots p_k^{e_k} \\
+        a^3 &= \left( p_1^{e_1} p_2^{e_2} \ldots p_k^{e_k} \right) \\
+          &= p_1^{3e_1} p_2^{3e_2} \ldots p_k^{3e_k}
+      \end{align*}
+
+    \item
+      \begin{align*}
+        a^3 &= 2^4 \cdot 3^5 \cdot 7 \cdot 11^2 \cdot k \\
+        k &= 2^2 \cdot 3 \cdot 7^2 \cdot 11 \\
+        a^3 &= 2^4 \cdot 3^5 \cdot 7 \cdot 11^2 \cdot \left( 2^2 \cdot 3 \cdot 7^2 \cdot 11 \right) \\
+            &= 2^6 \cdot 3^6 \cdot 7^3 \cdot 11^3 \\
+            &= \left( 2^2 \cdot 3^2 \cdot 7 \cdot 11  \right)^3
+      \end{align*}
+    \end{enumerate}
+  \end{solution}
+
+
+  \prob{41}
+  How many zeros are at the end of \( 45^8 \cdot 88^5 \)?
+  Explain how you can answer this question without actually computing the number.
+  (Hint: \( 10 = 2 \cdot 5 \).)
+
+  \begin{solution}
+    There are 8 zeros at the end of \( 45^8 \cdot 88^5 \).
+
+    \begin{align*}
+      45^8 \cdot 88^5 &= (5 \cdot 9)^8 \cdot (8 \cdot 11)^5 \\
+                  &= (5^1 \cdot 3^2)^8 \cdot (2^3 \cdot 11^1)^8 \\
+                  &= 5^8 \cdot 3^{16} \cdot 2^{15} \cdot 11^5 \\
+      \intertext{Since \( 10 = 2 \cdot 5 \), group the \( 2 \cdot 5 \)}
+                  &= (2 \cdot 5)^8 \cdot 3^{16} \cdot 2^7 \cdot 11^5
+    \end{align*}
+    \( 10^8 \) has $8$ zeros.
+  \end{solution}
+
+
+  \prob{43}
+  At a certain university
+  $2/3$ of the mathematics students
+  and $3/5$ of the computer science students
+  have taken a discrete mathematics course.
+  The number of mathematics students who have taken the course
+  equals the number of computer science students who have taken the course.
+  If there are at least $100$ mathematics students at the university,
+  what are the least possible number of mathematics students
+  and the least possible number of computer science students at the university?
+
+  \begin{solution}
+    Given:
+    \begin{itemize}
+    \item \( d_m = \frac{2}{3} m \):
+      Of all mathematics students ($m$),
+      $2/3$ have taken a discrete mathematics course ($d_m$).
+
+    \item
+      \( d_c = \frac{3}{5} c \):
+      Of all computer science students ($c$),
+      $3/5$ have taken a discrete mathematics course ($d_c$).
+
+    \item
+      \( d_m = d_c \):
+      the number of mathematics students who have taken the course
+      equals the number of computer science students who have taken the course.
+
+    \item
+      \( m \ge 100 \):
+      there are at least $100$ mathematics students at the university.
+    \end{itemize}
+
+    Find $x$: \( c \ge x \):
+    the least possible number of computer science students at the university.
+
+    Given the above, we have:
+    \begin{align*}
+      \frac{2}{3}m &= \frac{3}{5}c \\
+      c &= \frac{10}{9}m \\
+      m &= \frac{9}{10}c
+    \end{align*}
+    The number of mathematics students is thus a multiple of 9
+    and the number of computer science students is a multiple of 10.
+
+    Let \( m = 108 \), since \( m = 108 \ge 100 \) and $9|108$.
+    Then solve for $c$.
+    \begin{align*}
+      \frac{9}{10}c &= 108 \\
+      c &= 108 \cdot \frac{10}{9} \\
+      c &= 120 \\
+    \end{align*}
+
+    Therefore, $120$ is the least possible number of computer science students at the university.
+  \end{solution}
+
+  \prob{47}
+  Observe that
+  \begin{align*}
+    7524 &= 7 \cdot 1000 + 5 \cdot 100 + 2 \cdot 10 + 4 \\
+         &= 7(999 + 1) + 5(99 + 1) + 2(9 + 1) + 4 \\
+         &= (7 \cdot 999 + 7) + (5 \cdot 99 + 5) + (2 \cdot 9 + 2) + 4 \\
+         &= (7 \cdot 999 + 5 \cdot 99 + 2 \cdot 9) + (7 + 5 + 2 + 4) \\
+         &= (7 \cdot 111 \cdot 9 + 5 \cdot 11 \cdot 9 + 2 \cdot 9) + (7 + 5 + 2 + 4) \\
+         &= (7 \cdot 111 + 5 \cdot 11 + 2) \cdot 9 + (7 + 5 + 2 + 4) \\
+         &= (\text{an integer divisible by 9}) + (\text{the sum of the digits of $7524$})
+  \end{align*}
+
+  Since the sum of the digits of $7524$ is divisible by $9$,
+  $7524$ can be written as a sum of two integers each of which is divisible by $9$.
+  It follows from exercise 15 that $7524$ is divisible by $9$.
+
+  Generalize the argument given in this example to any nonnegative integer $n$.
+  In other words, prove that for any nonnegative integer $n$,
+  if the sum of the digits of $n$ is divisible by $9$,
+  then $n$ is divisible by $9$.
+
+  \begin{solution}
+
+    Suppose that $n$ is a non-negative integer with $k$ digits.
+    [Show that the sum of the digits is a multiple of 9.]
+
+    By definition, a non-negative integer with $k$ digits is
+    \[
+      n = d_k10^{k-1} + d_{k-1}10^{k-2} + \cdots + d_010^0
+    \]
+
+    Note that every power of 10 equals $9 \ldots + 1$:
+    \( 10 = 9 + 1; 100 = 99 + 1; 1000 = 999 + 1 \) and so on.
+    That is, let $i$ be any exponent $k-1, k-2, \ldots 0$ in the equation of $n$.
+    Then
+    \[
+      10^{i} = 9 \cdot 10^{i-1} + 9 \cdot 10^{i-2} + \cdots + 9 \cdot 10^0 + 1
+    \]
+    With a multiplier, this becomes
+    \begin{align*}
+      d10^{i}
+      &= d \left( 9 \cdot 10^{i-1} + 9 \cdot 10^{i-2} + \cdots + 9 \cdot 10^0 + 1 \right) \\
+      \intertext{where the multiplier can be distributed and 9 can be factored}
+      &= d \left( 9 \cdot 10^{i-1} + 9 \cdot 10^{i-2} + \cdots + 9 \cdot 10^0 + 1 \right) \\
+      &= d \cdot 9 \cdot 10^{i-1} + d \cdot 9 \cdot 10^{i-2} + \cdots + d \cdot 9 \cdot 10^0 + d \cdot 1 \\
+      &= 9 \left( d 10^{i-1} + d 10^{i-2} + \cdots + d 10^0 \right) + d
+    \end{align*}
+    Thus the first term is divisible by $9$ and the second term is $d$.
+
+    Returning to the equation for $n$,
+    substitute the above so that each term consists of a multiple of $9$ plus the multiplier $d_k$, $d_{k-1}$, $\ldots$
+    and factor.
+    \begin{align*}
+      n
+      &= d_k10^{k-1} + d_{k-1}10^{k-2} + \cdots + d_010^0 \\
+      &= 9 (\ldots) + d_k + 9 (\ldots) + d_{k-1} + \cdots + d_0 \\
+      &= 9 (\ldots + \ldots) + d_k + d_{k-1} + \cdots + d_0 \\
+    \end{align*}
+    Since the first term is divisible by $9$,
+    it follows that if \( d_k + d_{k-1} + \cdots + d_0 \) is divisible by 9,
+    then $n$ is divisible by $9$.
+  \end{solution}
+\end{problems}
+\end{document}
