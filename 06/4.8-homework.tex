@@ -1,0 +1,468 @@
+\input{../include/preamble.tex}
+
+\hwsetup{6}{4.8}{October 6, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+A calculator display shows that $\sqrt{2} = 1.414213562$.
+Because  $1.414213562 = \frac{1414213562}{1000000000}$, this suggests that $\sqrt{2}$ is a rational number, which contradicts Theorem 4.8.1. Explain the discrepancy.
+
+\begin{solution}
+  $1.414213562 = \frac{1414213562}{1000000000}$ is a rational number that approximates $\sqrt{2}$ but is not equal to $\sqrt{2}$.
+\end{solution}
+
+
+\prob{3}
+Could there be a rational number whose first trillion digits are the same as the first trillion digits of $\sqrt{2}$? Explain.
+
+\begin{solution}
+  $\sqrt{2}$ cannot be represented as the ratio of two integers, so there are infinitely many rational numbers whose first trillion digits are the same as the first trillion digits of $\sqrt{2}$.
+  These include
+  \begin{align*}
+    1.414213562 &= \frac{1414213562}{1000000000} \\
+    1.4142135623 &= \frac{14142135623}{10000000000} \\
+    1.41421356237 &= \frac{141421356237}{100000000000} \\
+    \ldots &
+  \end{align*}
+\end{solution}
+
+
+\prob{9}
+Determine which statements in 6--16 are true and which are false.
+Prove those that are true and disprove those that are false.
+
+$\sqrt{2}/6$ is irrational.
+
+\begin{solution}
+  True.
+
+  \begin{proof}
+    Suppose not.
+    Suppose that $\sqrt{2}/6$ is rational.
+    [Show that this leads to a contradiction.]
+
+    By definition of rational, there are integers $a$ and $b$ such that $\sqrt{2}/6 = a/b$, with $b \ne 0$.
+    With basic algebra
+    \begin{align*}
+      \frac{\sqrt{2}}{6} &= \frac{a}{b} \\
+      \sqrt{2} &= \frac{6a}{b}
+    \end{align*}
+    $\sqrt{2}$ is therefore a rational number because it is the ratio of $6a$, an integer because the products of integers are integers, and the non-zero integer $b$.
+
+    This contradicts the fact that $\sqrt{2}$ is not a rational number (see Theorem 4.8.1).
+    So the original statement is true:
+    $\sqrt{2}/6$ is irrational.
+  \end{proof}
+\end{solution}
+
+
+\prob{10}
+The sum of any two irrational numbers is irrational.
+
+\begin{solution}
+  False.
+
+  Counterexample:
+  $\sqrt{2} + -\sqrt{2} = 0$, where $\sqrt{2}$ and $-\sqrt{2}$ are irrational but $0$ is rational.
+\end{solution}
+
+
+\prob{11}
+The difference of any two irrational numbers is irrational.
+
+\begin{solution}
+  False.
+
+  Counterexample:
+  $(2 + \sqrt{2}) - \sqrt{2} = 2$, where $(2 + \sqrt{2})$ and $\sqrt{2}$ are irrational but $2$ is rational.
+\end{solution}
+
+
+\prob{12}
+The positive square root of a positive irrational number is irrational.
+
+\begin{solution}
+  Statement: $\forall$ positive real numbers $x$, if $x$ is irrational, then $\sqrt{x}$ is irrational.
+
+  True.
+
+  Prove with the contrapositive:
+  $\forall$ positive real numbers $x$, if $\sqrt{x}$ is rational, then $x$ is rational.
+
+  \begin{proof}
+    Suppose that $x$ is any positive real number such that $\sqrt{x}$ is rational.
+    [Show that $x$ is rational.]
+
+    By definition of rational, there are integers $a$ and $b$ such that $\sqrt{x} = a/b$ with $b \ne 0$.
+    Squaring both sides gives
+    \[
+      x = \left( \frac{a}{b} \right)^2 = \frac{a^2}{b^2}
+    \]
+    $x$ is a rational number by the definition of rational:
+    $a^2$ and $b^2$ are integers because the products of integers are integers
+    and $b^2 \ne 0$ by the Zero Product Property because $b \ne 0$.
+
+    This proves the contrapositive, which is logically equivalent to the original statement.
+    Therefore the original statement is true:
+    the positive square root of a positive irrational number is irrational.
+  \end{proof}
+\end{solution}
+
+
+\prob{14}
+The sum of any two positive irrational numbers is irrational.
+
+\begin{solution}
+  False.
+
+  Counterexample:
+  $(2 - \sqrt{2}) + \sqrt{2} = 2$, where $(2 - \sqrt{2})$ and $\sqrt{2}$ are positive and irrational,
+  but $2$ is rational.
+  ($2 - \sqrt{2} > 0$ because $2 > \sqrt{2}$.)
+\end{solution}
+
+
+\prob{17}
+Consider the following sentence: If $x$ is rational then $\sqrt{x}$ is irrational. Is this sentence always true, sometimes true and sometimes false, or always false? Justify your answer.
+
+\begin{solution}
+  The sentence is sometimes true.
+
+  True: $2$ is rational and $\sqrt{2}$ is irrational.
+
+  False: $1$ is rational and $\sqrt{1} = 1$ is rational.
+\end{solution}
+
+
+\prob{21}
+The quotient-remainder theorem says not only that there exist quotients and remainders but also that the quotient and remainder of a division are unique.
+Prove the uniqueness.
+That is, prove that if $a$ and $d$ are integers with $d > 0$ and if $q_1, r_1, q_2$, and $r_2$ are integers such that
+\[
+a = dq_1 + r_1 \text{ where } 0 \leq r_1 < d
+\]
+and
+\[
+a = dq_2 + r_2 \text{ where } 0 \leq r_2 < d
+\]
+then
+\[
+q_1 = q_2 \text{ and } r_1 = r_2.
+\]
+
+\begin{solution}
+  Statement:
+  $\forall$ integers $a$, $d$ with $d > 0$, $q_1$, $r_1$, $q_2$, and $r_2$,
+  if
+  \[
+    a = dq_1 + r_1 \text{ where } 0 \leq r_1 < d
+  \]
+  and
+  \[
+    a = dq_2 + r_2 \text{ where } 0 \leq r_2 < d
+  \]
+  then
+  \[
+    q_1 = q_2 \text{ and } r_1 = r_2.
+  \]
+
+  Proof by contradiction:
+  \begin{proof}
+    Suppose not.
+    Suppose the negation is true:
+    \begin{quote}
+      $\exists$ integers $a$, $d$ with $d > 0$, $q_1$, $r_1$, $q_2$, and $r_2$ such that
+      \[
+        a = dq_1 + r_1 \text{ where } 0 \leq r_1 < d
+      \]
+      and
+      \[
+        a = dq_2 + r_2 \text{ where } 0 \leq r_2 < d
+      \]
+      and
+      \[
+        q_1 \ne q_2 \text{ or } r_1 \ne r_2.
+      \]
+    \end{quote}
+
+    Use algebra to isolate $q_1 - q_2$.
+    \begin{align*}
+      dq_1 + r_1 &= dq_2 + r_2 \\
+      dq_1 - dq_2 &= r_2 - r_1 \\
+      q_1 - q_2 &= \frac{r_2 - r_1}{d}
+    \end{align*}
+
+    Inspect three cases:  $r_1 < r_2$; $r_1 > r_2$; and $r_1 = r_2$ (where $q_1 \ne q_2$).
+
+    \begin{description}
+    \item[Case 1] $r_1 < r_2$
+
+      We can deduce that
+      \begin{itemize}
+      \item $r_2 - r_1 > 0$ because $r_1 < r_2$
+      \item $r_2 - r_1 < d$ because $r_2 < d$ and $r_1 \ge 0$, so $r_2 - r_1 \le r_2 < d$.
+      \end{itemize}
+      So we have $0 < r_2 - r_1 < d$.
+      We can divide each term by the positive number $d$
+      using $q_1 - q_2 = \frac{r_2 - r_1}{d}$ from the equation above,
+      which results in $0 < q_1 - q_2 < 1$.
+
+      But there is no integer between $0$ and $1$,
+      so this contradicts the fact that $q_1 - q_2$ should be an integer
+      because $q_1$ and $q_2$ are integers and differences of integers are integers.
+
+    \item[Case 2] $r_1 > r_2$
+
+      We can deduce that
+      \begin{itemize}
+      \item $r_2 - r_1 < 0$ because $r_1 > r_2$
+      \item $r_2 - r_1 > -d$ because $r_2 \ge 0$ and $r_1 < d$, so $r_2 - r_1 \ge -r_1 > -d$
+      \end{itemize}
+      So we have $-d < r_2 - r_1 < 0$.
+      Dividing each side by the positive number $d$ results in $-1 < q_1 - q_2 < 0$.
+
+      But there is no integer between $-1$ and $0$,
+      so this contradicts the fact that $q_1 - q_2$ should be an integer
+      because $q_1$ and $q_2$ are integers and differences of integers are integers.
+
+    \item[Case 3] $r_1 = r_2$ and $q_1 \ne q_2$.
+
+      Then we have
+      \begin{align*}
+        d(q_1 - q_2) &= r_2 - r_1 \\
+        d(q_1 - q_2) &= 0
+      \end{align*}
+      Since $d > 0$, then $q_1 - q_2 = 0$, so $q_1 = q_2$, which contradicts $q_1 \ne q_2$.
+    \end{description}
+
+    Every case leads to a contradiction.
+    Therefore, the original statement is true: $q_1 = q_2$ and $r_1 = r_2$.
+  \end{proof}
+
+  Having done that, it looks like a direct proof is better.
+
+  \begin{proof}
+    Suppose that $a$, $d$, $q_1$, $r_1$, $q_2$, and $r_2$ are integers with $d > 0$
+    such that
+    \[
+      a = dq_1 + r_1 \text{ where } 0 \leq r_1 < d
+    \]
+    and
+    \[
+      a = dq_2 + r_2 \text{ where } 0 \leq r_2 < d
+    \]
+    [Show that $q_1 = q_2$ and $r_1 = r_2$.]
+
+    Use algebra to isolate $q_1 - q_2$.
+    \begin{align*}
+      dq_1 + r_1 &= dq_2 + r_2 \\
+      dq_1 - dq_2 &= r_2 - r_1 \\
+      q_1 - q_2 &= \frac{r_2 - r_1}{d}
+    \end{align*}
+
+    What are the bounds of $r_2 - r_1$?
+    \begin{itemize}
+    \item $r_2 - r_1 < d$ because $r_2 < d$ and $r_1 \ge 0$.
+    \item $r_2 - r_1 > -d$ because $r_2 \ge 0$ and $r_1 < d$.
+    \end{itemize}
+    Thus we have
+    \[
+      -d < r_2 - r_1 < d
+    \]
+    Dividing each term by the positive number $d$, using $q_1 - q_2 = \frac{r_2 - r_1}{d}$ from above, gives us
+    \[
+      -1 < q_1 - q_2 < 1
+    \]
+    The difference $q_1 - q_2$ is an integer because differences of integers are integers
+    and the only integer strictly between $-1$ and $1$ is $0$.
+    Therefore, $q_1 - q_2 = 0$ and so $q_1 = q_2$.
+    Substituting $q_1 - q_2 = 0$ into $q_1 - q_2 = \frac{r_2 - r_1}{d}$ gives $0 = \frac{r_2 - r_1}{d}$.
+    Therefore, $r_2 - r_1 = 0$ and so $r_1 = r_2$.
+  \end{proof}
+\end{solution}
+
+
+\prob{26}
+Prove that $\sqrt{2} + \sqrt{3}$ is irrational.
+
+{\it Hint:} One solution uses only Theorem 4.8.1 ($\sqrt{2}$ is irrational). Another uses the result of Exercise 25 that $\sqrt{6}$ is irrational.
+
+
+\begin{solution}
+  Proof by contradiction:
+
+  \begin{proof}
+    Suppose that $\sqrt{2} + \sqrt{3}$ is rational.
+
+    By definition of rational, there are integers $a$ and $b$ such that $\sqrt{2} + \sqrt{3} = a/b$ with $ b \ne 0$.
+    Note that $\sqrt{2} + \sqrt{3} > 0$, we can also deduce that $a \ne 0$.
+
+    Use a trick of isolating one of the roots on the left side and then square both sides.
+    \begin{align*}
+      \sqrt{2} + \sqrt{3} &= \frac{a}{b} \\
+      \sqrt{3} &= \frac{a}{b} - \sqrt{2} \\
+      3 &= \frac{a^2}{b^2} - \frac{2a}{b}\sqrt{2} + 2 \\
+      \frac{2a}{b}\sqrt{2} &= \frac{a^2}{b^2} - 1 = \frac{a^2 - b^2}{b^2} \\
+      \frac{2a}{b}\sqrt{2} \cdot \frac{b}{2a} &= \frac{a^2 - b^2}{b^2} \cdot \frac{b}{2a} \tag{$a \ne 0$} \\
+      \sqrt{2} &= \frac{a^2 - b^2}{2ab}  \\
+    \end{align*}
+
+    $a^2 - b^2$ and $2ab$ are integers because products and differences of integers are integers.
+    Also, $2ab \ne 0$ by the Zero Product Property because $a \ne 0$ and $b \ne 0$.
+    Thus $\sqrt{2}$ is rational by the definition of rational.
+
+    This contradicts the statement $\sqrt{2}$ in Theorem 4.8.1.
+    Therefore, the original statement is true:
+    $\sqrt{2} + \sqrt{3}$ is irrational.
+  \end{proof}
+
+  % \begin{proof}
+  %   Suppose not.
+  %   Suppose that $\sqrt{2} + \sqrt{3}$ is rational.
+  %   [Show that this leads to a contradiction.]
+
+  %   By definition of rational, there are integers $a$ and $b$ such that $\sqrt{2} + \sqrt{3} = a/b$ with $ b \ne 0$.
+  %   Furthermore, we can suppose that $a$ and $b$ have been converted to a form where they do not share any factors.
+
+  %   Square both sides of the equation, simplify, and isolate $a^2$.
+  %   \begin{align*}
+  %     \sqrt{2} + \sqrt{3} &= \frac{a}{b} \\
+  %     \left( \sqrt{2} + \sqrt{3} \right)^2 &= \left( \frac{a}{b} \right)^2 \\
+  %     2 + 2\sqrt{2}\sqrt{3} + 3 &= \frac{a^2}{b^2} \\
+  %     5 + 2\sqrt{6} &= \frac{a^2}{b^2} \\
+  %     a^2 &= (5 + 2 \sqrt{6}) b^2
+  %   \end{align*}
+  %   Because $a^2$ is a multiple of the prime number $\left( 5 + 2 \sqrt{6} \right)$,
+  %   $a$ must be also be a multiple of $\left( 5 + 2 \sqrt{6} \right)$
+  %   by the Unique Factorization of Integers Theorem.
+  %   $a$ and $a^2$ can therefore be expressed
+  %   \begin{align*}
+  %     a &= \left( 5 + 2 \sqrt{6} \right) k \\
+  %     a^2 &= \left( (5 + 2 \sqrt{6}) k \right)^2 = \left( 5 + 2 \sqrt{6} \right)^2 k^2
+  %   \end{align*}
+  %   By substitution into the equation above:
+  %   \begin{align*}
+  %     a^2 = \left( 5 + 2 \sqrt{6} \right)^2 k^2 &= (5 + 2 \sqrt{6}) b^2 \\
+  %     \left( 5 + 2 \sqrt{6} \right) k^2 &= b^2
+  %   \end{align*}
+  %   Because $b^2$ is a multiple of $\left( 5 + 2 \sqrt{6} \right)$, it follows that $b$ is also a multiple of $\left( 5 + 2 \sqrt{6} \right)$.
+
+  %   Thus both $a$ and $b$ are multiples of $\left( 5 + 2 \sqrt{6} \right)$,
+  %   which contradicts the supposition that they share no factors.
+  %   Therefore, the original statement is true:
+  %   $\sqrt{2} + \sqrt{3}$ is irrational.
+  % \end{proof}
+\end{solution}
+
+
+\prob{27}
+Prove that $\log_5(2)$ is irrational. ({\it Hint:} Use the unique factorization of integers theorem.)
+
+\begin{solution}
+  Prove by contradiction.
+
+  \begin{proof}
+    Suppose that $\log_5(2)$ is rational.
+    [Show that this leads to a contradiction.]
+
+    By definition of rational number, $\log_5(2) = a/b$ where $a$ and $b$ are integers and $b \ne 0$.
+    Note that $\log_5(2) > \log_5(1) = 0$ because $2 > 1$ and $\log$ is an increasing function.
+    Since $\log_5(2) > 0$, $a \ne 0$ and $a$ and $b$ in $\frac{a}{b}$ are either both positive or both negative.
+    If both are negative, replace them with positive values.
+
+    \begin{align*}
+      \log_5(2) &= \frac{a}{b} \\
+      5^{\frac{a}{b}} &= 2 \tag*{definition of $\log$} \\
+      5^a &= 2^b \tag*{raise both sides by $b$}
+    \end{align*}
+
+    The Unique Factorization of Integers Theorem states:
+    \begin{quote}
+      Given any integer $n > 1$,
+      there exist a positive integer $k$,
+      distinct prime numbers $p_1, p_2, \ldots, p_k$,
+      and positive integers $e_1, e_2, \ldots, e_k$ such that
+      \[
+        n = p_1^{e_1} p_2^{e_2} p_3^{e_3} \cdots p_k^{e_k},
+      \]
+      and any other expression of $n$ as a product of prime numbers is identical to this one
+      except, perhaps, for the order in which the factors are written.
+    \end{quote}
+
+    We have $5^a = 2^b$ in the equation above, where both sides represent the same integer.
+    Since $a$ and $b$ are positive, both sides are greater than 1.
+    However, the left side factors the integer into a product of the prime number $5$
+    and the right side factors the integer into a product of the prime number $2$.
+
+    This contradicts the Unique Factorization of Integers Theorem,
+    which states that any integer $n$ is the product of the same, unique set of prime numbers.
+    Therefore, the supposition is false and the original statement is true:
+    $\log_5(2)$ is irrational.
+  \end{proof}
+\end{solution}
+
+
+\prob{35}
+For exercises 35--38 note that to show there is a unique object with a certain property,
+show that (1) there is an object with the property and (2) if objects $A$ and $B$ have the property,
+then $A = B$.
+
+Prove that there exists a unique prime number of the form $n^2 - 1$,
+where $n$ is an integer that is greater than or equal to 2.
+
+\begin{solution}
+\begin{enumerate}[label=(\arabic*)]
+\item Let $n = 2$.
+  Then $n \ge 2$ and $n^2 - 1 = 2^2 - 1 = 3$.
+
+\item Direct proof:
+  \begin{proof}
+  Suppose that $m$ is any integer such that $m \ge 2$ and $m^2 - 1$ is a unique prime number.
+  [Show that $m = 2$.]
+
+  By definition of prime,
+  $m^2 - 1$ is an integer where $m^2 - 1 > 1$
+  and $\forall$ integers $r$ and $s$, if $rs = m^2 - 1$, then $r = m^2 - 1$ or $s = m^2 - 1$.
+
+  We have
+  \[
+    m^2 - 1 = (m + 1)(m - 1)
+  \]
+  and since $m^2 - 1$ is prime,
+  either
+  \begin{align*}
+    m + 1 &= 1 \\
+    m - 1 &= m^2 - 1 \\
+    \intertext{or}
+    m + 1 &= m^2 - 1 \\
+    m - 1 &= 1
+  \end{align*}
+  On the one hand,
+  in the case where $m + 1 = 1$ and $m - 1 = m^2 - 1$,
+  we have $m = 0$.
+  However, that contradicts the supposition that $m \ge 2$.
+
+  On the other hand,
+  in the case where $m + 1 = m^2 - 1$ and $m - 1 = 1$,
+  we have
+  \begin{align*}
+    m - 1 &= 1 \\
+    m &= 2
+  \end{align*}
+  and thus
+  \begin{align*}
+    m - 1 &= m^2 - 1 \\
+    2 - 1 &= 2^2 - 1 \\
+    3 &= 3
+  \end{align*}
+
+  Therefore, $m = 2$.
+  \end{proof}
+\end{enumerate}
+\end{solution}
+
+\end{problems}
+\end{document}
+

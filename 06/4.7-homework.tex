@@ -1,0 +1,613 @@
+\input{../include/preamble.tex}
+
+\hwsetup{6}{4.7}{October 6, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+Fill in the blanks in the following proof by contradiction that there is no least positive real number.
+
+{\bf Proof:} Suppose not.
+That is, suppose that there is a least positive real number $x$.
+{\it[We must deduce \underline{(a)\hspace{2em}}].}
+Consider the number $x/2$.
+Since $x$ is a positive real number, $x/2$ is also \underline{(b)\hspace{2em}}.
+In addition, we can deduce that $x/2 < x$ by multiplying both sides of the inequality $1 < 2$ by \underline{(c)\hspace{2em}} and dividing \underline{(d)\hspace{2em}}.
+Hence $x/2$ is a positive real number that is less than the least positive real number.
+This is a \underline{(e)\hspace{2em}}.
+{\it[Thus the supposition is false, and so there is no least positive real number.]}
+
+\begin{solution}
+  \begin{enumerate}[label=(\alph*)]
+  \item a contradiction
+  \item a real positive number
+  \item $x$
+  \item by 2
+  \item contradiction
+  \end{enumerate}
+\end{solution}
+
+
+\prob{5}
+Carefully formulate the negations of each of the statements in 5--7.
+Then prove each statement by contradiction.
+
+There is no greatest even integer.
+
+\begin{solution}
+  The statement is, ``There is no greatest even integer.''
+  \begin{quote}
+    $\forall$ even integers $N$, $\exists$ an even integer $n$ such that $n > N$.
+  \end{quote}
+
+  The negation is, ``There is a greatest even integer.''
+  \begin{quote}
+    $\exists$ an even integer $N$ such that $\forall$ even integers $n$, $N \ge n$.
+  \end{quote}
+
+  \begin{proof}
+    Suppose not.
+    Suppose that there is an even integer $N$ such that $N \ge n$ for all integers $n$.
+    [Show that the supposition produces a contradiction.]
+
+    By definition of even, there is an integer $k$ such that $N = 2k$.
+
+    Let $M = N + 2$.
+    Then
+    \[
+      M = N + 2 = 2k + 2 = 2(k + 1)
+    \]
+    by substitution and algebra.
+    $M$ is an integer because the sums of integers are integers,
+    and $M$ is even by definition of even.
+
+    % Since $2 > 0$, $M = N + 2 > N$.
+    Also, $M - N = N + 2 - N = 2$, so $M > N$.
+
+    Thus, $M$ is an even integer that is greater than $N$,
+    which contradicts the supposition that $N$ is the greatest even integer.
+
+    Therefore, the supposition is false and there is no greatest even integer.
+  \end{proof}
+\end{solution}
+
+
+\prob{6}
+There is no greatest negative real number.
+
+\begin{solution}
+  The statement is, ``There is no greatest negative real number.''
+  \begin{quote}
+    $\forall$ negative real numbers $R$, $\exists$ a negative real number $r$ such that $r > R$.
+  \end{quote}
+
+  The negation is, ``There is a greatest negative real number.''
+  \begin{quote}
+    $\exists$ a negative real number $R$ such that $\forall$ negative real numbers $r$, $R \ge r$.
+  \end{quote}
+
+  \begin{proof}
+    Suppose not.
+    Suppose there is a negative real number $R$ that is the greatest negative real number.
+    [Show that this leads to a contradiction.]
+
+    Let $S = \frac{R}{2}$.
+    By properties of real numbers,
+    when any negative real number is divided by positive two,
+    the result is another negative real number.
+    So $S$ is negative.
+
+    Assess $S - R$ to determine whether $S$ is greater or less than $R$:
+    \[
+      S - R = \frac{R}{2} - R = - \frac{R}{2}
+    \]
+    Since $R$ is negative, $-\frac{R}{2}$ is positive, so $S - R > 0$ and $S > R$.
+
+    Thus, $S$ is a negative real number that is greater than $R$,
+    which contradicts the supposition that $R \ge r$
+    for every negative real number $r$.
+
+    Therefore, the supposition is false and there is no greatest negative real number.
+  \end{proof}
+\end{solution}
+
+
+\prob{7}
+There is no least positive rational number.
+
+\begin{solution}
+  The statement is, ``There is no least positive rational number.''
+  \begin{quote}
+    $\forall$ positive rational numbers $N$, $\exists$ a positive rational number $n$ such that $n < N$.
+  \end{quote}
+  The negation is, ``There is a least positive rational number.''
+  \begin{quote}
+    $\exists$ a positive rational number $N$ such that $\forall$ positive rational numbers $n$, $N \le n$.
+  \end{quote}
+  \begin{proof}
+    Suppose not.
+    Suppose that there is a positive rational number $N$
+    such that $N \le n$ for all positive rational numbers $n$.
+    [Deduce a contradiction.]
+
+    By definition of rational number, $N = \frac{r}{s}$ where $r$ and $s$ are integers and $s \ne 0$.
+
+    Let $M = \frac{N}{2}$.
+    Then $M = \frac{r}{s} \cdot \frac{1}{2} = \frac{r}{2s}$.
+    $M$ is a positive rational number
+    because both $N = \frac{r}{s}$ and $2$ are positive, and the products and quotients of positive integers are positive.
+
+    Next,
+    \[
+      M - N = \frac{N}{2} - N = -\frac{N}{2}
+    \]
+    Since $N$ is positive, $-\frac{N}{2}$ is negative.
+    Thus $M - N < 0$ and so $M < N$.
+
+    $M$ is a positive rational number that is less than $N$,
+    which contradicts the supposition that $N \le n$
+    for all positive rational numbers $n$.
+
+    Therefore the supposition is false and there is no least positive rational number.
+  \end{proof}
+\end{solution}
+
+
+\prob{9}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  When asked to prove that the difference of any irrational number and any rational number is irrational,
+  a student began,
+  ``Suppose not.
+  That is, suppose the difference of any irrational number and any rational number is rational.''
+
+  What is wrong with beginning the proof in this way?
+  ({\it Hint:} If needed, review the answer to exercise 11 in Section 3.2.)
+
+  \begin{solution}
+    The negation is incorrect.
+
+    The statement is, ``the difference of any irrational number and any rational number is irrational,''
+    \begin{quote}
+      $\forall$ irrational numbers $i$,
+      $\forall$ rational numbers $r$,
+      $\exists$ an irrational number $j$ such that $i - r = j$.
+    \end{quote}
+    The negation is, ``the difference of some irrational number and some rational number is not irrational.''
+    \begin{quote}
+      $\exists$ an irrational number $i$,
+      $\exists$ a rational number $r$ such that
+      $\forall$ irrational numbers $j$, $i - r \ne j$.
+    \end{quote}
+  \end{solution}
+
+
+\item
+  Prove that the difference of any irrational number and any rational number is irrational.
+
+  \begin{solution}
+    \begin{proof}
+      Suppose not.
+      Suppose that there is an irrational number $s$ and a rational number $r$ such that
+      $s - r$ is rational.
+      [Deduce that this leads to a contradiction.]
+
+      Let $R = s - r$.
+      Then since $r$ and $R$ are rational numbers, by definition of rational, $r = \frac{a}{b}$ and $R = \frac{c}{d}$
+      where $a$, $b$, $c$, and $d$ are integers, $b \ne 0$, and $d \ne 0$.
+      Thus, by substitution and algebra:
+      \begin{align*}
+        s - r &= R \\
+        s &= R + r
+        s &= \frac{c}{d} + \frac{a}{b} = \frac{cb + ad}{bd}
+      \end{align*}
+      Note that $bd \ne 0$ by the Zero Product Property because $b \ne 0$ and $d \ne 0$,
+      and numerator $cb + ad$ and denominator $bd$ are integers because the products and sums of integers are integers.
+
+      $s$ is therefore a rational number by definition of rational number, which contradicts the supposition that $s$ is an irrational number.
+
+      Because the supposition is false, the original statement is true.
+      Therefore, the difference of any irrational number and any rational number is irrational.
+    \end{proof}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{11}
+Let $T$ be the statement: The sum of any two rational numbers is rational.
+Then $T$ is true, but the following “proof” is incorrect.
+Find the mistake.
+
+``{\bf Proof by contradiction:}
+Suppose not.
+That is, suppose that the sum of any two rational numbers is not rational.
+This means that no matter what two rational numbers are chosen their sum is not rational.
+Now both 1 and 3 are rational because $1 = 1/1$ and $3 = 3/1$,
+and so both are ratios of integers with a nonzero denominator.
+Hence, by a supposition, the sum of 1 and 3, which is 4, is not rational.
+But 4 is rational because $4 = 4/1$, which is a ratio of integers with a nonzero denominator.
+Hence 4 is both rational and not rational, which is a contradiction.
+This contradiction shows that the supposition is false, and hence statement $T$ is true.''
+
+\begin{solution}
+  The negation is incorrect.
+
+  The statement is, ``The sum of any two rational numbers is rational.''
+  \begin{quote}
+    $\forall$ rational numbers $r$ and $s$, $\exists$ a rational number $t$ such that $t = r + s$.
+  \end{quote}
+
+  The negation is, ``There are two rational numbers whose sum is not rational.''
+  \begin{quote}
+    $\exists$ rational numbers $r$ and $s$ such that $\forall$ rational numbers $t$, $t \ne r + s$.
+  \end{quote}
+\end{solution}
+
+
+\prob{18}
+Prove each statement in 16--19 by contradiction.
+
+If $a$ and $b$ are rational numbers, $b \neq 0$, and $r$ is an irrational number, then $a + br$ is irrational.
+
+\begin{solution}
+  The statement is
+  \begin{quote}
+    $\forall$ rational numbers $a$ and $b$ with $b \ne 0$ and $\forall$ irrational numbers $r$,
+    $\exists$ an irrational number $R$ such that $R = a + br$.
+  \end{quote}
+  The negation is, ``There are rational numbers $a$ and $b$, where $b \ne 0$, and an irrational number $r$ such that $a + br$ is not irrational.''
+  \begin{quote}
+    $\exists$ rational numbers $a$ and $b$ with $b \ne 0$ and an irrational number $r$ such that
+    $\forall$ irrational numbers $R$, $R \ne a + br$.
+  \end{quote}
+  Since a number that is ``not irrational'' is rational, the negation can be rephrased as, ``Some rational numbers $a$ and $b$, where $b \ne 0$, and an irrational number $r$ make $a + br$ rational.''
+
+  \begin{proof}
+    Suppose not.
+    Suppose that there are rational numbers $a$ and $b$ with $b \ne 0$ and an irrational number $r$ where $a + br$ is rational.
+
+    Let $R = a + br$.
+    Since we suppose that $R$ is a rational number, $R = \frac{j}{k}$ where $j$ and $k$ are integers and $k \ne 0$ by definition of rational.
+    Also, by definition of rational,
+    $a = \frac{m}{n}$ and $b = \frac{x}{y}$
+    such that $m$, $n$, $x$, and $y$ are integers, $n \ne 0$, and $y \ne 0$.
+    (Also $x \ne 0$ because $b \ne 0$.)
+
+    So by substitution and algebra, we have
+    \begin{align*}
+      a + br &= R \\
+      r &= \left( R - a \right) \cdot \frac{1}{b} \\
+             &= \left( \frac{j}{k} - \frac{m}{n} \right) \cdot \frac{y}{x}
+               = \frac{jn - km}{kn} \cdot \frac{y}{x} = \frac{y(jn - km)}{knx}
+    \end{align*}
+    $knx \ne 0$ by the Zero Product Property because $s \ne 0$, $n \ne 0$, and $x \ne 0$.
+    Also, the numerator and denominator are integers because the products and differences of integers are integers.
+
+    Therefore, $r$ is rational by definition of rational, which contradicts the supposition that $r$ is irrational.
+    So the original statement is true:
+    if $a$ and $b$ are rational numbers, $b \neq 0$, and $r$ is an irrational number, then $a + br$ is irrational.
+  \end{proof}
+\end{solution}
+
+
+\prob{21}
+Consider the statement “For every integer $n$, if $n^2$ is odd then $n$ is odd.”
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Write what you would suppose and what you would need to show to prove this statement by contradiction.
+
+  \begin{solution}
+    Statement: $\forall$ integers $n$, $n^2$ is odd $\to$ $n$ is odd.
+
+    Negation: $\exists$ an integer $n$ such that $n^2$ is odd and $n$ is even.
+    Or more simply, $\exists$ an even integer $n$ such that $n^2$ is odd.
+
+    Suppose that there is an even integer $n$ such that $n^2$ is odd.
+    Show that that the suppositions that $n$ is even and $n^2$ is odd lead to a contradiction.
+  \end{solution}
+
+\item Write what you would suppose and what you would need to show to prove this statement by contraposition.
+
+  \begin{solution}
+    Contrapositive: $\forall$ integers $n$, if $n$ is even, then $n^2$ is even.
+
+    Suppose that $n$ is any even integer.
+    Show that $n^2$ is even.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{24}
+Prove each of the statements in 23--25 in two ways:
+\begin{enumerate*}[label=(\alph*)]
+\item by contraposition and
+\item by contradiction.
+\end{enumerate*}
+
+The reciprocal of any irrational number is irrational.
+(The reciprocal of a nonzero real number $x$ is $1/x$.)
+
+\begin{solution}
+  The statement is, $\forall$ irrational number $x$, $1/x$ is irrational.
+
+  Or $\forall$ real numbers $x$, if $x$ is irrational, then $1/x$ is irrational.
+\end{solution}
+
+\begin{enumerate}[label=\alph*.]
+\item
+  Contrapositive:
+  $\forall$ real numbers $x$, if $1/x$ is rational, then $x$ is rational.
+
+  \begin{proof}
+    Suppose that $1/x$ is a rational number.
+    [Show that $x$ is a rational number.]
+
+    By definition of rational,
+    since $1/x$ is rational, then $x \ne 0$.
+    Furthermore, there are integers $a$ and $b$ such that $\frac{1}{x} = \frac{a}{b}$ with $b \ne 0$.
+    Using substitution and algebra
+    \begin{align*}
+      \frac{1}{x} &= \frac{a}{b} \\
+      x &= \frac{b}{a}
+    \end{align*}
+    And since $x \ne 0$, then also $b \ne 0$.
+
+    Thus $x$ is non-zero rational number by the definition of rational.
+
+    By the contrapositive, if $1/x$ is a rational number, then $x$ is a rational number.
+    So the original statement must be true:
+    if $x$ is irrational, then $1/x$ is irrational.
+  \end{proof}
+
+\item
+  Negation:
+  $\exists$ an irrational number $x$ such that $1/x$ is rational.
+
+  \begin{proof}
+    Suppose that $x$ is some irrational number and $1/x$ is rational.
+    [Show that the supposition leads to a contradiction.]
+
+    By definition of rational,
+    since $1/x$ is supposed to be rational,
+    then $x \ne 0$.
+    Furthermore, there are integers $a$ and $b$ such that $\frac{1}{x} = \frac{a}{b}$ with $b \ne 0$.
+        Using substitution and algebra
+    \begin{align*}
+      \frac{1}{x} &= \frac{a}{b} \\
+      x &= \frac{b}{a}
+    \end{align*}
+    And since $x \ne 0$, then also $b \ne 0$.
+
+    Thus $x$ is non-zero rational number by the definition of rational,
+    which contradicts the supposition that $x$ is irrational.
+
+    Therefore, the original statement is true:
+    the reciprocal of any irrational number is irrational.
+  \end{proof}
+\end{enumerate}
+
+
+\prob{30}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  Let $n = 53$.
+  Find an approximate value for $\sqrt{n}$
+  and write a list of all the prime numbers less than or equal to $\sqrt{n}$.
+  Is the following statement true or false?
+  When $n = 53$, $n$ is not divisible by any prime number less than or equal to $\sqrt{n}$.
+
+  \begin{solution}
+    Note that $7 < \sqrt{53} < 8$ because $7^2 = 49 < 53 < 8^2 = 64$.
+
+    The prime numbers $2, 3, 5, 7$ are $\le \sqrt{53}$ and none of them are factors of $53$.
+
+    The statement is true:  $n$ is not divisible by any prime number less than or equal to $\sqrt{n}$.
+  \end{solution}
+
+\item
+  Suppose $n$ is a fixed integer.
+  Let $S$ be the statement,
+  “$n$ is not divisible by any prime number less than or equal to $\sqrt{n}$.”
+  The following statement is equivalent to $S$:
+  \begin{quote}
+    $\forall$ prime number $p$, if $p$ is less than or equal to $\sqrt{n}$ then $n$ is not divisible by $p$.
+  \end{quote}
+
+  Which of the following are negations for $S$?
+  \begin{enumerate}[label=(\roman*)]
+  \item $\exists$ a prime number $p$ such that $p \leq \sqrt{n}$ and $n$ is divisible by $p$.
+  \item $n$ is divisible by every prime number less than or equal to $\sqrt{n}$.
+  \item $\exists$ a prime number $p$ such that $p$ is a multiple of $n$ and $p$ is less than or equal to $\sqrt{n}$.
+  \item $n$ is divisible by some prime number that is less than or equal to $\sqrt{n}$.
+  \item $\forall$ prime number $p$, if $p$ is less than or equal to $\sqrt{n}$, then $n$ is divisible by $p$.
+  \end{enumerate}
+
+  \begin{solution}
+    i and iv are negations of $S$.
+
+    The negation has the form
+    \begin{quote}
+      $\exists$ a prime number $p$ such that $p \le \sqrt{n}$ and $n$ is divisible by $p$.
+    \end{quote}
+    Statement (i) matches the exactly and (iv) is logically equivalent.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{31}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  Prove by contraposition:
+  For all positive integers $n, r, s$, if $rs \leq n$ then $r \leq \sqrt{n}$ or $s \leq \sqrt{n}$.
+
+  {\it Hint:} Use Theorem T27 in Appendix A: if $0 < a < c$ and $0 < b < d$, then $0 < ab < cd$.
+
+  \begin{solution}
+    The contrapositive is,
+    “for all positive integers $n, r, s$, if $r > \sqrt{n}$ and $s > \sqrt{n}$, then $rs > n$.”
+
+    \begin{proof}
+      Suppose that $n, r, s$ are any positive integers such that $r > \sqrt{n}$ and $s > \sqrt{n}$.
+      [Show that $rs > n$.]
+
+      Since the square root of a positive number is positive,
+      we have $0 < \sqrt{n} < r$ and $0 < \sqrt{n} < s$.
+      And since all the terms are positive, by Theorem T27
+      \begin{align*}
+        0 &< \sqrt{n} \sqrt{n} < rs \\
+        0 &< n < rs
+      \end{align*}
+      Thus the conclusion of the contrapositive is true, $rs > n$.
+      So the original statement is also true
+      because it is logically equivalent to the contrapositive.
+    \end{proof}
+  \end{solution}
+
+\item Prove:
+  For each integer $n > 1$,
+  if $n$ is not prime
+  then there exists a prime number $p$
+  such that $p \leq \sqrt{n}$ and $n$ is divisible by $p$.
+
+  {\it Hint:} Use the results of part (a), Theorems 4.4.1, 4.4.3, and 4.4.4, and the transitive property of order.
+  \begin{itemize}
+  \item Theorem 4.4.1: A Positive Divisor of a Positive Integer (p.~191)
+    \begin{quote}
+      For all integers $a$ and $b$, if $a$ and $b$ are positive and $a$ divides $b$ then $a \le b$.
+    \end{quote}
+
+  \item Theorem 4.4.3: Transitivity of Divisibility (p.~193)
+    \begin{quote}
+      For all integers $a$, $b$, and $c$, if $a$ divides $b$ and $b$ divides $c$, then $a$ divides $c$.
+    \end{quote}
+
+  \item Theorem 4.4.4: Divisibility by a Prime (p.~194)
+    \begin{quote}
+      Any integer $n > 1$ is divisible by a prime number.
+    \end{quote}
+  \end{itemize}
+
+  \begin{solution}
+    Note that I could not do this one myself.  I needed help.
+
+    \begin{proof}
+      Suppose that $n$ is any integer that is not prime and $n > 1$.
+      [Show that there exists a prime number $p$
+      such that $p \leq \sqrt{n}$ and $n$ is divisible by $p$.]
+
+      By definition of composite,
+      there are integers $r$ and $s$ such that $n = rs$
+      and $1 < r < n$
+      and $1 < s < n$.
+
+      \begin{description}
+      \item[Using part a]
+        $n$, $r$, and $s$ are positive integers and $rs \le n$ (since $rs = n$).
+        So $r \le \sqrt{n}$ or $s \le \sqrt{n}$ by part (a).
+
+        Let $a$ be one of $r$ or $s$ with $a \le \sqrt{n}$.
+        Then $a$ is an integer, $a > 1$, and $a \mid n$, because $n = rs$ is $a$ times an integer.
+
+      \item[Using Theorem 4.4.4 and 4.4.3]
+        Since $a > 1$, there is a prime number $p$ such that  $p \mid a$ by Theorem 4.4.4 (divisibility by a prime).
+        Since $p \mid a$ and $a \mid n$, then $p \mid n$ by Theorem 4.4.3 (transitivity of divisibility).
+
+      \item[Using Theorem 4.4.1]
+        Since $p$ and $a$ are positive and $p \mid a$, then $p \le a$ by Theorem 4.4.1 (positive divisor of a positive integer).
+        And since $p \le a$ and $a \le \sqrt{n}$, then $p \le \sqrt{n}$ (transitive property of order).
+      \end{description}
+
+      Thus $p$ is a prime number such that $p \le \sqrt{n}$ and $p \mid n$.
+    \end{proof}
+  \end{solution}
+
+\item
+  State the contrapositive of the result of part (b).
+
+  The results of exercise 31 provide a way to test whether an integer is prime.
+
+  \begin{solution}
+    The statement is
+    $\forall$ integers $n$ with $n > 1$,
+    if $n$ is not prime,
+    then there $\exists$ a prime number $p$
+    such that $p \leq \sqrt{n}$ and $n$ is divisible by $p$.
+
+    Negating the conclusion gives
+    \begin{quote}
+      $\forall$ prime numbers $p$, $p > \sqrt{n}$ or $n$ is not divisible by $p$
+    \end{quote}
+    or equivalently
+    \begin{quote}
+      $\forall$ prime numbers $p$, if $p \le \sqrt{n}$, then $n$ is not divisible by $p$.
+    \end{quote}
+    and also equivalently (moving the hypothesis into the domain)
+    \begin{quote}
+      $\forall$ prime numbers $p$ with $p \le \sqrt{n}$, $n$ is not divisible by $p$.
+    \end{quote}
+    and also also equivalently (by $\forall x,\ \sim Q(x) \equiv\ \sim(\exists x \text{ such that } Q(x))$)
+    \begin{quote}
+      $n$ is not divisible by any prime number $p \le \sqrt{n}$.
+    \end{quote}
+
+    The contrapositive is
+    \begin{quote}
+      $\forall$ integers $n$ with $n > 1$,
+      if ($\forall$ prime numbers $p$, $p > \sqrt{n}$ or $n$ is not divisible by $p$),
+      then $n$ is prime.
+    \end{quote}
+    Or equivalently,
+    $\forall$ integers $n > 1$,
+    if $n$ is not divisible by any prime number $p \le \sqrt{n}$,
+    then $n$ is prime.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{32}
+Use the test for primality to determine whether the following numbers are prime or not.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item 667
+
+  \begin{solution}
+    We have \( 25 < \sqrt{667} < 26 \) because \( 25^2 = 625 < 667 < 26^2 = 676 \).
+    So test whether the prime numbers from 2--25 are factors of $667$:
+    $2, 3, 5, 7, 11, 13, 17, 19, 23$.
+
+    Of these, $23 \cdot 29 = 667$, so $667$ is not a prime number.
+  \end{solution}
+
+\item 557
+
+  \begin{solution}
+    We have \( 23 < \sqrt{557} < 24 \) because \( 23^2 = 529 < 557 < 24^2 = 576\).
+    So test whether the prime numbers from 2--23 are factors of $667$:
+    $2, 3, 5, 7, 11, 13, 17, 19, 23$.
+
+    None are factors of $557$, so $557$ is a prime number.
+  \end{solution}
+
+\item 527
+
+  \begin{solution}
+    We have \( 22 < \sqrt{527} < 23 \) because \( 22^2 = 484 < 527 < 23^2 529 \).
+    So test whether the prime numbers from 2--22 are factors of $667$:
+    $2, 3, 5, 7, 11, 13, 17, 19, 23$.
+
+    Of these, $17 \cdot 31 = 527$, so $527$ is not a prime number.
+  \end{solution}
+
+\item 613
+
+  \begin{solution}
+    We have \( 24 < \sqrt{613} < 25 \) because \( 24^2 = 576 < 667 < 25^2 = 625 \).
+    So test whether the prime numbers from 2--24 are factors of $613$:
+    $2, 3, 5, 7, 11, 13, 17, 19, 23$.
+
+    None are factors of $613$, so $613$ is a prime number.
+  \end{solution}
+\end{enumerate}
+
+\end{problems}
+\end{document}

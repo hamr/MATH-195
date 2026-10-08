@@ -1088,59 +1088,904 @@
 <attribute name="Width" >3</attribute>
 <attribute name="Xpos" >0</attribute>
 <attribute name="Ypos" >0</attribute>
-<item ID="1790265081" Creator="Robert Hamrick" >
-<attribute name="Alias" >1790263141</attribute>
-<attribute name="Created" >2026-09-24T08:19:00-07:00</attribute>
+<item ID="1791337007" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790954646</attribute>
+<attribute name="Created" >2026-10-02T08:24:05-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-09-24T08:19:00-07:00</attribute>
+<attribute name="Modified" >2026-10-02T08:24:05-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >0.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
-<item ID="1790265082" Creator="Robert Hamrick" >
-<attribute name="Alias" >1790263156</attribute>
-<attribute name="Created" >2026-09-24T08:19:15-07:00</attribute>
+<item ID="1791337006" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790263174</attribute>
+<attribute name="Created" >2026-09-24T08:19:33-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-09-24T08:19:15-07:00</attribute>
+<attribute name="Modified" >2026-10-06T18:25:31-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >5.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
-<item ID="1790265085" Creator="Robert Hamrick" >
-<attribute name="Alias" >1790263174</attribute>
-<attribute name="Created" >2026-09-24T08:19:33-07:00</attribute>
-<attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-09-24T08:19:33-07:00</attribute>
-<attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
-<attribute name="Ypos" >0.5</attribute>
-</item>
-<item ID="1790265084" Creator="Robert Hamrick" >
+<item ID="1791337005" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790263195</attribute>
 <attribute name="Created" >2026-09-24T08:19:54-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-24T08:19:54-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
-<attribute name="Ypos" >3.98</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
 </item>
-<item ID="1790265086" Creator="Robert Hamrick" >
+<item ID="1791337008" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790263236</attribute>
 <attribute name="Created" >2026-09-24T08:20:35-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-24T08:20:35-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >0.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
-<item ID="1790265083" Creator="Robert Hamrick" >
+<item ID="1791337004" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790263261</attribute>
 <attribute name="Created" >2026-09-24T08:21:00-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-24T08:21:00-07:00</attribute>
 <attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+</agent>
+<agent ID="1791289504" Creator="Robert Hamrick" proto="Module" >
+<attribute name="Agent" >true</attribute>
+<attribute name="AgentPriority" >20</attribute>
+<attribute name="AgentQuery" >$Prototype=&quot;ModuleDefinition&quot;;</attribute>
+<attribute name="Created" >2026-10-06T05:25:03-07:00</attribute>
+<attribute name="DominantLanguage" >fr</attribute>
+<attribute name="HTMLExportChildren" >false</attribute>
+<attribute name="Height" >3</attribute>
+<attribute name="Modified" >2026-10-06T05:25:03-07:00</attribute>
+<attribute name="Name" >Definitions</attribute>
+<attribute name="Sentiment" >-0.200000003</attribute>
+<attribute name="Sentiments" >-0.2</attribute>
+<attribute name="Sort" >Name</attribute>
+<attribute name="Width" >3</attribute>
+<attribute name="Xpos" >0</attribute>
+<attribute name="Ypos" >0</attribute>
+<item ID="1791289603" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790532415</attribute>
+<attribute name="Created" >2026-09-27T11:06:54-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-27T11:06:54-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791337449" Creator="Robert Hamrick" >
+<attribute name="Alias" >1791337070</attribute>
+<attribute name="Created" >2026-10-06T18:37:49-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-06T18:38:33-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289555" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668373</attribute>
+<attribute name="Created" >2026-08-25T07:32:52-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:32:52-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289558" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563832</attribute>
+<attribute name="Created" >2026-09-16T06:03:51-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:04:27-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289606" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789564867</attribute>
+<attribute name="Created" >2026-09-16T06:21:06-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:27:03-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289623" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790209079</attribute>
+<attribute name="Created" >2026-09-23T17:17:58-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-23T17:19:20-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289581" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563179</attribute>
+<attribute name="Created" >2026-09-16T05:52:58-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:00:17-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289568" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788626800</attribute>
+<attribute name="Created" >2026-09-05T09:46:39-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:46:39-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289615" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789702506</attribute>
+<attribute name="Created" >2026-09-17T20:35:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-17T20:36:08-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289572" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788625939</attribute>
+<attribute name="Created" >2026-09-05T09:32:18-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:45:58-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1791289553" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668606</attribute>
+<attribute name="Created" >2026-08-25T07:36:45-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-31T08:17:05-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289597" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789445961</attribute>
+<attribute name="Created" >2026-09-14T21:19:20-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T21:20:55-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289556" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789571294</attribute>
+<attribute name="Created" >2026-09-16T08:08:13-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T08:11:05-07:00</attribute>
+<attribute name="Width" >4</attribute>
 <attribute name="Xpos" >10.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289544" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668427</attribute>
+<attribute name="Created" >2026-08-25T07:33:46-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:33:46-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289560" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789561829</attribute>
+<attribute name="Created" >2026-09-16T05:30:28-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T05:30:28-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289617" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789702885</attribute>
+<attribute name="Created" >2026-09-17T20:41:24-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-17T20:49:55-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289601" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790532290</attribute>
+<attribute name="Created" >2026-09-27T11:04:49-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-27T11:06:13-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289570" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788626806</attribute>
+<attribute name="Created" >2026-09-05T09:46:45-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:46:45-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289538" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668323</attribute>
+<attribute name="Created" >2026-08-25T07:32:02-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:32:02-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289536" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668270</attribute>
+<attribute name="Created" >2026-08-25T07:31:09-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:31:09-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
+</item>
+<item ID="1791289616" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789700882</attribute>
+<attribute name="Created" >2026-09-17T20:08:01-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-20T14:19:17-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289613" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789702438</attribute>
+<attribute name="Created" >2026-09-17T20:33:57-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-17T20:34:35-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289585" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788912207</attribute>
+<attribute name="Created" >2026-09-08T17:03:26-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-08T17:03:26-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289580" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563186</attribute>
+<attribute name="Created" >2026-09-16T05:53:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:00:06-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289595" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789421023</attribute>
+<attribute name="Created" >2026-09-14T14:23:42-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T14:24:20-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289577" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563426</attribute>
+<attribute name="Created" >2026-09-16T05:57:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T05:57:58-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289624" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790570367</attribute>
+<attribute name="Created" >2026-09-27T21:39:26-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-27T22:27:49-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289537" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668294</attribute>
+<attribute name="Created" >2026-08-25T07:31:33-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:43:40-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289569" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788626761</attribute>
+<attribute name="Created" >2026-09-05T09:46:00-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:46:00-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289612" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789566225</attribute>
+<attribute name="Created" >2026-09-16T06:43:44-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:49:53-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
+</item>
+<item ID="1791289546" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668378</attribute>
+<attribute name="Created" >2026-08-25T07:32:57-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-19T13:18:55-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289564" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788912615</attribute>
+<attribute name="Created" >2026-09-08T17:10:14-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T14:40:22-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289576" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789571312</attribute>
+<attribute name="Created" >2026-09-16T08:08:31-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T08:10:25-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289541" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668603</attribute>
+<attribute name="Created" >2026-08-25T07:36:42-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-31T07:45:13-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289554" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668418</attribute>
+<attribute name="Created" >2026-08-25T07:33:37-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:33:37-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289618" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789704014</attribute>
+<attribute name="Created" >2026-09-17T21:00:13-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-18T08:04:15-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289598" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789418747</attribute>
+<attribute name="Created" >2026-09-14T13:45:46-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T13:46:41-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289602" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790532396</attribute>
+<attribute name="Created" >2026-09-27T11:06:35-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-27T11:06:35-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289583" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788625897</attribute>
+<attribute name="Created" >2026-09-05T09:31:36-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:31:36-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289534" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788625903</attribute>
+<attribute name="Created" >2026-09-05T09:31:42-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:31:42-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1791289539" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668405</attribute>
+<attribute name="Created" >2026-08-25T07:33:24-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:33:24-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289571" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788700615</attribute>
+<attribute name="Created" >2026-09-06T06:16:54-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-06T06:27:38-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289596" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789479630</attribute>
+<attribute name="Created" >2026-09-15T06:40:29-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-15T06:46:19-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289589" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789046540</attribute>
+<attribute name="Created" >2026-09-10T06:22:19-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-10T06:28:59-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289599" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789046981</attribute>
+<attribute name="Created" >2026-09-10T06:29:40-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T13:39:29-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289590" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789046522</attribute>
+<attribute name="Created" >2026-09-10T06:22:01-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-10T06:27:16-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289592" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789312866</attribute>
+<attribute name="Created" >2026-09-13T08:21:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-15T06:55:32-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289578" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789702697</attribute>
+<attribute name="Created" >2026-09-17T20:38:16-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-17T20:40:11-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289540" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668409</attribute>
+<attribute name="Created" >2026-08-25T07:33:28-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:33:28-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289604" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788700985</attribute>
+<attribute name="Created" >2026-09-06T06:23:04-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-06T06:25:57-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1791289542" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668377</attribute>
+<attribute name="Created" >2026-08-25T07:32:56-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:32:56-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289552" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668375</attribute>
+<attribute name="Created" >2026-08-25T07:32:54-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:32:54-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289608" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789564774</attribute>
+<attribute name="Created" >2026-09-16T06:19:33-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:19:33-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289551" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668626</attribute>
+<attribute name="Created" >2026-08-25T07:37:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-31T07:32:10-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289574" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668384</attribute>
+<attribute name="Created" >2026-08-25T07:33:03-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-31T07:57:23-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289588" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668611</attribute>
+<attribute name="Created" >2026-08-25T07:36:50-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-31T08:33:31-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289587" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668617</attribute>
+<attribute name="Created" >2026-08-25T07:36:56-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-22T10:32:57-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289549" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668629</attribute>
+<attribute name="Created" >2026-08-25T07:37:08-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-31T20:47:19-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289584" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789418446</attribute>
+<attribute name="Created" >2026-09-14T13:40:45-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T13:41:46-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289614" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789701246</attribute>
+<attribute name="Created" >2026-09-17T20:14:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-18T07:37:01-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
+</item>
+<item ID="1791289567" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788626814</attribute>
+<attribute name="Created" >2026-09-05T09:46:53-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:46:53-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289548" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668363</attribute>
+<attribute name="Created" >2026-08-25T07:32:42-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:32:42-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289622" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789703631</attribute>
+<attribute name="Created" >2026-09-17T20:53:50-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-17T20:58:04-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289620" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789703433</attribute>
+<attribute name="Created" >2026-09-17T20:50:32-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-17T20:52:30-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289625" Creator="Robert Hamrick" >
+<attribute name="Alias" >1790532185</attribute>
+<attribute name="Created" >2026-09-27T11:03:04-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-27T11:04:44-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289619" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789940340</attribute>
+<attribute name="Created" >2026-09-20T14:38:59-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-20T14:41:52-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289611" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789565346</attribute>
+<attribute name="Created" >2026-09-16T06:29:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:37:20-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289535" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668258</attribute>
+<attribute name="Created" >2026-08-25T07:30:57-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:09:28-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289559" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563760</attribute>
+<attribute name="Created" >2026-09-16T06:02:39-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:03:31-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289565" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788626786</attribute>
+<attribute name="Created" >2026-09-05T09:46:25-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:46:25-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1791289573" Creator="Robert Hamrick" >
+<attribute name="Alias" >1791044799</attribute>
+<attribute name="Created" >2026-10-03T09:26:38-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-03T09:26:38-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289594" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789312762</attribute>
+<attribute name="Created" >2026-09-13T08:19:21-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-13T08:42:59-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289609" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789565270</attribute>
+<attribute name="Created" >2026-09-16T06:27:49-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:28:15-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289575" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789564260</attribute>
+<attribute name="Created" >2026-09-16T06:10:59-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:17:50-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289557" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563943</attribute>
+<attribute name="Created" >2026-09-16T06:05:42-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:08:06-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289543" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668434</attribute>
+<attribute name="Created" >2026-08-25T07:33:53-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:33:53-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289582" Creator="Robert Hamrick" >
+<attribute name="Alias" >1791040687</attribute>
+<attribute name="Created" >2026-10-03T08:18:06-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-03T08:20:38-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289547" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668545</attribute>
+<attribute name="Created" >2026-08-25T07:35:44-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:35:44-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289566" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788626810</attribute>
+<attribute name="Created" >2026-09-05T09:46:49-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-05T09:46:49-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289593" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789418522</attribute>
+<attribute name="Created" >2026-09-14T13:42:01-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T13:42:55-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1791289550" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668415</attribute>
+<attribute name="Created" >2026-08-25T07:33:34-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:33:34-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289563" Creator="Robert Hamrick" >
+<attribute name="Alias" >1791044751</attribute>
+<attribute name="Created" >2026-10-03T09:25:50-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-05T07:41:19-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289561" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563203</attribute>
+<attribute name="Created" >2026-09-16T05:53:22-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:01:11-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289591" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788912231</attribute>
+<attribute name="Created" >2026-09-08T17:03:50-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T14:27:53-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289610" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789570700</attribute>
+<attribute name="Created" >2026-09-16T07:58:19-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T08:02:50-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289607" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789570930</attribute>
+<attribute name="Created" >2026-09-16T08:02:09-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T08:04:36-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289579" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789571105</attribute>
+<attribute name="Created" >2026-09-16T08:05:04-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T08:06:50-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289586" Creator="Robert Hamrick" >
+<attribute name="Alias" >1788912197</attribute>
+<attribute name="Created" >2026-09-08T17:03:16-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-08T17:09:26-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289562" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789563113</attribute>
+<attribute name="Created" >2026-09-16T05:51:52-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-16T06:00:24-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289600" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789418726</attribute>
+<attribute name="Created" >2026-09-14T13:45:25-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-14T13:48:27-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1791289605" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789698992</attribute>
+<attribute name="Created" >2026-09-17T19:36:31-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-17T19:36:31-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >31.82</attribute>
+</item>
+<item ID="1791289545" Creator="Robert Hamrick" >
+<attribute name="Alias" >1787668401</attribute>
+<attribute name="Created" >2026-08-25T07:33:20-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-08-25T07:33:20-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >31.82</attribute>
+</item>
+<item ID="1791289621" Creator="Robert Hamrick" >
+<attribute name="Alias" >1789940531</attribute>
+<attribute name="Created" >2026-09-20T14:42:10-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-09-20T14:42:40-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 </agent>
 <item ID="1787584933" Creator="Robert Hamrick" proto="Module" >
@@ -3430,7 +4275,7 @@ n \text{ is even } &amp;\iff n = 2k \text{ for some integer } k \\
 n \text{ is odd } &amp;\iff n = 2k + 1 \text{ for some integer } k \\
 \end{align*}
 \\]</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7ABAAAKwAAAAEAAAC4BAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEFuIGludGVnZXIgXFxcXCggbiBcXFxcKSBpcyAKXGkgKioKXGkwXGIgZXZlbgpcaVxiMCAqKgpcaTAgIGlmLCBhbmQgb25seSBpZiwgXFxcXCggbiBcXFxcKSBlcXVhbHMgdHdpY2Ugc29tZSBpbnRlZ2VyLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBBbiBpbnRlZ2VyIFxcXFwoIG4gXFxcXCkgaXMgClxpICoqClxpMFxiIG9kZApcaVxiMCAqKgpcaTAgIGlmLCBhbmQgb25seSBpZiwgXFxcXCggbiBcXFxcKSBlcXVhbHMgdHdpY2Ugc29tZSBpbnRlZ2VyIHBsdXMgb25lLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIFxcXFxbXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcYmVnaW5ce2FsaWduKlx9XGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIG4gXFx0ZXh0XHsgaXMgZXZlbiBcfSAmXFxpZmYgbiA9IDJrIFxcdGV4dFx7IGZvciBzb21lIGludGVnZXIgXH0gayBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIG4gXFx0ZXh0XHsgaXMgb2RkIFx9ICZcXGlmZiBuID0gMmsgKyAxIFxcdGV4dFx7IGZvciBzb21lIGludGVnZXIgXH0gayBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcZW5kXHthbGlnbipcfVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBcXFxcXX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAACJgLRqtgEAAAAAAAAAAAAA</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7ABAAAKwAAAAEAAAC4BAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEFuIGludGVnZXIgXFxcXCggbiBcXFxcKSBpcyAKXGkgKioKXGkwXGIgZXZlbgpcaVxiMCAqKgpcaTAgIGlmLCBhbmQgb25seSBpZiwgXFxcXCggbiBcXFxcKSBlcXVhbHMgdHdpY2Ugc29tZSBpbnRlZ2VyLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBBbiBpbnRlZ2VyIFxcXFwoIG4gXFxcXCkgaXMgClxpICoqClxpMFxiIG9kZApcaVxiMCAqKgpcaTAgIGlmLCBhbmQgb25seSBpZiwgXFxcXCggbiBcXFxcKSBlcXVhbHMgdHdpY2Ugc29tZSBpbnRlZ2VyIHBsdXMgb25lLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIFxcXFxbXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcYmVnaW5ce2FsaWduKlx9XGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIG4gXFx0ZXh0XHsgaXMgZXZlbiBcfSAmXFxpZmYgbiA9IDJrIFxcdGV4dFx7IGZvciBzb21lIGludGVnZXIgXH0gayBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIG4gXFx0ZXh0XHsgaXMgb2RkIFx9ICZcXGlmZiBuID0gMmsgKyAxIFxcdGV4dFx7IGZvciBzb21lIGludGVnZXIgXH0gayBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcZW5kXHthbGlnbipcfVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBcXFxcXX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAD36MRqtgEAAAAAAAAAAAAA</rtfd>
 <html ><![CDATA[An integer \\( n \\) is **even** if, and only if, \\( n \\) equals twice some integer.
 An integer \\( n \\) is **odd** if, and only if, \\( n \\) equals twice some integer plus one.
 
@@ -3461,7 +4306,7 @@ n \text{ is prime } \iff &amp; \forall \text{ positive integers } r \text{ and }
 n \text{ is composite} \iff &amp; \exists \text{ positive integers } r \text{ and } s \\
 &amp; \text{ such that } n = rs \text{ and } 1 &lt; r &lt; n \text{ and }  1 &lt; s &lt; n
 \end{align*} \\]</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5gBwAAKwAAAAEAAABYBwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEFuIGludGVnZXIgXFxcXCggbiBcXFxcKSBpcyAKXGkgKioKXGkwXGIgcHJpbWUKXGlcYjAgKioKXGkwICBpZiwgYW5kIG9ubHkgaWYsIFxcXFwoIG4gPiAxIFxcXFwpIGFuZCBmb3IgYWxsIHBvc2l0aXZlIGludGVnZXJzIFxcXFwoIHIgXFxcXCkgYW5kIFxcXFwoIHMgXFxcXCksIGlmIFxcXFwoIG4gPSBycyBcXFxcKSB0aGVuIGVpdGhlciBcXFxcKCByIFxcXFwpIG9yIFxcXFwoIHMgXFxcXCkgZXF1YWxzIFxcXFwoIG4gXFxcXCkuXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgQW4gaW50ZWdlciBcXFxcKCBuIFxcXFwpIGlzIApcaSAqKgpcaTBcYiBjb21wb3NpdGUKXGlcYjAgKioKXGkwICBpZiwgYW5kIG9ubHkgaWYsIFxcXFwoIG4gPiAxIFxcXFwpIGFuZCBcXFxcKCBuID0gcnMgXFxcXCkgZm9yIHNvbWUgaW50ZWdlcnMgXFxcXCggciBcXFxcKSBhbmQgXFxcXCggcyBcXFxcKSB3aXRoIFxcXFwoIDEgPCByIDwgbiBcXFxcKSBhbmQgXFxcXCggMSA8IHMgPCBuIFxcXFwpLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIFxcXFxbIFxcYmVnaW5ce2FsaWduKlx9XGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIG4gXFx0ZXh0XHsgaXMgcHJpbWUgXH0gXFxpZmYgJiBcXGZvcmFsbCBcXHRleHRceyBwb3NpdGl2ZSBpbnRlZ2VycyBcfSByIFxcdGV4dFx7IGFuZCBcfSBzLCBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICYgXFx0ZXh0XHsgaWYgXH0gbiA9IHJzIFxcdGV4dFx7IHRoZW4gZWl0aGVyIFx9IHIgPSAxIFxcdGV4dFx7IGFuZCBcfSBzID0gbiBcXHRleHRceyBvciBcfSByID0gbiBcXHRleHRceyBhbmQgXH0gcyA9IDEgXFxcXFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBuIFxcdGV4dFx7IGlzIGNvbXBvc2l0ZVx9IFxcaWZmICYgXFxleGlzdHMgXFx0ZXh0XHsgcG9zaXRpdmUgaW50ZWdlcnMgXH0gciBcXHRleHRceyBhbmQgXH0gcyBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICYgXFx0ZXh0XHsgc3VjaCB0aGF0IFx9IG4gPSBycyBcXHRleHRceyBhbmQgXH0gMSA8IHIgPCBuIFxcdGV4dFx7IGFuZCBcfSAgMSA8IHMgPCBuXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcZW5kXHthbGlnbipcfSBcXFxcXX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAABSS7lqtgEAAAAAAAAAAAAA</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5gBwAAKwAAAAEAAABYBwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEFuIGludGVnZXIgXFxcXCggbiBcXFxcKSBpcyAKXGkgKioKXGkwXGIgcHJpbWUKXGlcYjAgKioKXGkwICBpZiwgYW5kIG9ubHkgaWYsIFxcXFwoIG4gPiAxIFxcXFwpIGFuZCBmb3IgYWxsIHBvc2l0aXZlIGludGVnZXJzIFxcXFwoIHIgXFxcXCkgYW5kIFxcXFwoIHMgXFxcXCksIGlmIFxcXFwoIG4gPSBycyBcXFxcKSB0aGVuIGVpdGhlciBcXFxcKCByIFxcXFwpIG9yIFxcXFwoIHMgXFxcXCkgZXF1YWxzIFxcXFwoIG4gXFxcXCkuXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgQW4gaW50ZWdlciBcXFxcKCBuIFxcXFwpIGlzIApcaSAqKgpcaTBcYiBjb21wb3NpdGUKXGlcYjAgKioKXGkwICBpZiwgYW5kIG9ubHkgaWYsIFxcXFwoIG4gPiAxIFxcXFwpIGFuZCBcXFxcKCBuID0gcnMgXFxcXCkgZm9yIHNvbWUgaW50ZWdlcnMgXFxcXCggciBcXFxcKSBhbmQgXFxcXCggcyBcXFxcKSB3aXRoIFxcXFwoIDEgPCByIDwgbiBcXFxcKSBhbmQgXFxcXCggMSA8IHMgPCBuIFxcXFwpLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIFxcXFxbIFxcYmVnaW5ce2FsaWduKlx9XGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIG4gXFx0ZXh0XHsgaXMgcHJpbWUgXH0gXFxpZmYgJiBcXGZvcmFsbCBcXHRleHRceyBwb3NpdGl2ZSBpbnRlZ2VycyBcfSByIFxcdGV4dFx7IGFuZCBcfSBzLCBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICYgXFx0ZXh0XHsgaWYgXH0gbiA9IHJzIFxcdGV4dFx7IHRoZW4gZWl0aGVyIFx9IHIgPSAxIFxcdGV4dFx7IGFuZCBcfSBzID0gbiBcXHRleHRceyBvciBcfSByID0gbiBcXHRleHRceyBhbmQgXH0gcyA9IDEgXFxcXFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBuIFxcdGV4dFx7IGlzIGNvbXBvc2l0ZVx9IFxcaWZmICYgXFxleGlzdHMgXFx0ZXh0XHsgcG9zaXRpdmUgaW50ZWdlcnMgXH0gciBcXHRleHRceyBhbmQgXH0gcyBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICYgXFx0ZXh0XHsgc3VjaCB0aGF0IFx9IG4gPSBycyBcXHRleHRceyBhbmQgXH0gMSA8IHIgPCBuIFxcdGV4dFx7IGFuZCBcfSAgMSA8IHMgPCBuXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcZW5kXHthbGlnbipcfSBcXFxcXX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAABTBsRqtgEAAAAAAAAAAAAA</rtfd>
 <html ><![CDATA[An integer \\( n \\) is **prime** if, and only if, \\( n > 1 \\) and for all positive integers \\( r \\) and \\( s \\), if \\( n = rs \\) then either \\( r \\) or \\( s \\) equals \\( n \\).
 
 An integer \\( n \\) is **composite** if, and only if, \\( n > 1 \\) and \\( n = rs \\) for some integers \\( r \\) and \\( s \\) with \\( 1 < r < n \\) and \\( 1 < s < n \\).
@@ -3747,12 +4592,34 @@ r \text{ is rational } \iff \exists \text{ integers } a \text{ and } b \text{ su
 <attribute name="DominantLanguage" >en</attribute>
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-22T10:21:41-07:00</attribute>
-<attribute name="Name" >Module 1-4 exam review</attribute>
+<attribute name="Name" >Modules 1-4 review</attribute>
 <attribute name="Sentiment" >-0.8000000119</attribute>
 <attribute name="Sentiments" >-0.8</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >27</attribute>
 <attribute name="Ypos" >0</attribute>
+<item ID="1790954561" Creator="Robert Hamrick" proto="ModuleAssignments" >
+<attribute name="Created" >2026-10-02T08:22:40-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-02T08:22:40-07:00</attribute>
+<attribute name="Name" >Assignments</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >36</attribute>
+<attribute name="Ypos" >0</attribute>
+<item ID="1790954581" Creator="Robert Hamrick" proto="ModuleAssignment" >
+<attribute name="Checked" >true</attribute>
+<attribute name="Created" >2026-10-02T08:23:00-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-02T08:23:21-07:00</attribute>
+<attribute name="Name" >Module 1-4 Questions and answers</attribute>
+<attribute name="NameStrike" >true</attribute>
+<attribute name="Sentiment" >-0.6000000238</attribute>
+<attribute name="Sentiments" >-0.6</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >0</attribute>
+</item>
+</item>
 <item ID="1790097718" Creator="Robert Hamrick" proto="Markdown" >
 <attribute name="Created" >2026-09-22T10:21:57-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
@@ -4209,13 +5076,53 @@ n \textrm{ div } d = q \text{ and } n \bmod d = r \leftrightarrow n = dq + r
 **Ceiling.**  If \\( x \\) is a real number and \\( n \\) is an integer, then
 \\[ \lceil x \rceil = n \iff n -1 &lt; x \le n \\]
 </text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7ZAwAAKwAAAAEAAADRAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O1xyZWQwXGdyZWVuMFxibHVlMDsKXHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7XGNzcHRocmVlXGMwXGMwXGMwOwpcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxpXGZzMzYgXGNmMiBcY2IzIFx1bG5vbmUgKioKXGkwXGIgRmxvb3IuClxpXGIwICoqClxpMCAgSWYgXFxcXCggeCBcXFxcKSBpcyBhIHJlYWwgbnVtYmVyIGFuZCBcXFxcKCBuIFxcXFwpIGlzIGFuIGludGVnZXIsIHRoZW5cY2IxIFwKXGNiMyBcXFxcWyBcXGxmbG9vciB4IFxccmZsb29yID0gbiBcXGlmZiBuIFxcbGUgeCA8IG4gKyAxIFxcXFxdXApcCgpcaSAqKgpcaTBcYiBDZWlsaW5nLgpcaVxiMCAqKgpcaTAgICBcY2Y0IFxjYjUgXHVsbm9uZSBJZiBcXFxcKCB4IFxcXFwpIGlzIGEgcmVhbCBudW1iZXIgYW5kIFxcXFwoIG4gXFxcXCkgaXMgYW4gaW50ZWdlciwgdGhlblxjYjEgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgXFxcXFsgXFxsY2VpbCB4IFxccmNlaWwgPSBuIFxcaWZmIG4gLTEgPCB4IFxcbGUgbiBcXFxcXVxjYjEgXHVsbm9uZSBcCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADV+rlqtgEAAAAAAAAAAAAA</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC48AwAAKwAAAAEAAAA0AwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxpXGZzMzYgXGNmMiBcY2IzIFx1bG5vbmUgKioKXGkwXGIgRmxvb3IuClxpXGIwICoqClxpMCAgSWYgXFxcXCggeCBcXFxcKSBpcyBhIHJlYWwgbnVtYmVyIGFuZCBcXFxcKCBuIFxcXFwpIGlzIGFuIGludGVnZXIsIHRoZW5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgXFxcXFsgXFxsZmxvb3IgeCBcXHJmbG9vciA9IG4gXFxpZmYgbiBcXGxlIHggPCBuICsgMSBcXFxcXVxjYjEgXHVsbm9uZSBcClwKClxpIFxjYjMgXHVsbm9uZSAqKgpcaTBcYiBDZWlsaW5nLgpcaVxiMCAqKgpcaTAgICBJZiBcXFxcKCB4IFxcXFwpIGlzIGEgcmVhbCBudW1iZXIgYW5kIFxcXFwoIG4gXFxcXCkgaXMgYW4gaW50ZWdlciwgdGhlblxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBcXFxcWyBcXGxjZWlsIHggXFxyY2VpbCA9IG4gXFxpZmYgbiAtMSA8IHggXFxsZSBuIFxcXFxdXGNiMSBcdWxub25lIFwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAI0swWq2AQAAAAAAAAAAAAA=</rtfd>
 <html ><![CDATA[**Floor.** If \\( x \\) is a real number and \\( n \\) is an integer, then
 \\[ \lfloor x \rfloor = n \iff n \le x < n + 1 \\]
 
 **Ceiling.**  If \\( x \\) is a real number and \\( n \\) is an integer, then
 \\[ \lceil x \rceil = n \iff n -1 < x \le n \\]
 ]]></html>
+</item>
+<item ID="1791044751" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-03T09:25:50-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-05T07:41:19-07:00</attribute>
+<attribute name="NLNames" >Epp</attribute>
+<attribute name="Name" >Unique Factorization Theorem (Fundamental Theorem of Arithmetic)</attribute>
+<attribute name="Sentiment" >-0.2666666781</attribute>
+<attribute name="Sentiments" >0.8;-0.6;-0.6;-0.8;-0.6;0.2</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >85.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Given any integer \\( n &gt; 1 \\), there exist a positive integer \\( k \\), distinct prime numbers \\( p_1, p_2, \ldots, p_k \\), and positive integers \\( e_1, e_2, \ldots, e_k \\) such that
+\\[
+n = p_1^{e_1} p_2^{e_2} p_3^{e_3} \cdots p_k^{e_k},
+\\]
+and any other expression of $n$ as a product of prime numbers is identical to this one except, perhaps, for the order in which the factors are written.
+
+Claude:
+The theorem has two parts. **Existence** says every integer greater than 1 can be written as a product of primes. **Uniqueness** says there&apos;s only one way to do it, apart from rearranging the factors.  Epp also defines the standard factored form of $n$ as the version where the primes are listed in increasing order, $p_1 &lt; p_2 &lt; \cdots &lt; p_k$.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6mBQAAKwAAAAEAAACeBQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEdpdmVuIGFueSBpbnRlZ2VyIFxcXFwoIG4gPiAxIFxcXFwpLCB0aGVyZSBleGlzdCBhIHBvc2l0aXZlIGludGVnZXIgXFxcXCggayBcXFxcKSwgZGlzdGluY3QgcHJpbWUgbnVtYmVycyBcXFxcKCBwClxpIF8xLCBwXwpcaTAgMiwgXFxsZG90cywgcApcaSBfayBcXFxcKSwgYW5kIHBvc2l0aXZlIGludGVnZXJzIFxcXFwoIGVfClxpMCAxLCBlClxpIF8yLCBcXGxkb3RzLCBlXwpcaTAgayBcXFxcKSBzdWNoIHRoYXQKXGZzMjggXGNiMSBcdWxub25lIFwKClxmczM2IFxjYjMgXHVsbm9uZSBcXFxcWwpcZnMyOCBcY2IxIFx1bG5vbmUgXAoKXGZzMzYgXGNiMyBcdWxub25lIG4gPSBwClxpIF8xXlx7ZV8KXGkwIDFcfSBwClxpIF8yXlx7ZV8KXGkwIDJcfSBwClxpIF8zXlx7ZV8KXGkwIDNcfSBcXGNkb3RzIHAKXGkgX2teXHtlXwpcaTAga1x9LFwKXFxcXF0KXGZzMjggXGNiMSBcdWxub25lIFwKClxmczM2IFxjYjMgXHVsbm9uZSBhbmQgYW55IG90aGVyIGV4cHJlc3Npb24gb2YgJG4kIGFzIGEgcHJvZHVjdCBvZiBwcmltZSBudW1iZXJzIGlzIGlkZW50aWNhbCB0byB0aGlzIG9uZSBleGNlcHQsIHBlcmhhcHMsIGZvciB0aGUgb3JkZXIgaW4gd2hpY2ggdGhlIGZhY3RvcnMgYXJlIHdyaXR0ZW4uXApcCkNsYXVkZTpcY2IxIFwKXGNiMyBUaGUgdGhlb3JlbSBoYXMgdHdvIHBhcnRzLiAKXGkgKioKXGkwXGIgRXhpc3RlbmNlClxpXGIwICoqClxpMCAgc2F5cyBldmVyeSBpbnRlZ2VyIGdyZWF0ZXIgdGhhbiAxIGNhbiBiZSB3cml0dGVuIGFzIGEgcHJvZHVjdCBvZiBwcmltZXMuIApcaSAqKgpcaTBcYiBVbmlxdWVuZXNzClxpXGIwICoqClxpMCAgc2F5cyB0aGVyZSdzIG9ubHkgb25lIHdheSB0byBkbyBpdCwgYXBhcnQgZnJvbSByZWFycmFuZ2luZyB0aGUgZmFjdG9ycy4gIEVwcCBhbHNvIGRlZmluZXMgdGhlIHN0YW5kYXJkIGZhY3RvcmVkIGZvcm0gb2YgJG4kIGFzIHRoZSB2ZXJzaW9uIHdoZXJlIHRoZSBwcmltZXMgYXJlIGxpc3RlZCBpbiBpbmNyZWFzaW5nIG9yZGVyLCAkcApcaSBfMSA8IHBfClxpMCAyIDwgXFxjZG90cyA8IHBfayQufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAA+3w2q2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[Given any integer \\( n > 1 \\), there exist a positive integer \\( k \\), distinct prime numbers \\( p_1, p_2, \ldots, p_k \\), and positive integers \\( e_1, e_2, \ldots, e_k \\) such that
+\\[
+n = p_1^{e_1} p_2^{e_2} p_3^{e_3} \cdots p_k^{e_k},
+\\]
+and any other expression of $n$ as a product of prime numbers is identical to this one except, perhaps, for the order in which the factors are written.
+
+Claude:
+The theorem has two parts. **Existence** says every integer greater than 1 can be written as a product of primes. **Uniqueness** says there's only one way to do it, apart from rearranging the factors.  Epp also defines the standard factored form of $n$ as the version where the primes are listed in increasing order, $p_1 < p_2 < \cdots < p_k$.]]></html>
+</item>
+<item ID="1791044799" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-03T09:26:38-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-03T09:26:38-07:00</attribute>
+<attribute name="Name" >standard factored form</attribute>
+<attribute name="Sentiment" >-0.200000003</attribute>
+<attribute name="Sentiments" >-0.2</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >90</attribute>
+<attribute name="Ypos" >0</attribute>
 </item>
 </item>
 </item>
@@ -4236,27 +5143,31 @@ n \textrm{ div } d = q \text{ and } n \bmod d = r \leftrightarrow n = dq + r
 <attribute name="Xpos" >49.5</attribute>
 <attribute name="Ypos" >0</attribute>
 <item ID="1790263141" Creator="Robert Hamrick" proto="ModuleAssignment" >
+<attribute name="Checked" >true</attribute>
 <attribute name="Created" >2026-09-24T08:19:00-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-09-29T19:40:39-07:00</attribute>
+<attribute name="Modified" >2026-10-05T19:42:04-07:00</attribute>
 <attribute name="NLOrganizations" >Chs</attribute>
-<attribute name="Name" >Module 6 Homework (Chs 4.6-4.8)</attribute>
+<attribute name="Name" >Module 6 Homework (Chs 4.7-4.8)</attribute>
+<attribute name="NameStrike" >true</attribute>
 <attribute name="Sentiment" >-0.6000000238</attribute>
 <attribute name="Sentiments" >-0.6;-0.6;-0.6</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >54</attribute>
 <attribute name="Ypos" >0</attribute>
 <text >* Chapter 4.7: 1, 5, 6, 7, 9, 11, 18, 21, 24, 30, 31, 32
-* Chapter 4.8: 1, 3, 9-12, 14, 17, 21, 26, 27, 35</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5NAgAAKwAAAAEAAABFAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpcZGVmdGFiNzIwClxwYXJkXHR4MjIwXHR4NzIwXHBhcmRlZnRhYjcyMFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXGV4cG5kMFxleHBuZHR3MFxrZXJuaW5nMApcdWxub25lICogQ2hhcHRlciA0Ljc6IDEsIDUsIDYsIDcsIDksIDExLCAxOCwgMjEsIDI0LCAzMCwgMzEsIDMyClxmczI4IFxjYjEgXHVsbm9uZSBcCgpcZnMzNiBcY2IzIFx1bG5vbmUgKiBDaGFwdGVyIDQuODogMSwgMywgOS0xMiwgMTQsIDE3LCAyMSwgMjYsIDI3LCAzNX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAiTb1qtgEAAAAAAAAAAAAA</rtfd>
+* Chapter 4.8: 1, 3, 9, 10, 11, 12, 14, 17, 21, 26, 27, 35</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5WAgAAKwAAAAEAAABOAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpcZGVmdGFiNzIwClxwYXJkXHR4MjIwXHR4NzIwXHBhcmRlZnRhYjcyMFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXGV4cG5kMFxleHBuZHR3MFxrZXJuaW5nMApcdWxub25lICogQ2hhcHRlciA0Ljc6IDEsIDUsIDYsIDcsIDksIDExLCAxOCwgMjEsIDI0LCAzMCwgMzEsIDMyClxmczI4IFxjYjEgXHVsbm9uZSBcCgpcZnMzNiBcY2IzIFx1bG5vbmUgKiBDaGFwdGVyIDQuODogMSwgMywgOSwgMTAsIDExLCAxMiwgMTQsIDE3LCAyMSwgMjYsIDI3LCAzNX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAD6X8RqtgEAAAAAAAAAAAAA</rtfd>
 <html ><![CDATA[* Chapter 4.7: 1, 5, 6, 7, 9, 11, 18, 21, 24, 30, 31, 32
-* Chapter 4.8: 1, 3, 9-12, 14, 17, 21, 26, 27, 35]]></html>
+* Chapter 4.8: 1, 3, 9, 10, 11, 12, 14, 17, 21, 26, 27, 35]]></html>
 </item>
 <item ID="1790263156" Creator="Robert Hamrick" proto="ModuleAssignment" >
+<attribute name="Checked" >true</attribute>
 <attribute name="Created" >2026-09-24T08:19:15-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-09-24T08:19:15-07:00</attribute>
+<attribute name="Modified" >2026-10-06T18:24:27-07:00</attribute>
 <attribute name="Name" >Module 6 Quiz</attribute>
+<attribute name="NameStrike" >true</attribute>
 <attribute name="Sentiment" >-0.6000000238</attribute>
 <attribute name="Sentiments" >-0.6</attribute>
 <attribute name="Width" >4</attribute>
@@ -4293,7 +5204,7 @@ One time when you really need the contradiction technique is when you prove an &
 Chapter 4.8 shows two theorems, both known to Euclid about 2300 years ago (!) proved by contradiction. There&apos;s never really been an improvement on Euclid&apos;s proofs of these two facts - that there are infinitely many primes, and that the square root of 2 is an irrational number. Notice that saying there are infinitely many primes is another &quot;impossibility theorem&quot; - it is impossible to make a complete but finite list of all the primes.
 
 By the way, since the set of primes is infinite, of course there is no largest prime. There is always a largest KNOWN prime, and that keeps changing. A good resource for this is the Great Internet Prime Search page at www.mersenne.org (Links to an external site.)Links to an external site.. You could donate spare CPU cycles and maybe become famous (to people like me, anyway).</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4VEQAAKwAAAAEAAAANEQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBNb2R1bGUgNjogQ2hhcHRlcnMgNC43LTQuOCAKXGZzMjggXGNiMSBcClwKClxmczM2IFxjYjMgQ2hhcHRlciA0LjcgaW50cm9kdWNlcyBuZXcgbWV0aG9kcyBvZiBwcm9vZiwgZm9yIHRoZSBmaXJzdCB0aW1lIHNpbmNlIDQuMSAodW5sZXNzIHlvdSBjb3VudCBkaXZpc2lvbiBpbnRvIGNhc2VzKS4gV2Ugc2VlIHR3byBtZXRob2RzIG9mICJpbmRpcmVjdCIgcHJvb2Y6IHByb29mIGJ5IENPTlRSQURJQ1RJT04gYW5kIHByb29mIGJ5IENPTlRSQVBPU0lUSU9OLgpcZnMyOCBcY2IxIFwKXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxpXGZzMzYgXGNmMiBcY2IzICoqClxpMFxiIENvbnRyYXBvc2l0aW9uClxpXGIwICoqClxpMCBcY2IzICBvbmx5IGFwcGxpZXMgdG8gdW5pdmVyc2FsIGNvbmRpdGlvbmFsIHN0YXRlbWVudHMgKGZvciBhbGwgeCwgaWYgeCBpcyBQIHRoZW4geCBpcyBRKS4gV2UgcmVjYWxsIHRoYXQgYW55IHVuaXZlcnNhbCBjb25kaXRpb25hbCBzdGF0ZW1lbnQgaXMgbG9naWNhbGx5IGVxdWl2YWxlbnQgdG8gaXRzIGNvbnRyYXBvc2l0aXZlIChmb3IgYWxsIHgsIGlmIHggaXMgTk9UIFEgdGhlbiB4IGlzIE5PVCBQKS4gU28gcHJvdmluZyB0aGUgY29udHJhcG9zaXRpdmUgcHJvdmVzIHRoZSBvcmlnaW5hbCBzdGF0ZW1lbnQgdG9vLiBIb3cgZG8gd2UgcHJvdmUgdGhlIGNvbnRyYXBvc2l0aXZlPyBUeXBpY2FsbHksIGJ5IGdvb2Qgb2xkIGZhbWlsaWFyIGRpcmVjdCBwcm9vZiwgYXMgY292ZXJlZCBpbiA0LjEtNC41LiBXaGF0IHRoaXMgbWVhbnMgaXMgdGhhdCB3ZSBoYXZlIGEgY2hvaWNlOiBwcm92ZSB0aGUgb3JpZ2luYWwgc3RhdGVtZW50IG9yIHByb3ZlIHRoZSBjb250cmFwb3NpdGl2ZS4gR28gZm9yIHdoaWNoZXZlciBpcyBlYXNpZXIuIFNlZSB0aGUgZXhhbXBsZSBhYm91dCB0aGUgc3F1YXJlIHJvb3Qgb2YgYW4gZXZlbiBwZXJmZWN0IHNxdWFyZSBiZWluZyBldmVuIC0gaXQncyBub3QgZWFzeSB0byBwcm92ZSBkaXJlY3RseSBidXQgdGhlIGNvbnRyYXBvc2l0aXZlICh0aGUgc3F1YXJlIG9mIGFuIG9kZCBudW1iZXIgaXMgb2RkKSBpcyBzaW1wbGUgdG8gcHJvdmUuClxmczI4IFxjYjEgXApcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGZzMzYgXGNmMiBcY2IzIFRoZXJlJ3MgYSBuaWNlIHBoaWxvc29waGljYWwgcGFyYWRveCwgZHVlIHRvIGxvZ2ljaWFuIENhcmwgSGVtcGVsLCB0aGF0IGlzIGJhc2VkIG9uIHRoZSBpZGVhIG9mIGNvbnRyYXBvc2l0aW9uICh0b2dldGhlciB3aXRoIGEgcGFydGljdWxhciB2aWV3IG9mIGhvdyBzY2llbmNlIHdvcmtzKS4gSXQncyBjYWxsZWQgdGhlIFtSYXZlbiBQYXJhZG94XShcY2IzIFx1bCBodHRwOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0hlbXBlbCdzX3BhcmFkb3hcY2IzIFx1bG5vbmUgKS5cY2IxIFwKXApcY2IzIFByb29mIGJ5IApcaSBcY2IzICoqClxpMFxiIGNvbnRyYWRpY3Rpb24KXGlcYjAgKioKXGkwIFxjYjMgIGlzIGJhc2VkIG9uIHRoZSBmYWN0IHRoYXQgdGhlIGZvbGxvd2luZyBhcmd1bWVudCBmb3JtIGlzIHZhbGlkOiBTaW5nbGUgcHJlbWlzZTogfnAgLT4gYyAod2hlcmUgYyBpcyBhIGNvbnRyYWRpY3Rpb24pOiBDb25jbHVzaW9uOiBwLiBUaHVzLCBpZiB3ZSBjYW4gcHJvdmUgYSBjb250cmFkaWN0aW9uIGJ5IGFzc3VtaW5nIHRoZSBuZWdhdGlvbiBvZiBhIHN0YXRlbWVudCwgdGhlIG9yaWdpbmFsIHN0YXRlbWVudCBtdXN0IGJlIHRydWUuIFdhdGNoIGNhcmVmdWxseSB0byBtYWtlIHN1cmUgeW91IGdpdmUgdGhlIGNvcnJlY3QgdmVyc2lvbiBvZiB0aGUgbmVnYXRpb24gKGZvbGxvd2luZyB0aGUgcnVsZXMgYWJvdXQgbmVnYXRpbmcgcXVhbnRpZmllZCBzdGF0ZW1lbnRzIGZyb20gY2hhcHRlciAzKS4gVGFrZSBhIGxvb2sgYXQgcHJvYmxlbSAzMCBpbiB0aGUgaG9tZXdvcmsgdG8gZmluZCBhIGJhZCBwcm9vZiBtYWtpbmcgdGhlIG1pc3Rha2Ugb2YgbWlzLXN0YXRpbmcgdGhlIG5lZ2F0aW9uLlxjYjEgXApcClxjYjMgTm90IGV2ZXJ5b25lIGxvdmVzIHByb29mIGJ5IGNvbnRyYWRpY3Rpb24sIHNpbmNlIGl0IG9mdGVuIHByb3ZlcyB0aGF0IHNvbWV0aGluZyBleGlzdHMgd2l0aG91dCBmaW5kaW5nIHRoZSBzb21ldGhpbmcgLSB0aGlzIGZlYXR1cmUgaXMgY2FsbGVkIGJlaW5nICJub24tY29uc3RydWN0aXZlIi4gU29tZSBwZW9wbGUgbG92ZSBjb250cmFkaWN0aW9uIHRvbyBtdWNoISBUaGVpciBwcm9vZnMgYWx3YXlzIGJlZ2luIGFzIGNvbnRyYWRpY3Rpb24gcHJvb2ZzLCBidXQgc29tZXRpbWVzIHlvdSBjYW4gYW5hbHl6ZSBhIG1vcmUgZGlyZWN0LCBlYXNpZXIgdG8gdW5kZXJzdGFuZCBwcm9vZiBmcm9tIGFtb25nIHRoZSB0d2lzdHMgYW5kIHR1cm5zIG9mIGEgY29udHJhZGljdGlvbiBwcm9vZi5cY2IxIFwKXApcY2IzIE9uZSB0aW1lIHdoZW4geW91IHJlYWxseSBuZWVkIHRoZSBjb250cmFkaWN0aW9uIHRlY2huaXF1ZSBpcyB3aGVuIHlvdSBwcm92ZSBhbiAiaW1wb3NzaWJpbGl0eSB0aGVvcmVtIi4gRm9yIGV4YW1wbGUsIHByb3ZpbmcgdGhhdCBhIG51bWJlciB4IGlzIGlycmF0aW9uYWwgaXMgYW4gaW1wb3NzaWJpbGl0eSB0aGVvcmVtIGJlY2F1c2UgaXQgaXMgcHJvdmluZyB0aGF0IGZpbmRpbmcgcCwgcSBpbnRlZ2VycyB3aXRoIHggPSBwL3EgaXMgaW1wb3NzaWJsZS4gU28gYWxtb3N0IGFueSBwcm9vZiB3ZSBkbyBvZiBpcnJhdGlvbmFsaXR5IGluIHRoaXMgY2xhc3MgKGluY2x1ZGluZyBFdWNsaWQncyBmYW1vdXMgcHJvb2YgaW4gY2hhcHRlciA0LjcpIHdpbGwgYmUgYnkgY29udHJhZGljdGlvbi4gQW5kIHRoZXJlIGFyZSBvdGhlciBpbXBvc3NpYmlsaXR5IHRoZW9yZW1zIHdlIHdpbGwgc2VlIChDYW50b3IncyBwcm9vZiB0aGF0IHRoZSByZWFsIG51bWJlcnMgYW5kIGludGVnZXJzIGFyZSBub3QgZXF1aXZhbGVudCwgaW4gY2hhcHRlciA3LCBpcyBhbm90aGVyIGV4YW1wbGUgLSB0aG91Z2ggd2UgZG9uJ3QgY292ZXIgdGhhdCBzZWN0aW9uKS5cY2IxIFwKXApcY2IzIENoYXB0ZXIgNC44IHNob3dzIHR3byB0aGVvcmVtcywgYm90aCBrbm93biB0byBFdWNsaWQgYWJvdXQgMjMwMCB5ZWFycyBhZ28gKCEpIHByb3ZlZCBieSBjb250cmFkaWN0aW9uLiBUaGVyZSdzIG5ldmVyIHJlYWxseSBiZWVuIGFuIGltcHJvdmVtZW50IG9uIEV1Y2xpZCdzIHByb29mcyBvZiB0aGVzZSB0d28gZmFjdHMgLSB0aGF0IHRoZXJlIGFyZSBpbmZpbml0ZWx5IG1hbnkgcHJpbWVzLCBhbmQgdGhhdCB0aGUgc3F1YXJlIHJvb3Qgb2YgMiBpcyBhbiBpcnJhdGlvbmFsIG51bWJlci4gTm90aWNlIHRoYXQgc2F5aW5nIHRoZXJlIGFyZSBpbmZpbml0ZWx5IG1hbnkgcHJpbWVzIGlzIGFub3RoZXIgImltcG9zc2liaWxpdHkgdGhlb3JlbSIgLSBpdCBpcyBpbXBvc3NpYmxlIHRvIG1ha2UgYSBjb21wbGV0ZSBidXQgZmluaXRlIGxpc3Qgb2YgYWxsIHRoZSBwcmltZXMuXGNiMSBcClwKXGNiMyBCeSB0aGUgd2F5LCBzaW5jZSB0aGUgc2V0IG9mIHByaW1lcyBpcyBpbmZpbml0ZSwgb2YgY291cnNlIHRoZXJlIGlzIG5vIGxhcmdlc3QgcHJpbWUuIFRoZXJlIGlzIGFsd2F5cyBhIGxhcmdlc3QgS05PV04gcHJpbWUsIGFuZCB0aGF0IGtlZXBzIGNoYW5naW5nLiBBIGdvb2QgcmVzb3VyY2UgZm9yIHRoaXMgaXMgdGhlIEdyZWF0IEludGVybmV0IFByaW1lIFNlYXJjaCBwYWdlIGF0IFxjYjMgXHVsIHd3dy5tZXJzZW5uZS5vcmdcY2IzIFx1bG5vbmUgIChMaW5rcyB0byBhbiBleHRlcm5hbCBzaXRlLilMaW5rcyB0byBhbiBleHRlcm5hbCBzaXRlLi4gWW91IGNvdWxkIGRvbmF0ZSBzcGFyZSBDUFUgY3ljbGVzIGFuZCBtYXliZSBiZWNvbWUgZmFtb3VzICh0byBwZW9wbGUgbGlrZSBtZSwgYW55d2F5KS59AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAANnm8arYBAAAAAAAAAAAAAA==</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7eFgAAKwAAAAEAAADWFgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O1xyZWQxNjdcZ3JlZW4xNjRcYmx1ZTE2MjsKfQp7XCpcZXhwYW5kZWRjb2xvcnRibDs7XGNzcHRocmVlXGMwXGMwXGMwO1xjc3B0aHJlZVxjOTY4NjNcYzk2ODYzXGM5Njg2MztcY3NwdGhyZWVcYzcxMTY1XGM3MDIzNlxjNjk1MDM7Cn0KXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSBNb2R1bGUgNjogQ2hhcHRlcnMgNC43LTQuOCAKXGZzMjggXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmczM2IFxjZjIgXGNiMyBcdWxub25lIENoYXB0ZXIgNC43IGludHJvZHVjZXMgbmV3IG1ldGhvZHMgb2YgcHJvb2YsIGZvciB0aGUgZmlyc3QgdGltZSBzaW5jZSA0LjEgKHVubGVzcyB5b3UgY291bnQgZGl2aXNpb24gaW50byBjYXNlcykuIFdlIHNlZSB0d28gbWV0aG9kcyBvZiAiaW5kaXJlY3QiIHByb29mOiBwcm9vZiBieSBDT05UUkFESUNUSU9OIGFuZCBwcm9vZiBieSBDT05UUkFQT1NJVElPTi4KXGZzMjggXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxpXGZzMzYgXGNmMiBcY2IzIFx1bG5vbmUgKioKXGkwXGIgQ29udHJhcG9zaXRpb24KXGlcYjAgKioKXGkwICBvbmx5IGFwcGxpZXMgdG8gdW5pdmVyc2FsIGNvbmRpdGlvbmFsIHN0YXRlbWVudHMgKGZvciBhbGwgeCwgaWYgeCBpcyBQIHRoZW4geCBpcyBRKS4gV2UgcmVjYWxsIHRoYXQgYW55IHVuaXZlcnNhbCBjb25kaXRpb25hbCBzdGF0ZW1lbnQgaXMgbG9naWNhbGx5IGVxdWl2YWxlbnQgdG8gaXRzIGNvbnRyYXBvc2l0aXZlIChmb3IgYWxsIHgsIGlmIHggaXMgTk9UIFEgdGhlbiB4IGlzIE5PVCBQKS4gU28gcHJvdmluZyB0aGUgY29udHJhcG9zaXRpdmUgcHJvdmVzIHRoZSBvcmlnaW5hbCBzdGF0ZW1lbnQgdG9vLiBIb3cgZG8gd2UgcHJvdmUgdGhlIGNvbnRyYXBvc2l0aXZlPyBUeXBpY2FsbHksIGJ5IGdvb2Qgb2xkIGZhbWlsaWFyIGRpcmVjdCBwcm9vZiwgYXMgY292ZXJlZCBpbiA0LjEtNC41LiBXaGF0IHRoaXMgbWVhbnMgaXMgdGhhdCB3ZSBoYXZlIGEgY2hvaWNlOiBwcm92ZSB0aGUgb3JpZ2luYWwgc3RhdGVtZW50IG9yIHByb3ZlIHRoZSBjb250cmFwb3NpdGl2ZS4gR28gZm9yIHdoaWNoZXZlciBpcyBlYXNpZXIuIFNlZSB0aGUgZXhhbXBsZSBhYm91dCB0aGUgc3F1YXJlIHJvb3Qgb2YgYW4gZXZlbiBwZXJmZWN0IHNxdWFyZSBiZWluZyBldmVuIC0gaXQncyBub3QgZWFzeSB0byBwcm92ZSBkaXJlY3RseSBidXQgdGhlIGNvbnRyYXBvc2l0aXZlICh0aGUgc3F1YXJlIG9mIGFuIG9kZCBudW1iZXIgaXMgb2RkKSBpcyBzaW1wbGUgdG8gcHJvdmUuClxmczI4IFxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSBUaGVyZSdzIGEgbmljZSBwaGlsb3NvcGhpY2FsIHBhcmFkb3gsIGR1ZSB0byBsb2dpY2lhbiBDYXJsIEhlbXBlbCwgdGhhdCBpcyBiYXNlZCBvbiB0aGUgaWRlYSBvZiBjb250cmFwb3NpdGlvbiAodG9nZXRoZXIgd2l0aCBhIHBhcnRpY3VsYXIgdmlldyBvZiBob3cgc2NpZW5jZSB3b3JrcykuIEl0J3MgY2FsbGVkIHRoZSBcY2Y0IFtcY2YyIFJhdmVuIFBhcmFkb3hcY2Y0IF0oXHVsIGh0dHA6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvSGVtcGVsJ3NfcGFyYWRveFx1bG5vbmUgKVxjZjIgLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIFByb29mIGJ5IApcaSAqKgpcaTBcYiBjb250cmFkaWN0aW9uClxpXGIwICoqClxpMCAgaXMgYmFzZWQgb24gdGhlIGZhY3QgdGhhdCB0aGUgZm9sbG93aW5nIGFyZ3VtZW50IGZvcm0gaXMgdmFsaWQ6IFNpbmdsZSBwcmVtaXNlOiB+cCAtPiBjICh3aGVyZSBjIGlzIGEgY29udHJhZGljdGlvbik6IENvbmNsdXNpb246IHAuIFRodXMsIGlmIHdlIGNhbiBwcm92ZSBhIGNvbnRyYWRpY3Rpb24gYnkgYXNzdW1pbmcgdGhlIG5lZ2F0aW9uIG9mIGEgc3RhdGVtZW50LCB0aGUgb3JpZ2luYWwgc3RhdGVtZW50IG11c3QgYmUgdHJ1ZS4gV2F0Y2ggY2FyZWZ1bGx5IHRvIG1ha2Ugc3VyZSB5b3UgZ2l2ZSB0aGUgY29ycmVjdCB2ZXJzaW9uIG9mIHRoZSBuZWdhdGlvbiAoZm9sbG93aW5nIHRoZSBydWxlcyBhYm91dCBuZWdhdGluZyBxdWFudGlmaWVkIHN0YXRlbWVudHMgZnJvbSBjaGFwdGVyIDMpLiBUYWtlIGEgbG9vayBhdCBwcm9ibGVtIDMwIGluIHRoZSBob21ld29yayB0byBmaW5kIGEgYmFkIHByb29mIG1ha2luZyB0aGUgbWlzdGFrZSBvZiBtaXMtc3RhdGluZyB0aGUgbmVnYXRpb24uXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgTm90IGV2ZXJ5b25lIGxvdmVzIHByb29mIGJ5IGNvbnRyYWRpY3Rpb24sIHNpbmNlIGl0IG9mdGVuIHByb3ZlcyB0aGF0IHNvbWV0aGluZyBleGlzdHMgd2l0aG91dCBmaW5kaW5nIHRoZSBzb21ldGhpbmcgLSB0aGlzIGZlYXR1cmUgaXMgY2FsbGVkIGJlaW5nICJub24tY29uc3RydWN0aXZlIi4gU29tZSBwZW9wbGUgbG92ZSBjb250cmFkaWN0aW9uIHRvbyBtdWNoISBUaGVpciBwcm9vZnMgYWx3YXlzIGJlZ2luIGFzIGNvbnRyYWRpY3Rpb24gcHJvb2ZzLCBidXQgc29tZXRpbWVzIHlvdSBjYW4gYW5hbHl6ZSBhIG1vcmUgZGlyZWN0LCBlYXNpZXIgdG8gdW5kZXJzdGFuZCBwcm9vZiBmcm9tIGFtb25nIHRoZSB0d2lzdHMgYW5kIHR1cm5zIG9mIGEgY29udHJhZGljdGlvbiBwcm9vZi5cY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSBPbmUgdGltZSB3aGVuIHlvdSByZWFsbHkgbmVlZCB0aGUgY29udHJhZGljdGlvbiB0ZWNobmlxdWUgaXMgd2hlbiB5b3UgcHJvdmUgYW4gImltcG9zc2liaWxpdHkgdGhlb3JlbSIuIEZvciBleGFtcGxlLCBwcm92aW5nIHRoYXQgYSBudW1iZXIgeCBpcyBpcnJhdGlvbmFsIGlzIGFuIGltcG9zc2liaWxpdHkgdGhlb3JlbSBiZWNhdXNlIGl0IGlzIHByb3ZpbmcgdGhhdCBmaW5kaW5nIHAsIHEgaW50ZWdlcnMgd2l0aCB4ID0gcC9xIGlzIGltcG9zc2libGUuIFNvIGFsbW9zdCBhbnkgcHJvb2Ygd2UgZG8gb2YgaXJyYXRpb25hbGl0eSBpbiB0aGlzIGNsYXNzIChpbmNsdWRpbmcgRXVjbGlkJ3MgZmFtb3VzIHByb29mIGluIGNoYXB0ZXIgNC43KSB3aWxsIGJlIGJ5IGNvbnRyYWRpY3Rpb24uIEFuZCB0aGVyZSBhcmUgb3RoZXIgaW1wb3NzaWJpbGl0eSB0aGVvcmVtcyB3ZSB3aWxsIHNlZSAoQ2FudG9yJ3MgcHJvb2YgdGhhdCB0aGUgcmVhbCBudW1iZXJzIGFuZCBpbnRlZ2VycyBhcmUgbm90IGVxdWl2YWxlbnQsIGluIGNoYXB0ZXIgNywgaXMgYW5vdGhlciBleGFtcGxlIC0gdGhvdWdoIHdlIGRvbid0IGNvdmVyIHRoYXQgc2VjdGlvbikuXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgQ2hhcHRlciA0Ljggc2hvd3MgdHdvIHRoZW9yZW1zLCBib3RoIGtub3duIHRvIEV1Y2xpZCBhYm91dCAyMzAwIHllYXJzIGFnbyAoISkgcHJvdmVkIGJ5IGNvbnRyYWRpY3Rpb24uIFRoZXJlJ3MgbmV2ZXIgcmVhbGx5IGJlZW4gYW4gaW1wcm92ZW1lbnQgb24gRXVjbGlkJ3MgcHJvb2ZzIG9mIHRoZXNlIHR3byBmYWN0cyAtIHRoYXQgdGhlcmUgYXJlIGluZmluaXRlbHkgbWFueSBwcmltZXMsIGFuZCB0aGF0IHRoZSBzcXVhcmUgcm9vdCBvZiAyIGlzIGFuIGlycmF0aW9uYWwgbnVtYmVyLiBOb3RpY2UgdGhhdCBzYXlpbmcgdGhlcmUgYXJlIGluZmluaXRlbHkgbWFueSBwcmltZXMgaXMgYW5vdGhlciAiaW1wb3NzaWJpbGl0eSB0aGVvcmVtIiAtIGl0IGlzIGltcG9zc2libGUgdG8gbWFrZSBhIGNvbXBsZXRlIGJ1dCBmaW5pdGUgbGlzdCBvZiBhbGwgdGhlIHByaW1lcy5cY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSBCeSB0aGUgd2F5LCBzaW5jZSB0aGUgc2V0IG9mIHByaW1lcyBpcyBpbmZpbml0ZSwgb2YgY291cnNlIHRoZXJlIGlzIG5vIGxhcmdlc3QgcHJpbWUuIFRoZXJlIGlzIGFsd2F5cyBhIGxhcmdlc3QgS05PV04gcHJpbWUsIGFuZCB0aGF0IGtlZXBzIGNoYW5naW5nLiBBIGdvb2QgcmVzb3VyY2UgZm9yIHRoaXMgaXMgdGhlIEdyZWF0IEludGVybmV0IFByaW1lIFNlYXJjaCBwYWdlIGF0IFx1bCB3d3cubWVyc2VubmUub3JnXHVsbm9uZSAgKExpbmtzIHRvIGFuIGV4dGVybmFsIHNpdGUuKUxpbmtzIHRvIGFuIGV4dGVybmFsIHNpdGUuLiBZb3UgY291bGQgZG9uYXRlIHNwYXJlIENQVSBjeWNsZXMgYW5kIG1heWJlIGJlY29tZSBmYW1vdXMgKHRvIHBlb3BsZSBsaWtlIG1lLCBhbnl3YXkpLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAABqHsFqtgEAAAAAAAAAAAAA</rtfd>
 <html ><![CDATA[Module 6: Chapters 4.7-4.8 
 
 Chapter 4.7 introduces new methods of proof, for the first time since 4.1 (unless you count division into cases). We see two methods of "indirect" proof: proof by CONTRADICTION and proof by CONTRAPOSITION.
@@ -4311,6 +5222,32 @@ One time when you really need the contradiction technique is when you prove an "
 Chapter 4.8 shows two theorems, both known to Euclid about 2300 years ago (!) proved by contradiction. There's never really been an improvement on Euclid's proofs of these two facts - that there are infinitely many primes, and that the square root of 2 is an irrational number. Notice that saying there are infinitely many primes is another "impossibility theorem" - it is impossible to make a complete but finite list of all the primes.
 
 By the way, since the set of primes is infinite, of course there is no largest prime. There is always a largest KNOWN prime, and that keeps changing. A good resource for this is the Great Internet Prime Search page at www.mersenne.org (Links to an external site.)Links to an external site.. You could donate spare CPU cycles and maybe become famous (to people like me, anyway).]]></html>
+</item>
+<item ID="1790955625" Creator="Robert Hamrick" proto="ModuleDefinitions" >
+<attribute name="Created" >2026-10-02T08:40:24-07:00</attribute>
+<attribute name="DominantLanguage" >fr</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-02T08:40:24-07:00</attribute>
+<attribute name="Name" >Definitions</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >58.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<item ID="1791040687" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-03T08:18:06-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-03T08:20:38-07:00</attribute>
+<attribute name="Name" >test for primality</attribute>
+<attribute name="Sentiment" >-0.5333333413</attribute>
+<attribute name="Sentiments" >0;-0.6;-1</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >63</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Given an integer \\( x &gt; 1 \\), to test whether \\( n \\) is prime, check to see if it divisible by a prime number that is \\( \le \sqrt{n} \\).
+If it is not divisible by any of these prime numbers, then it is prime.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6WAgAAKwAAAAEAAACOAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEdpdmVuIGFuIGludGVnZXIgXFxcXCggeCA+IDEgXFxcXCksIHRvIHRlc3Qgd2hldGhlciBcXFxcKCBuIFxcXFwpIGlzIHByaW1lLCBjaGVjayB0byBzZWUgaWYgaXQgZGl2aXNpYmxlIGJ5IGEgcHJpbWUgbnVtYmVyIHRoYXQgaXMgXFxcXCggXFxsZSBcXHNxcnRce25cfSBcXFxcKS5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgSWYgaXQgaXMgbm90IGRpdmlzaWJsZSBieSBhbnkgb2YgdGhlc2UgcHJpbWUgbnVtYmVycywgdGhlbiBpdCBpcyBwcmltZS59AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAcB7BarYBAAAAAAAAAAAAAA==</rtfd>
+<html ><![CDATA[Given an integer \\( x > 1 \\), to test whether \\( n \\) is prime, check to see if it divisible by a prime number that is \\( \le \sqrt{n} \\).
+If it is not divisible by any of these prime numbers, then it is prime.]]></html>
+</item>
 </item>
 </item>
 <item ID="1790262928" Creator="Robert Hamrick" proto="Module" >
@@ -4332,14 +5269,25 @@ By the way, since the set of primes is infinite, of course there is no largest p
 <item ID="1790263174" Creator="Robert Hamrick" proto="ModuleAssignment" >
 <attribute name="Created" >2026-09-24T08:19:33-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-09-24T08:19:33-07:00</attribute>
+<attribute name="Modified" >2026-10-06T18:25:31-07:00</attribute>
 <attribute name="NLOrganizations" >Chs</attribute>
 <attribute name="Name" >Module 7 Homework (Chs 4.10, 5.1-5.3)</attribute>
 <attribute name="Sentiment" >-0.6000000238</attribute>
-<attribute name="Sentiments" >-0.6</attribute>
+<attribute name="Sentiments" >-0.6;-0.6;-0.6;-0.6;-0.6</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >54</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >* Chapter 4.10: 1, 4, 9, 14,  22, 28, 29
+* Chapter 5.1: 1, 4, 7, 10, 13, 17, 19, 25, 29, 39, 50, 53, 59, 65
+* Chapter 5.2: 3, 5, 6, 9, 11, 13, 20, 23, 32, 36
+* Chapter 5.3: 2, 6, 10, 17, 24, 31, 34, 36, 37
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC73AgAAKwAAAAEAAADvAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSAqIENoYXB0ZXIgNC4xMDogMSwgNCwgOSwgMTQsICAyMiwgMjgsIDI5ClxmczI4IFxjYjEgXHVsbm9uZSBcCgpcZnMzNiBcY2IzIFx1bG5vbmUgKiBDaGFwdGVyIDUuMTogMSwgNCwgNywgMTAsIDEzLCAxNywgMTksIDI1LCAyOSwgMzksIDUwLCA1MywgNTksIDY1ClxmczI4IFxjYjEgXHVsbm9uZSBcCgpcZnMzNiBcY2IzIFx1bG5vbmUgKiBDaGFwdGVyIDUuMjogMywgNSwgNiwgOSwgMTEsIDEzLCAyMCwgMjMsIDMyLCAzNgpcZnMyOCBcY2IxIFx1bG5vbmUgXAoKXGZzMzYgXGNiMyBcdWxub25lICogQ2hhcHRlciA1LjM6IDIsIDYsIDEwLCAxNywgMjQsIDMxLCAzNCwgMzYsIDM3XGNiMSBcdWxub25lIFwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAAaixWq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[* Chapter 4.10: 1, 4, 9, 14,  22, 28, 29
+* Chapter 5.1: 1, 4, 7, 10, 13, 17, 19, 25, 29, 39, 50, 53, 59, 65
+* Chapter 5.2: 3, 5, 6, 9, 11, 13, 20, 23, 32, 36
+* Chapter 5.3: 2, 6, 10, 17, 24, 31, 34, 36, 37
+]]></html>
 </item>
 <item ID="1790263195" Creator="Robert Hamrick" proto="ModuleAssignment" >
 <attribute name="Created" >2026-09-24T08:19:54-07:00</attribute>
@@ -4351,6 +5299,140 @@ By the way, since the set of primes is infinite, of course there is no largest p
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >58.5</attribute>
 <attribute name="Ypos" >0</attribute>
+</item>
+</item>
+<item ID="1791336275" Creator="Robert Hamrick" proto="ModuleConcepts" >
+<attribute name="Created" >2026-10-06T18:24:34-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-06T18:29:43-07:00</attribute>
+<attribute name="NLPlaces" >Sequences</attribute>
+<attribute name="Name" >Module 7 Concepts: Algorithms, Sequences and Induction</attribute>
+<attribute name="Sentiment" >-0.3333333383</attribute>
+<attribute name="Sentiments" >-0.2;-0.4;-0.4</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >54</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Module 7: Chapters 4.10, 5.1-5.3.
+
+We&apos;re skipping Chapter 4.9 and will return to it later (it&apos;s an application of indirect proof to graph theory). 
+
+
+
+
+
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7TBAAAKwAAAAEAAADLBAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIE1vZHVsZSA3OiBDaGFwdGVycyA0LjEwLCA1LjEtNS4zLgpcZnMyOCBcY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGZzMzYgXGNmMiBcY2IzIFx1bG5vbmUgV2UncmUgc2tpcHBpbmcgQ2hhcHRlciA0LjkgYW5kIHdpbGwgcmV0dXJuIHRvIGl0IGxhdGVyIChpdCdzIGFuIGFwcGxpY2F0aW9uIG9mIGluZGlyZWN0IHByb29mIHRvIGdyYXBoIHRoZW9yeSkuIApcZnMyOCBcY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpODgwXGZpLTg4MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpODgwXGZpLTg4MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZnMzNiBcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGZzMjggXGNmMiBcClwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXAp9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAA6qHFarYBAAAAAAAAAAAAAA==</rtfd>
+<html ><![CDATA[Module 7: Chapters 4.10, 5.1-5.3.
+
+We're skipping Chapter 4.9 and will return to it later (it's an application of indirect proof to graph theory). 
+
+
+
+
+
+]]></html>
+<item ID="1791336597" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-10-06T18:29:56-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-06T18:30:09-07:00</attribute>
+<attribute name="NLPlaces" >Euclid</attribute>
+<attribute name="Name" >Chapter 4.10</attribute>
+<attribute name="Sentiment" >-0.3142857232</attribute>
+<attribute name="Sentiments" >0;-0.6;0.2;-0.6;-0.8;-0.4;0</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >58.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >In chapter 4.10 we see another of Euclid&apos;s achievements (it is probable that Euclid was more of a collector than a creator of mathematics. He didn&apos;t give anyone else credit, however!). This is the Euclidean algorithm to find greatest common divisors. Now, we teach GCD&apos;s in pre-algebra (to allow simplification of fractions like 120/180) and we tell the students to find the prime factorisation as a step. This is OK for 120/180 but for larger numbers finding the prime factorisation is proverbially slow and difficult. Euclid&apos;s algorithm doesn&apos;t find prime factors, but it finds GCD&apos;s blazingly fast (one thing we cover later is how to say &quot;blazingly fast&quot; in math talk). Also in 4.10 is a language for talking about algorithms (by providing a pseudo-code like language). We will need this to be able to define and study algorithms, particularly in chapter 11.
+
+For the algorithm language, make sure you understand how the various types of expressions work:
+* Assignment statements like x: = 4  (this is not an EQUATION, this is a COMMAND)
+* Branching statements like IF (true/false expression) COMMAND [else OTHERCOMMAND]
+* FOR loops which have a predictable number of iterations
+* WHILE loops which have a less predictable number of iterations (and might have 0)
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6MCAAAKwAAAAEAAACECAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEluIGNoYXB0ZXIgNC4xMCB3ZSBzZWUgYW5vdGhlciBvZiBFdWNsaWQncyBhY2hpZXZlbWVudHMgKGl0IGlzIHByb2JhYmxlIHRoYXQgRXVjbGlkIHdhcyBtb3JlIG9mIGEgY29sbGVjdG9yIHRoYW4gYSBjcmVhdG9yIG9mIG1hdGhlbWF0aWNzLiBIZSBkaWRuJ3QgZ2l2ZSBhbnlvbmUgZWxzZSBjcmVkaXQsIGhvd2V2ZXIhKS4gVGhpcyBpcyB0aGUgRXVjbGlkZWFuIGFsZ29yaXRobSB0byBmaW5kIGdyZWF0ZXN0IGNvbW1vbiBkaXZpc29ycy4gTm93LCB3ZSB0ZWFjaCBHQ0QncyBpbiBwcmUtYWxnZWJyYSAodG8gYWxsb3cgc2ltcGxpZmljYXRpb24gb2YgZnJhY3Rpb25zIGxpa2UgMTIwLzE4MCkgYW5kIHdlIHRlbGwgdGhlIHN0dWRlbnRzIHRvIGZpbmQgdGhlIHByaW1lIGZhY3RvcmlzYXRpb24gYXMgYSBzdGVwLiBUaGlzIGlzIE9LIGZvciAxMjAvMTgwIGJ1dCBmb3IgbGFyZ2VyIG51bWJlcnMgZmluZGluZyB0aGUgcHJpbWUgZmFjdG9yaXNhdGlvbiBpcyBwcm92ZXJiaWFsbHkgc2xvdyBhbmQgZGlmZmljdWx0LiBFdWNsaWQncyBhbGdvcml0aG0gZG9lc24ndCBmaW5kIHByaW1lIGZhY3RvcnMsIGJ1dCBpdCBmaW5kcyBHQ0QncyBibGF6aW5nbHkgZmFzdCAob25lIHRoaW5nIHdlIGNvdmVyIGxhdGVyIGlzIGhvdyB0byBzYXkgImJsYXppbmdseSBmYXN0IiBpbiBtYXRoIHRhbGspLiBBbHNvIGluIDQuMTAgaXMgYSBsYW5ndWFnZSBmb3IgdGFsa2luZyBhYm91dCBhbGdvcml0aG1zIChieSBwcm92aWRpbmcgYSBwc2V1ZG8tY29kZSBsaWtlIGxhbmd1YWdlKS4gV2Ugd2lsbCBuZWVkIHRoaXMgdG8gYmUgYWJsZSB0byBkZWZpbmUgYW5kIHN0dWR5IGFsZ29yaXRobXMsIHBhcnRpY3VsYXJseSBpbiBjaGFwdGVyIDExLgpcZnMyOCBcY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGZzMzYgXGNmMiBcY2IzIFx1bG5vbmUgRm9yIHRoZSBhbGdvcml0aG0gbGFuZ3VhZ2UsIG1ha2Ugc3VyZSB5b3UgdW5kZXJzdGFuZCBob3cgdGhlIHZhcmlvdXMgdHlwZXMgb2YgZXhwcmVzc2lvbnMgd29yazoKXGZzMjggXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGZzMzYgXGNmMiBcY2IzIFx1bG5vbmUgKiBBc3NpZ25tZW50IHN0YXRlbWVudHMgbGlrZSB4OiA9IDQgICh0aGlzIGlzIG5vdCBhbiBFUVVBVElPTiwgdGhpcyBpcyBhIENPTU1BTkQpClxmczI4IFxjYjEgXHVsbm9uZSBcCgpcZnMzNiBcY2IzIFx1bG5vbmUgKiBCcmFuY2hpbmcgc3RhdGVtZW50cyBsaWtlIElGICh0cnVlL2ZhbHNlIGV4cHJlc3Npb24pIENPTU1BTkQgW2Vsc2UgT1RIRVJDT01NQU5EXQpcZnMyOCBcY2IxIFx1bG5vbmUgXAoKXGZzMzYgXGNiMyBcdWxub25lICogRk9SIGxvb3BzIHdoaWNoIGhhdmUgYSBwcmVkaWN0YWJsZSBudW1iZXIgb2YgaXRlcmF0aW9ucwpcZnMyOCBcY2IxIFx1bG5vbmUgXAoKXGZzMzYgXGNiMyBcdWxub25lICogV0hJTEUgbG9vcHMgd2hpY2ggaGF2ZSBhIGxlc3MgcHJlZGljdGFibGUgbnVtYmVyIG9mIGl0ZXJhdGlvbnMgKGFuZCBtaWdodCBoYXZlIDApClxmczI4IFxjYjEgXHVsbm9uZSBcCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADOocVqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[In chapter 4.10 we see another of Euclid's achievements (it is probable that Euclid was more of a collector than a creator of mathematics. He didn't give anyone else credit, however!). This is the Euclidean algorithm to find greatest common divisors. Now, we teach GCD's in pre-algebra (to allow simplification of fractions like 120/180) and we tell the students to find the prime factorisation as a step. This is OK for 120/180 but for larger numbers finding the prime factorisation is proverbially slow and difficult. Euclid's algorithm doesn't find prime factors, but it finds GCD's blazingly fast (one thing we cover later is how to say "blazingly fast" in math talk). Also in 4.10 is a language for talking about algorithms (by providing a pseudo-code like language). We will need this to be able to define and study algorithms, particularly in chapter 11.
+
+For the algorithm language, make sure you understand how the various types of expressions work:
+* Assignment statements like x: = 4  (this is not an EQUATION, this is a COMMAND)
+* Branching statements like IF (true/false expression) COMMAND [else OTHERCOMMAND]
+* FOR loops which have a predictable number of iterations
+* WHILE loops which have a less predictable number of iterations (and might have 0)
+]]></html>
+</item>
+<item ID="1791336618" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-10-06T18:30:17-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-06T18:30:34-07:00</attribute>
+<attribute name="Name" >Chapter 5.1</attribute>
+<attribute name="Sentiment" >-0.6000000238</attribute>
+<attribute name="Sentiments" >-0.6;-0.6</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >63</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Chapter 5.1 is an introduction to finite sequences. Firstly, this should be fairly familiar to all of you as calculus veterans. We will not be looking at limits, infinite sequences, or sums of infinite series in this class - those are all so, so continuous. Note the various ways a sequence can be defined: directly as a function (a(n) = n+5); by giving a pattern (1, 2, 3, 5 ... ) which can vary from obvious to (as in my example, I think) mystifying; or recursively (not covered in this chapter). Computer people, of course, call sequences &quot;arrays&quot;.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC66AwAAKwAAAAEAAACyAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIENoYXB0ZXIgNS4xIGlzIGFuIGludHJvZHVjdGlvbiB0byBmaW5pdGUgc2VxdWVuY2VzLiBGaXJzdGx5LCB0aGlzIHNob3VsZCBiZSBmYWlybHkgZmFtaWxpYXIgdG8gYWxsIG9mIHlvdSBhcyBjYWxjdWx1cyB2ZXRlcmFucy4gV2Ugd2lsbCBub3QgYmUgbG9va2luZyBhdCBsaW1pdHMsIGluZmluaXRlIHNlcXVlbmNlcywgb3Igc3VtcyBvZiBpbmZpbml0ZSBzZXJpZXMgaW4gdGhpcyBjbGFzcyAtIHRob3NlIGFyZSBhbGwgc28sIHNvIGNvbnRpbnVvdXMuIE5vdGUgdGhlIHZhcmlvdXMgd2F5cyBhIHNlcXVlbmNlIGNhbiBiZSBkZWZpbmVkOiBkaXJlY3RseSBhcyBhIGZ1bmN0aW9uIChhKG4pID0gbis1KTsgYnkgZ2l2aW5nIGEgcGF0dGVybiAoMSwgMiwgMywgNSAuLi4gKSB3aGljaCBjYW4gdmFyeSBmcm9tIG9idmlvdXMgdG8gKGFzIGluIG15IGV4YW1wbGUsIEkgdGhpbmspIG15c3RpZnlpbmc7IG9yIHJlY3Vyc2l2ZWx5IChub3QgY292ZXJlZCBpbiB0aGlzIGNoYXB0ZXIpLiBDb21wdXRlciBwZW9wbGUsIG9mIGNvdXJzZSwgY2FsbCBzZXF1ZW5jZXMgImFycmF5cyIufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAKyhxWq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[Chapter 5.1 is an introduction to finite sequences. Firstly, this should be fairly familiar to all of you as calculus veterans. We will not be looking at limits, infinite sequences, or sums of infinite series in this class - those are all so, so continuous. Note the various ways a sequence can be defined: directly as a function (a(n) = n+5); by giving a pattern (1, 2, 3, 5 ... ) which can vary from obvious to (as in my example, I think) mystifying; or recursively (not covered in this chapter). Computer people, of course, call sequences "arrays".]]></html>
+</item>
+<item ID="1791336688" Creator="Robert Hamrick" proto="Markdown" >
+<attribute name="Created" >2026-10-06T18:31:27-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-06T18:34:19-07:00</attribute>
+<attribute name="NLPlaces" >Epps</attribute>
+<attribute name="Name" >Chapters 5.2 and 5.3</attribute>
+<attribute name="Sentiment" >-0.2000000063</attribute>
+<attribute name="Sentiments" >-0.4;0.6;0;-0.8;-0.2;-0.8;1;-0.6;-0.6</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >67.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Chapters 5.2 and 5.3 present a technique of proof that is very useful for INTEGER properties - mathematical induction. See the quote at the beginning of section 5.2 . It&apos;s advisable to follow the format in the book carefully: note the different use of the letters k and n. I recommend you use those exact letters for the exact same purposes:
+
+* We&apos;re proving a theorem that says: for all integers n &gt;= some a, some property P(n) is true.
+* We do this (partly) by proving something about all integers k: for all k &gt;= a, if P(k) then P(k+1)
+* Note that the induction part of the proof is always done by our old friend, direct proof: let k be an integer...
+* ... and assume P(k) is true; prove P(k+1) is true.
+
+Again, the example proofs in the book are clear and a good model for imitation. If you have a calculus textbook lying around you might look at the proof of the formula for the sum of the first n integers (it&apos;s in there somewhere). Without knowing which book you&apos;ve got, I&apos;ll bet you find the Epps proof clearer.
+
+Section 5.3 just applies mathematical induction to more difficult problems. In particular problems like Proposition 5.3.2 where we&apos;re proving an inequality seem to be difficult since most of our algebra training is working with equalities. The second line on page 263 shows an important technique: CHANGING THE NUMBERS (&quot;estimating&quot;). Unlike with equations, we can increase/decrease one side of an inequality as long as the &gt; or &lt; sign is correct.
+
+In any case, this is more practice with the induction proof technique.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6mCQAAKwAAAAEAAACeCQAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIENoYXB0ZXJzIDUuMiBhbmQgNS4zIHByZXNlbnQgYSB0ZWNobmlxdWUgb2YgcHJvb2YgdGhhdCBpcyB2ZXJ5IHVzZWZ1bCBmb3IgSU5URUdFUiBwcm9wZXJ0aWVzIC0gbWF0aGVtYXRpY2FsIGluZHVjdGlvbi4gU2VlIHRoZSBxdW90ZSBhdCB0aGUgYmVnaW5uaW5nIG9mIHNlY3Rpb24gNS4yIC4gSXQncyBhZHZpc2FibGUgdG8gZm9sbG93IHRoZSBmb3JtYXQgaW4gdGhlIGJvb2sgY2FyZWZ1bGx5OiBub3RlIHRoZSBkaWZmZXJlbnQgdXNlIG9mIHRoZSBsZXR0ZXJzIGsgYW5kIG4uIEkgcmVjb21tZW5kIHlvdSB1c2UgdGhvc2UgZXhhY3QgbGV0dGVycyBmb3IgdGhlIGV4YWN0IHNhbWUgcHVycG9zZXM6ClxmczI4IFxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMAoKXGZzMzYgXGNmMiBcY2IzIFx1bG5vbmUgKiBXZSdyZSBwcm92aW5nIGEgdGhlb3JlbSB0aGF0IHNheXM6IGZvciBhbGwgaW50ZWdlcnMgbiA+PSBzb21lIGEsIHNvbWUgcHJvcGVydHkgUChuKSBpcyB0cnVlLgpcZnMyOCBcY2IxIFx1bG5vbmUgXAoKXGZzMzYgXGNiMyBcdWxub25lICogV2UgZG8gdGhpcyAocGFydGx5KSBieSBwcm92aW5nIHNvbWV0aGluZyBhYm91dCBhbGwgaW50ZWdlcnMgazogZm9yIGFsbCBrID49IGEsIGlmIFAoaykgdGhlbiBQKGsrMSkKXGZzMjggXGNiMSBcdWxub25lIFwKClxmczM2IFxjYjMgXHVsbm9uZSAqIE5vdGUgdGhhdCB0aGUgaW5kdWN0aW9uIHBhcnQgb2YgdGhlIHByb29mIGlzIGFsd2F5cyBkb25lIGJ5IG91ciBvbGQgZnJpZW5kLCBkaXJlY3QgcHJvb2Y6IGxldCBrIGJlIGFuIGludGVnZXIuLi5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiAuLi4gYW5kIGFzc3VtZSBQKGspIGlzIHRydWU7IHByb3ZlIFAoaysxKSBpcyB0cnVlLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXGNiMyBcdWxub25lIEFnYWluLCB0aGUgZXhhbXBsZSBwcm9vZnMgaW4gdGhlIGJvb2sgYXJlIGNsZWFyIGFuZCBhIGdvb2QgbW9kZWwgZm9yIGltaXRhdGlvbi4gSWYgeW91IGhhdmUgYSBjYWxjdWx1cyB0ZXh0Ym9vayBseWluZyBhcm91bmQgeW91IG1pZ2h0IGxvb2sgYXQgdGhlIHByb29mIG9mIHRoZSBmb3JtdWxhIGZvciB0aGUgc3VtIG9mIHRoZSBmaXJzdCBuIGludGVnZXJzIChpdCdzIGluIHRoZXJlIHNvbWV3aGVyZSkuIFdpdGhvdXQga25vd2luZyB3aGljaCBib29rIHlvdSd2ZSBnb3QsIEknbGwgYmV0IHlvdSBmaW5kIHRoZSBFcHBzIHByb29mIGNsZWFyZXIuXGNiMSBcdWxub25lIFwKXApcY2IzIFx1bG5vbmUgU2VjdGlvbiA1LjMganVzdCBhcHBsaWVzIG1hdGhlbWF0aWNhbCBpbmR1Y3Rpb24gdG8gbW9yZSBkaWZmaWN1bHQgcHJvYmxlbXMuIEluIHBhcnRpY3VsYXIgcHJvYmxlbXMgbGlrZSBQcm9wb3NpdGlvbiA1LjMuMiB3aGVyZSB3ZSdyZSBwcm92aW5nIGFuIGluZXF1YWxpdHkgc2VlbSB0byBiZSBkaWZmaWN1bHQgc2luY2UgbW9zdCBvZiBvdXIgYWxnZWJyYSB0cmFpbmluZyBpcyB3b3JraW5nIHdpdGggZXF1YWxpdGllcy4gVGhlIHNlY29uZCBsaW5lIG9uIHBhZ2UgMjYzIHNob3dzIGFuIGltcG9ydGFudCB0ZWNobmlxdWU6IENIQU5HSU5HIFRIRSBOVU1CRVJTICgiZXN0aW1hdGluZyIpLiBVbmxpa2Ugd2l0aCBlcXVhdGlvbnMsIHdlIGNhbiBpbmNyZWFzZS9kZWNyZWFzZSBvbmUgc2lkZSBvZiBhbiBpbmVxdWFsaXR5IGFzIGxvbmcgYXMgdGhlID4gb3IgPCBzaWduIGlzIGNvcnJlY3QuXGNiMSBcdWxub25lIFwKXApcY2IzIFx1bG5vbmUgSW4gYW55IGNhc2UsIHRoaXMgaXMgbW9yZSBwcmFjdGljZSB3aXRoIHRoZSBpbmR1Y3Rpb24gcHJvb2YgdGVjaG5pcXVlLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADKocVqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[Chapters 5.2 and 5.3 present a technique of proof that is very useful for INTEGER properties - mathematical induction. See the quote at the beginning of section 5.2 . It's advisable to follow the format in the book carefully: note the different use of the letters k and n. I recommend you use those exact letters for the exact same purposes:
+
+* We're proving a theorem that says: for all integers n >= some a, some property P(n) is true.
+* We do this (partly) by proving something about all integers k: for all k >= a, if P(k) then P(k+1)
+* Note that the induction part of the proof is always done by our old friend, direct proof: let k be an integer...
+* ... and assume P(k) is true; prove P(k+1) is true.
+
+Again, the example proofs in the book are clear and a good model for imitation. If you have a calculus textbook lying around you might look at the proof of the formula for the sum of the first n integers (it's in there somewhere). Without knowing which book you've got, I'll bet you find the Epps proof clearer.
+
+Section 5.3 just applies mathematical induction to more difficult problems. In particular problems like Proposition 5.3.2 where we're proving an inequality seem to be difficult since most of our algebra training is working with equalities. The second line on page 263 shows an important technique: CHANGING THE NUMBERS ("estimating"). Unlike with equations, we can increase/decrease one side of an inequality as long as the > or < sign is correct.
+
+In any case, this is more practice with the induction proof technique.]]></html>
+</item>
+</item>
+<item ID="1791336940" Creator="Robert Hamrick" proto="ModuleDefinitions" >
+<attribute name="Created" >2026-10-06T18:35:39-07:00</attribute>
+<attribute name="DominantLanguage" >fr</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-06T18:35:39-07:00</attribute>
+<attribute name="Name" >Definitions</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >58.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<item ID="1791337070" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-06T18:37:49-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-06T18:38:33-07:00</attribute>
+<attribute name="Name" >algorithm</attribute>
+<attribute name="Sentiments" >-0.4;-0.4</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >63</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >An **algorithm** is specified steps of a procedure that takes a valid input and produces the desired output.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4WAgAAKwAAAAEAAAAOAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEFuIApcaSAqKgpcaTBcYiBhbGdvcml0aG0KXGlcYjAgKioKXGkwICBpcyBzcGVjaWZpZWQgc3RlcHMgb2YgYSBwcm9jZWR1cmUgdGhhdCB0YWtlcyBhIHZhbGlkIGlucHV0IGFuZCBwcm9kdWNlcyB0aGUgZGVzaXJlZCBvdXRwdXQufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAJmixWq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[An **algorithm** is specified steps of a procedure that takes a valid input and produces the desired output.]]></html>
 </item>
 </item>
 </item>
@@ -4389,6 +5471,36 @@ By the way, since the set of primes is infinite, of course there is no largest p
 <attribute name="Name" >Module 8 Quiz</attribute>
 <attribute name="Sentiment" >-0.6000000238</attribute>
 <attribute name="Sentiments" >-0.6</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >58.5</attribute>
+<attribute name="Ypos" >0</attribute>
+</item>
+</item>
+</item>
+<item ID="1790954609" Creator="Robert Hamrick" proto="Module" >
+<attribute name="Created" >2026-10-02T08:23:28-07:00</attribute>
+<attribute name="DominantLanguage" >en</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-02T08:23:28-07:00</attribute>
+<attribute name="Name" >Modules 5-8 review</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >49.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<item ID="1790954624" Creator="Robert Hamrick" proto="ModuleAssignments" >
+<attribute name="Created" >2026-10-02T08:23:43-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-02T08:24:03-07:00</attribute>
+<attribute name="Name" >Assignments</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >54</attribute>
+<attribute name="Ypos" >0</attribute>
+<item ID="1790954646" Creator="Robert Hamrick" proto="ModuleAssignment" >
+<attribute name="Created" >2026-10-02T08:24:05-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-02T08:24:05-07:00</attribute>
+<attribute name="Name" >Module 5-8 Questions and Answers</attribute>
+<attribute name="Sentiment" >0.400000006</attribute>
+<attribute name="Sentiments" >0.4</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >58.5</attribute>
 <attribute name="Ypos" >0</attribute>
@@ -9856,6 +10968,22 @@ pre:has(&gt; code.language-mermaid) {
 <link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790532415" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790570367" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1787606164" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790736075" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787672133" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790954561" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787603995" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790954581" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787603868" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790954609" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787672133" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790954624" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787603995" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790954646" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787672157" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1790955625" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791040687" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791044751" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791044799" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787603868" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791289504" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787606164" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791336275" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787584177" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791336597" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787584177" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791336618" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787584177" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791336688" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787672157" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791336940" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791337070" destcreator="Robert Hamrick" color="normal"  />
 </links>
 <macros >
 </macros>
@@ -10026,9 +11154,9 @@ pre:has(&gt; code.language-mermaid) {
 <LastNewsItem > tbx117.html</LastNewsItem>
 </preferences>
 <windows >
-<window bounds="Rect[ 821 99 2162 1037]" ruler="0" toolbar="0" >
+<window bounds="Rect[ 2 0 1512 949]" ruler="0" toolbar="0" >
 <tabs >
-<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="35.2" ID="1788701122" scrollX="231.5" scrollY="1863.27" mapscrollX="270" mapscrollY="589.904" selection="1790263141 " expanded="1787584191 1787671918 1789562887 1787671929 1788273696 1789566661 1788625887 1788911032 1789698741 1788912186 1787604301 1789485995 1789698832 1789698865 1790097718 1790109475 1790099293 1790262914 1790262935 1790262925 1790263077 1790262928 1790263161 1790262931 1790263228 1790185340 1787585436 1787584131 1787584173 1787584178 1787667167 1787584116 1787584134 " textTab="0" splitRatio="0.653244" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1786202950" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" dateGranularity="Day" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" omitDefaultValues="1" showFilter="0" filterString="" filterName="" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
+<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="35.2" ID="1788701122" scrollX="231.5" scrollY="7214.73" mapscrollX="270" mapscrollY="589.904" selection="1791337070 " expanded="1787584191 1790185340 1791289504 1787671918 1789562887 1787671929 1787604277 1788273696 1789566661 1788625887 1787604297 1788911032 1789698741 1788912186 1787604301 1789485995 1789698832 1789698865 1789515156 1790097702 1790954561 1790097718 1790109475 1790099293 1790262914 1790262935 1790263464 1790532142 1790262925 1790263077 1790955625 1790262928 1790263161 1790262931 1790263228 1790954609 1790954624 1787585436 1787584131 1787584173 1787584178 1787667167 1787584116 1787584134 " textTab="0" splitRatio="0.692053" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1786202950" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" dateGranularity="Day" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" omitDefaultValues="1" showFilter="0" filterString="" filterName="" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
 <tab selected="0" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1787584933" scrollX="259.25" scrollY="959.307" mapscrollX="259.25" mapscrollY="959.307" selection="1788146319 " expanded="1787671918 1787671929 " textTab="0" splitRatio="0.692053" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1786202950" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" dateGranularity="Day" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" omitDefaultValues="1" showFilter="0" filterString="" filterName="" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
 <tab selected="0" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="35.2" ID="1787604277" scrollX="0" scrollY="8.5" mapscrollX="270" mapscrollY="589.904" selection="1787604277 " expanded="1787584191 1787671918 1789562887 1787671929 1787604277 1788273696 1789566661 1788625887 1787604297 1788911032 1789698741 1788912186 1787604301 1789485995 1789698832 1790097702 1790097718 1790099293 1787585436 1787584131 1787584173 1787584178 1787667167 1787584116 1787584134 " textTab="0" splitRatio="0.636486" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1786202950" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" dateGranularity="Day" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" omitDefaultValues="1" showFilter="0" filterString="" filterName="" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
 <tab selected="0" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="32" ID="1787604297" scrollX="0" scrollY="0" mapscrollX="270" mapscrollY="64.5004" selection="1789046981 " expanded="1789698741 1788912186 " textTab="0" splitRatio="0.595571" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1786202950" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" dateGranularity="Day" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" omitDefaultValues="1" showFilter="0" filterString="" filterName="" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
