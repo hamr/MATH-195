@@ -1,0 +1,522 @@
+\input{../include/preamble.tex}
+\newcommand{\fbl}{\underline{\hspace{1cm}}\,\,}
+\newcommand{\from}{\leftarrow}
+
+\hwsetup{7}{5.2}{October 13, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{3}
+For each positive integer $n$, let $P(n)$ be the formula
+\[
+1^2 + 2^2 + \cdots + n^2 = \frac{n(n+1)(2n+1)}{6}
+\]
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Write $P(1)$. Is $P(1)$ true?
+
+  \begin{solution}
+    % P(1) is the equation you get by substituting n = 1.
+    % "true" means both sides are equal.
+    $P(1)$ is true because both sides are equal:
+    \begin{align*}
+      1^2 &= \frac{1(1+1)(2(1)+1)}{6} \\
+      1 &= \frac{1(2)(3)}{6} = \frac{6}{6} = 1
+    \end{align*}
+  \end{solution}
+
+\item Write $P(k)$.
+
+  \begin{solution}
+    \[
+      1^2 + 2^2 + \cdots + k^2 = \frac{k(k+1)(2k+1)}{6}
+    \]
+  \end{solution}
+
+\item Write $P(k + 1)$.
+
+  \begin{solution}
+    \begin{align*}
+      1^2 + 2^2 + \cdots + (k + 1)^2
+      &= \frac{(k + 1)((k + 1)+1)(2(k + 1)+1)}{6} \\
+      &= \frac{(k + 1)(k + 2)(2k + 3)}{6}
+    \end{align*}
+  \end{solution}
+
+
+\item In a proof by mathematical induction that the formula holds for every integer $n \geq 1$,
+  what must be shown in the inductive step?
+
+  \begin{solution}
+    Show that for every integer $k \ge 1$,
+    if $P(k)$ then $P(k + 1)$.
+    So suppose the inductive hypothesis
+    \[
+      1^2 + 2^2 + \cdots + k^2 = \frac{k(k+1)(2k+1)}{6}
+    \]
+    and deduce that
+    \[
+      1^2 + 2^2 + \cdots + (k + 1)^2 = \frac{(k + 1)(k + 2)(2k + 3)}{6}
+    \]
+
+    Expand the left side of the equation:
+    \begin{align*}
+      & 1^2 + 2^2 + \cdots + (k + 1)^2 \\
+      &= 1^2 + 2^2 + \cdots + k^2 + (k + 1)^2 \\
+      &= \frac{k(k+1)(2k+1)}{6} + (k + 1)^2 \tag{by inductive hypothesis} \\
+      &= \frac{k(k+1)(2k+1) + 6(k + 1)^2}{6} \\
+      % &= \frac{k(2k^2 + 3k + 1)+6(k^2 + 2k + 1)}{6} \\
+      % &= \frac{2k^3 + 3k^2 + k + 6k^2 + 12k + 6}{6} \\
+      % &= \frac{2k^3 + 9k^2 + 13k + 6}{6}
+      &= \frac{(k + 1) \left[ k(2k+1) + 6(k + 1) \right]}{6} \\
+      &= \frac{(k + 1) \left[ 2k^2 + k + 6k + 6 \right]}{6} = \frac{(k + 1) \left[ 2k^2 + 7k + 6 \right]}{6}
+    \end{align*}
+
+    And expand the right side of the equation:
+    \begin{align*}
+      \frac{(k + 1)(k + 2)(2k + 3)}{6} = \frac{(k + 1)(2k^2 + 7k + 6)}{6}
+      % &= \frac{2k^3 + 2k^2 + 7k^2 + 7k + 6k + 6}{6} \\
+      % &= \frac{2k^3 + 9k^2 + 13k + 6}{6}
+    \end{align*}
+
+    The left and right sides of the equation are equal.
+    Therefore, $P(k + 1)$ is true.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{5}
+Fill in the missing pieces in the following proof that
+\[
+1 + 3 + 5 + \cdots + (2n - 1) = n^2
+\]
+for every integer $n \geq 1$.
+
+{\bf Proof:} Let the property $P(n)$ be the equation
+\[
+1 + 3 + 5 + \cdots + (2n - 1) = n^2. \,\,\,\from P(n)
+\]
+{\bf Show that $P(1)$ is true:} To establish $P(1)$, we must show that when 1 is substituted in place of $n$, the left-hand side equals the right-hand side. But when $n = 1$, the left-hand side is the sum of all the odd integers from 1 to $2\cdot 1 - 1$, which is the sum of the odd integers from 1 to 1 and is just 1. The right-hand side is {(a) \fbl}, which also equals 1. So $P(1)$ is true.
+
+{\bf Show that for every integer $k \geq 1$, if $P(k)$ is true then $P(k+1)$ is true:} Let $k$ be any integer with $k \geq 1$.
+
+{\it [Suppose $P(k)$ is true. That is:]} Suppose
+\[
+1 + 3 + 5 + \cdots + (2k - 1) = {(b) \fbl \from P(k)}
+\]
+{\it [This is the inductive hypothesis.]}
+
+{\it [We must show that $P(k + 1)$ is true. That is:]} We must show that
+\[
+{(c) \fbl} = {(d) \fbl \from P(k + 1)}
+\]
+Now the left-hand side of $P(k + 1)$ is $1 + 3 + 5 + \cdots + (2(k + 1) - 1)$
+\[
+\begin{array}{lll}
+= & 1 + 3 + 5 + \cdots + (2k + 1) & \text{by algebra} \\
+= & [1 + 3 + 5 + \cdots + (2k - 1)] + (2k+1) & \text{because (e) \fbl} \\
+= & k^2 + (2k+1) & \text{by (f) \fbl} \\
+= & (k + 1)^2 & \text{by algebra,}
+\end{array}
+\]
+which is the right-hand side of $P(k+1)$ {\it [as was to be shown.]}
+
+{\it [Since we have proved the basis step and the inductive step, we conclude that the given statement is true.]}
+
+{\it Note:} This proof was annotated to help make its logical flow more obvious. In standard mathematical writing, such annotation is omitted.
+
+\begin{solution}
+  \begin{enumerate}[label=(\alph*)]
+  \item $1^2$
+  \item $k^2$
+  \item $1 + 3 + 5 + \cdots + (2(k + 1) - 1)$, which is equivalent to $1 + 3 + 5 + \cdots + (2k + 1)$
+  \item $(k + 1)^2$
+  \item $2k - 1$ the term before $2k + 1$ in the sum
+  \item inductive hypothesis
+  \end{enumerate}
+\end{solution}
+
+
+\prob{6}
+Prove each statement in 6--9 using mathematical induction.
+Do not derive them from Theorem 5.2.1 or Theorem 5.2.2.
+
+For every integer $n \geq 1$,
+\( \displaystyle
+  2 + 4 + 6 + \cdots + 2n = n^2 + n
+\)
+
+\begin{solution}
+  Prove by mathematical induction.
+
+  \begin{proof}
+    Let $P(n)$ be the equation
+    \[
+      2 + 4 + 6 + \cdots + 2n = n^2 + n
+    \]
+
+    First, show that $P(1)$ is true.
+    When $n = 1$, the equation is
+    \[
+      2 = 1^2 + 1
+    \]
+    The left side is $2$ and the right side evaluates to $1 + 1 = 2$.
+    Thus $P(1)$ is true.
+
+    Second, let $k$ be any integer with $k \ge 1$.
+    To show that $P(k) \to P(k + 1)$, suppose that $P(k)$ is true:
+    \[
+      2 + 4 + 6 + \cdots + 2k = k^2 + k
+    \]
+    This is the inductive hypothesis.
+
+    Show that $P(k + 1)$ is true:
+    \[
+      2 + 4 + 6 + \cdots + 2(k + 1) = (k + 1)^2 + (k + 1)
+    \]
+
+    Consider the left side of the equation:
+    \begin{align*}
+      & 2 + 4 + 6 + \cdots + 2(k + 1) \\
+      &= (2 + 4 + 6 + \cdots + 2k) + 2(k + 1) \\
+      &= (k^2 + k) + 2(k + 1) \tag{by inductive hypothesis} \\
+      &= k^2 + 2k + 1 + k + 1 \\
+      &= (k + 1)^2 + (k + 1)
+    \end{align*}
+
+    Thus the left side of $P(k + 1)$ is equal to the right, and therefore $P(k + 1)$ is true.
+    By mathematical induction,
+    % since the basis step and the induction step have both been proved
+    $P(n)$ is true for any integer $n \ge 1$.
+  \end{proof}
+\end{solution}
+
+\prob{9}
+For every integer $n \geq 3$,
+\[
+4^3 + 4^4 + 4^5 + \cdots + 4^n = \frac{4(4^n-16)}{3}.
+\]
+
+\begin{solution}
+  Prove by mathematical induction.
+
+  \begin{proof}
+    Let $P(n)$ be the equation
+    \[
+      4^3 + 4^4 + 4^5 + \cdots + 4^n = \frac{4(4^n-16)}{3}.
+    \]
+    First, show that $P(3)$ is true.
+    When $n = 3$, the equation is
+    \[
+      4^3 = \frac{4(4^3 - 16)}{3}
+    \]
+    The left side is $4^3 = 64$
+    and the right side is $\frac{4(64-16)}{3} = \frac{4(48)}{3} = 4(16) = 64$.
+    Thus $P(3)$ is true.
+
+    Second, let $k$ be any integer with $k \ge 3$.
+    Show that $P(k) \to P(k + 1)$.
+
+    Suppose $P(k)$ is true.
+    Then we have the inductive hypothesis:
+    \[
+      4^3 + 4^4 + 4^5 + \cdots + 4^k = \frac{4(4^k-16)}{3}
+    \]
+    Show that $P(k + 1)$ is true.
+    The equation $P(k + 1)$ is
+    \[
+      4^3 + 4^4 + 4^5 + \cdots + 4^{k + 1} = \frac{4(4^{k + 1}-16)}{3}.
+    \]
+    Consider the left side.
+    \begin{align*}
+      & 4^3 + 4^4 + 4^5 + \cdots + 4^{k + 1} \\
+      &= (4^3 + 4^4 + 4^5 + \cdots + 4^k) + 4^{k + 1} \\
+      &= \frac{4(4^k-16)}{3} + 4^{k + 1} \tag{by inductive hypothesis} \\
+      &= \frac{4(4^k - 16) + 3(4^{k + 1})}{3} \\
+      &= \frac{4^{k + 1} - 64 + 3 \cdot 4^{k + 1}}{3} \\
+      &= \frac{4 \cdot 4^{k + 1} - 64}{3} \\
+      &= \frac{4(4^{k + 1} - 16)}{3}
+    \end{align*}
+    Thus the left side of $P(k + 1)$ is equal to the right, and therefore $P(k + 1)$ is true.
+    By mathematical induction, $P(n)$ is true for any integer $n \ge 3$.
+  \end{proof}
+\end{solution}
+
+
+\prob{11}
+Prove each of the statements in 10--18 by mathematical induction.
+
+\( \displaystyle 1^3 + 2^3 + \cdots + n^3 = \left[\frac{n(n+1)}{2}\right]^2 \),
+for every integer $n \geq 1$.
+
+\begin{solution}
+  Prove by mathematical induction.
+
+  \begin{proof}
+    Let $P(n)$ be the equation
+    \[
+      1^3 + 2^3 + \cdots + n^3 = \left[\frac{n(n+1)}{2}\right]^2
+    \]
+    First, show that $P(1)$ is true.  When $n = 1$, we have
+    \[
+      1^3 = \left[\frac{1(1+1)}{2}\right]^2
+    \]
+    The left side of the equation is \( 1^3 = 1 \).
+    The right side of the equation is \( \left[\frac{1(1+1)}{2}\right]^2 = \left[\frac{2}{2}\right]^2 = 1^2 = 1 \).
+    Thus $P(1)$ is true.
+
+    Second, let $k$ be any integer with $k \ge 1$.
+    Then show that $P(k) \to P(k + 1)$.
+
+    Suppose that $P(k)$ is true.
+    Then we have the inductive hypothesis:
+    \[
+      1^3 + 2^3 + \cdots + k^3 = \left[\frac{k(k+1)}{2}\right]^2
+    \]
+    Next show that $P(k + 1)$ is true.
+    The equation $P(k + 1)$ is
+    \[
+      1^3 + 2^3 + \cdots + (k + 1)^3 = \left[\frac{(k + 1)((k + 1 ) + 1)}{2}\right]^2
+    \]
+    or equivalently
+    \[
+      1^3 + 2^3 + \cdots + (k + 1)^3 = \left[\frac{(k + 1)(k + 2)}{2}\right]^2
+    \]
+    Consider the left side of the equation:
+    \begin{align*}
+      & 1^3 + 2^3 + \cdots + (k + 1)^3 \\
+      &= (1^3 + 2^3 + \cdots + k^3) + (k + 1)^3 \\
+      &= \left[\frac{k(k+1)}{2}\right]^2 + (k + 1)^3  \tag{by inductive hypothesis} \\
+      &= \left[\frac{k^2 + k}{2}\right]^2 + (k + 1)^3 \\
+      &= \frac{k^4 + 2k^3 + k^2}{4} + \frac{4 \left( k + 1 \right)^3}{4} \\
+      &= \frac{(k^4 + 2k^3 + k^2) + 4(k^3 + 3k^2 + 3k + 1)}{4} \\
+      &= \frac{k^4 + 2k^3 + k^2 + 4k^3 + 12k^2 + 12k + 4}{4} \\
+      &= \frac{k^4 + 6k^3 + 13k^2 + 12k + 4}{4}
+    \end{align*}
+    Consider the right side of the equation:
+    \begin{align*}
+      & \left[\frac{(k + 1)(k + 2)}{2}\right]^2 \\
+      &= \frac{(k + 1)(k + 1)(k + 2)(k + 2)}{4} \\
+      &= \frac{(k^2 + 2k + 1)(k + 2)(k + 2)}{4} \\
+      &= \frac{(k^3 + 2k^2 + 2k^2 + 4k + k + 2)(k + 2)}{4} \\
+      &= \frac{(k^3 + 4k^2 + 5k + 2)(k + 2)}{4} \\
+      &= \frac{k^4 + 2k^3 + 4k^3 + 8k^2 + 5k^2 + 10k + 2k + 4}{4} \\
+      &= \frac{k^4 + 6k^3 + 13k^2 + 12k + 4}{4}
+    \end{align*}
+    Thus the left side of $P(k + 1)$ is equal to the right, and therefore $P(k + 1)$ is true.
+    By mathematical induction, $P(n)$ is true for any integer $n \ge 1$.
+  \end{proof}
+
+  % I should have noticed that I could do this
+  % \begin{align*}
+  %   1^3 + 2^3 + \cdots + (k+1)^3
+  %   &= (1^3 + 2^3 + \cdots + k^3) + (k+1)^3 \\
+  %   &= \frac{k^2(k+1)^2}{4} + (k+1)^3 \tag{by inductive hypothesis} \\
+  %   &= \frac{(k+1)^2 \left[ k^2 + 4(k+1) \right]}{4} \\
+  %   &= \frac{(k+1)^2 (k^2 + 4k + 4)}{4} \\
+  %   &= \frac{(k+1)^2 (k+2)^2}{4} \\
+  %   &= \left[ \frac{(k+1)(k+2)}{2} \right]^2
+  % \end{align*}
+\end{solution}
+
+
+\prob{13}
+\( \displaystyle \sum_{i=1}^{n-1}i(i+1) = \frac{n(n-1)(n+1)}{3} \),
+for every integer $n \geq 2$.
+
+\begin{solution}
+  Prove by mathematical induction.
+
+  \begin{proof}
+    Let $P(n)$ be the equation \( \sum_{i=1}^{n-1}i(i+1) = \frac{n(n-1)(n+1)}{3} \),
+    with \( n \ge 2 \).
+
+    First, show that $P(2)$ is true.
+    \[
+      \sum_{i=1}^{2-1}i(i + 1) = \frac{2 (2 - 1) (2 + 1)}{3}
+    \]
+    On the left side, we have
+    \( \sum_{i=1}^{1} i(i + 1) = 1(1 + 1) = 2 \).
+    On the right side, we have
+    \(\frac{2(1)(3)}{3} = \frac{6}{3} = 2 \).
+    Thus $P(2)$ is true.
+
+    Second, let $k$ be any integer with $k \ge 2$ and show that $P(k) \to P(k + 1)$.
+
+    Suppose that $P(k)$ is true.
+    Then we have the inductive hypothesis:
+    \[
+      \sum_{i=1}^{k-1}i(i+1) = \frac{k(k - 1)(k + 1)}{3}
+    \]
+    Next, show that $P(k + 1)$ is true.
+    The equation for $P(k + 1)$ is
+    \[
+      \sum_{i=1}^{(k-1) + 1}i(i + 1) = \frac{(k + 1)((k + 1) - 1)((k + 1) + 1)}{3}
+    \]
+    or equivalently
+    \[
+      \sum_{i=1}^{k}i(i + 1) = \frac{k(k + 1)(k + 2)}{3}
+    \]
+    Consider the left side.
+    \begin{align*}
+      \sum_{i=1}^{k}i(i + 1)
+      &= \sum_{i=1}^{k-1} i(i+1) + k(k + 1) \\
+      &= \frac{k(k - 1)(k + 1)}{3} + k(k + 1) \tag{by inductive hypothesis} \\
+      &= \frac{k(k - 1)(k + 1) + 3k(k + 1)}{3} \\
+      &= \frac{k(k + 1)\left( (k - 1) + 3 \right)}{3} \\
+      &= \frac{k(k + 1)(k + 2)}{3}
+    \end{align*}
+    The left side of $P(k + 1)$ is equal to the right, and therefore $P(k + 1)$ is true.
+    Because the basis and inductive steps are proved, $P(n)$ is true for any integer $n \ge 2$.
+  \end{proof}
+\end{solution}
+
+
+\prob{20}
+Use the formula for the sum of the first $n$ integers
+and/or the formula for the sum of a geometric sequence
+to evaluate the sums in 20--29 or to write them in closed form.
+
+$4 + 8 + 12 + 16 + \cdots + 200$
+
+\begin{solution}
+  Formula for the sum of the first $n$ integers (Theorem 5.2.1):
+  \( \displaystyle \frac{n(n + 1)}{2} \)
+
+  Each term is a multiple of 4, and $200 = 4 \cdot 50$, so
+  \begin{align*}
+    4 + 8 + 12 + 16 + \cdots + 200 &= 4 ( 1 + 2 + 3 + 4 + \cdots + 50 ) \\
+                              &= 4 \left( \frac{50(50 + 1)}{2} \right)
+                                \tag{by the formula for the sum of the first $n$ integers} \\
+                              &= 4 \left( \frac{2550}{2} \right) = \boxed{ 5100 }
+  \end{align*}
+\end{solution}
+
+
+\prob{23}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item $7 + 8 + 9 + 10 + \cdots + 600$
+
+  \begin{solution}
+    The terms begin at 7, so subtract $1 + 2 + \cdots + 6$:
+    \begin{align*}
+      7 + 8 + 9 + 10 + \cdots + 600
+      &= \left( 1 + 2 + 3 + \cdots + 600 \right) - \left( 1 + 2 + 3 + \cdots + 6 \right) \\
+      &= \frac{600(600 + 1)}{2} - \frac{6(6 + 1)}{2}
+        \tag{by the formula for the sum of the first $n$ integers}\\
+      &= \frac{360600}{2} - \frac{42}{2} \\
+      &= 180300 - 21 = \boxed{180279}
+    \end{align*}
+  \end{solution}
+
+\item $7 + 8 + 9 + 10 + \cdots + k$
+
+  \begin{solution}
+    \begin{align*}
+      7 + 8 + 9 + 10 + \cdots + k
+      &= \left( 1 + 2 + 3 + \cdots + k \right) - \left( 1 + 2 + 3 + \cdots + 6 \right) \\
+      &= \frac{k(k + 1)}{2} - \frac{6(6 + 1}{2}
+        \tag{by the formula for the sum of the first $n$ integers} \\
+      &= \frac{k^2 + k}{2} - 21 = \frac{k^2 + k - 42}{2} = \boxed{ \frac{(k + 7)(k - 6)}{2} }
+    \end{align*}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{32}
+Observe that
+\[
+  \begin{array}{rcl}
+    1 & = & 1 \\
+    1 - 4 & = & -(1+2) \\
+    1 - 4 + 9 & = & 1+2+3 \\
+    1 - 4 + 9 - 16 & = & -(1+2+3+4) \\
+    1 - 4 + 9 - 16 + 25 & = & 1+2+3+4+5
+  \end{array}
+\]
+Guess a general formula and prove it by mathematical induction.
+
+\begin{solution}
+  The general formula is
+  \[
+    \sum_{i=1}^{n} (-1)^{i-1} i^2 = (-1)^{n-1} \left( \sum_{i=1}^{n} i \right)
+  \]
+  with every integer $n \ge 1$.
+
+  Prove by mathematical induction.
+  \begin{proof}
+    Let $P(n)$ be the equation.
+    \[
+      \sum_{i=1}^{n} (-1)^{i-1} i^2 = (-1)^{n-1} \left( \sum_{i=1}^{n} i \right)
+    \]
+    First, show that $P(1)$ is true.
+    \[
+      \sum_{i=1}^{1} (-1)^{i-1} i^2 = (-1)^{1-1} \left( \sum_{i=1}^{1} i \right)
+    \]
+    The left side is \( \sum_{i=1}^{1} (-1)^{i-1} i^2 = (-1)^{1-1} 1^2 = (-1)^0 \cdot 1 = 1 \cdot 1 = 1\).
+    The right side is \( (-1)^{0} \left( \sum_{i=1}^{1} i \right) = 1 \cdot 1 = 1 \).
+    The left side equals the right side so $P(1)$ is true.
+
+    Second, let $k$ be any integer with $k \ge 1$ and show that $P(k) \to P(k + 1)$.
+    Suppose that $P(k)$ is true.
+    Then we have the inductive hypothesis:
+    \[
+      \sum_{i=1}^{k} (-1)^{i-1} i^2 = (-1)^{k-1} \left( \sum_{i=1}^{k} i \right)
+    \]
+    Next, show that $P(k + 1)$ is true.
+    The equation for $P(k + 1)$ is
+    \[
+      \sum_{i=1}^{k+1} (-1)^{i-1} i^2 = (-1)^{(k+1)-1} \left( \sum_{i=1}^{k+1} i \right)
+    \]
+    or equivalently
+    \[
+      \sum_{i=1}^{k+1} (-1)^{i-1} i^2 = (-1)^{k} \left( \sum_{i=1}^{k+1} i \right)
+    \]
+    Consider the left side:
+    \begin{align*}
+      & \sum_{i=1}^{k+1} (-1)^{i-1} i^2 \\
+      &= \left( \sum_{i=1}^{k} (-1)^{i-1} i^2 \right) + (-1)^{(k + 1) - 1} (k + 1)^2
+        \tag{separate last term} \\
+      &= \left( \sum_{i=1}^{k} (-1)^{i-1} i^2 \right) + (-1)^{k} (k + 1)^2 \\
+      &= \left( (-1)^{k-1} \left( \sum_{i=1}^{k} i \right) \right) + (-1)^{k} (k + 1)^2
+        \tag{by induction hypothesis} \\
+      &= \left( (-1)^{k-1} \left( \frac{k(k + 1)}{2} \right) \right) + (-1)^{k} (k + 1)^2
+        \tag{by the formula for the sum of the first $n$ integers} \\
+      &= (-1)^{k-1} (k + 1) \left( \frac{k}{2} + (-1)(k + 1) \right)
+        \tag{factor out $(-1)^{k-1}$ and $(k + 1)$}\\
+      &= (-1)^{k-1} (k + 1) \left( \frac{k + 2(-1)(k + 1)}{2} \right) \\
+      &= (-1)^{k-1} (k + 1) \left( \frac{k + -2k - 2}{2} \right) \\
+      &= (-1)^{k-1} (k + 1) \left( \frac{-k - 2}{2} \right) \\
+      &= (-1)^{k} (k + 1) \left( \frac{k + 2}{2} \right)
+        \tag{factor out another $(-1)$} \\
+      &= (-1)^{k} \left( \frac{(k + 1)(k + 2)}{2} \right)
+    \end{align*}
+    Consider the right side:
+    \begin{align*}
+      & (-1)^{k} \left( \sum_{i=1}^{k+1} i \right) = (-1)^{k} \left( \frac{(k + 1)(k + 2)}{2} \right)
+    \end{align*}
+    The left and right sides of $P(k + 1)$ are equal, so $P(k + 1)$ is true.
+    Because the basis and induction steps are proved, $P(n)$ is true for any integer $n \ge 1$.
+  \end{proof}
+\end{solution}
+
+\prob{36}
+Find the mistakes in the proof fragments in 36--38.
+
+{\bf Theorem:} For any integer $\displaystyle n \geq 1, \,\,\, 1^2 + 2^2 + \cdots + n^2 = \frac{n(n+1)(2n+1)}{6}.$
+
+{\bf ``Proof (by mathematical induction):}
+Certainly the theorem is true for $n = 1$ because $1^2 = 1$ and $\displaystyle\frac{1(1+1)(2+1)}{6} = 1$.
+So the basis step is true.
+For the inductive step, suppose that $k$ is any integer with $\displaystyle k \geq 1, k^2 = \frac{k(k+1)(2k+1)}{6}$.
+We must show that $\displaystyle (k+1)^2 = \frac{(k+1)((k+1)+1)(2(k+1)+1)}{6}$.''
+
+\begin{solution}
+  The statement $k^2 = \frac{k(k+1)(2k+1)}{6}$ is wrong.
+  It uses the last term of the sum instead of the sum, \( 1^2 + 2^2 + \cdots + k^2 \).
+  Since the inductive hypothesis is wrong, the conclusion to be proved is also wrong.
+\end{solution}
+
+\end{problems}
+\end{document}

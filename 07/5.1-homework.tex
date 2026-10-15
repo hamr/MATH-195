@@ -1,0 +1,139 @@
+\input{../include/preamble.tex}
+
+\hwsetup{7}{5.1}{October 13, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+Write the first four terms of the sequences defined by the formulas in 1--6.
+
+$\displaystyle a_k  = \frac{k}{10 + k}$, for every integer $k \geq 1$.
+
+\begin{solution}
+  \[
+    \frac{1}{11}, \frac{2}{12}, \frac{3}{13}, \frac{4}{14}
+  \]
+\end{solution}
+
+
+\prob{4}
+$\displaystyle d_m  = 1 + \left(\frac{1}{2}\right)^m$, for every integer $m \geq 0$.
+
+\begin{solution}
+  \begin{align*}
+    & 1 + \left( \frac{1}{2} \right)^0, 1 + \left( \frac{1}{2} \right)^1, 1 + \left( \frac{1}{2} \right)^2, 1 + \left( \frac{1}{2} \right)^3 \\
+    & 2, \frac{3}{2}, \frac{5}{4}, \frac{9}{8}
+  \end{align*}
+\end{solution}
+
+
+\prob{7}
+Let $a_k = 2k + 1$ and $b_k = (k - 1)^3 + k + 2$ for every integer $k \geq 0$.
+Show that the first three terms of these sequences are identical but that their fourth terms differ.
+
+\begin{solution}
+  \( a_k = 2k + 1 \):
+
+  \[
+    \begin{matrix}
+      2(0) + 1, & 2(1) + 1, & 2(2) + 1, & 2(3) + 1, & \ldots \\
+      1, & 3, &  5, & 7 & \ldots
+    \end{matrix}
+  \]
+
+  \( b_k = (k - 1)^3 + k + 2 \):
+
+  \[
+    \begin{matrix}
+      (0 - 1)^3 + 0 + 2, & (1 - 1)^3 + 1 + 2, & (2 - 1)^3 + 2 + 2, & (3 - 1)^3 + 3 + 2 \\
+      1                  & 3                  & 5                  & 13
+    \end{matrix}
+  \]
+\end{solution}
+
+\prob{10}
+Find explicit formulas for sequences of the form $a_1, a_2, a_3, \ldots$ with the initial terms given in 10-16.
+
+Exercises 10--16 have more than one correct answer.
+
+$-1, 1, -1, 1, -1, 1$
+
+\begin{solution}
+  \( \displaystyle a_n = \left( -1 \right )^n \) where $n$ is an integer and \( n \ge 1 \).
+\end{solution}
+
+
+\prob{13}
+$\displaystyle 1 - \frac{1}{2}, \frac{1}{2} - \frac{1}{3}, \frac{1}{3} - \frac{1}{4}, \frac{1}{4} - \frac{1}{5}, \frac{1}{5} - \frac{1}{6}, \frac{1}{6} - \frac{1}{7}$
+
+\begin{solution}
+  \( \displaystyle
+    a_n = \frac{1}{n} - \frac{1}{n + 1}
+    \) where $n$ is an integer and \( n \ge 1 \).
+\end{solution}
+
+
+\prob{17}
+Consider the sequence defined by $\displaystyle a_n = \frac{2n + (-1)^n - 1}{4}$
+for every integer $n \geq 0$.
+Find an alternative explicit formula for an that uses the floor notation.
+
+\begin{solution}
+  \( a_n = \frac{2n + (-1)^n - 1}{4} \) has the following pattern
+  where \( n \) is an integer and \( n \geq 0 \).
+
+  \begin{align*}
+    a_0 &= 0 \\
+    a_1 &= 0 \\
+    a_2 &= 1 \\
+    a_3 &= 1 \\
+    a_4 &= \\
+    a_5 &= 
+  \end{align*}
+
+\end{solution}
+
+
+\prob{19}
+$\displaystyle \sum_{k=1}^{5}(k+1)$
+
+
+\prob{25}
+$\displaystyle \prod_{k=2}^{2}\left(1 - \frac{1}{k}\right)$
+
+\prob{29}
+Write the summations in 29--32 in expanded form.
+
+$\displaystyle \sum_{i=1}^{n}(-2)^i$
+
+
+\prob{39}
+Write each of 37--39 as a single summation.
+
+$\displaystyle \sum_{m=0}^{n}(m+1)2^m + (n+2)2^{n+1}$
+
+
+\prob{50}
+$\displaystyle \frac{1}{2!} + \frac{2}{3!} + \frac{3}{4!} + \cdots \frac{n}{(n+1)!}$
+
+
+\prob{53}
+$\displaystyle \sum_{k=0}^{5}k(k-1)$
+
+
+\prob{59}
+Write each of 59--61 as a single summation or product.
+
+$\displaystyle 3\sum_{k=1}^{n}(2k-3) + \sum_{k=1}^{n}(4-5k)$
+
+
+
+\prob{65}
+$\displaystyle \frac{n!}{(n-1)!}$
+
+
+
+\end{problems}
+\end{document}
+

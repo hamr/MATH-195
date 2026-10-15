@@ -1,0 +1,428 @@
+\input{../include/preamble.tex}
+
+\hwsetup{7}{5.3}{October 13, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{2}
+Use mathematical induction to show that any postage of at least 12¢ can be obtained using 3¢ and 7¢ stamps.
+
+\begin{solution}
+  Let $P(n)$ be the statement, there exist non-negative integers such that \( 3a + 7b = n \).
+
+  Basis step:
+  show that $P(12)$ is true.
+
+  Let $a = 4$ and $b = 0$.
+  Then on the left side of the equation, we have $3(4) + 7(0) = 12$ and on the right side we have $12$.
+  Thus $P(12)$ is true:
+  a postage of 12¢ can be obtained using 4 3¢ and 0 7¢ stamps.
+
+  Induction step:
+  let $k$ be any integer with $k \ge 12$.
+  Show that $P(k) \to P(k + 1)$.
+
+  % Suppose that $P(k)$ is true:  $k$¢ can be obtained using 3¢ and 7¢ stamps.
+  % This is the induction hypothesis.
+  % Show that $(k + 1)$¢ can be obtained using 3¢ and 7¢ stamps.
+  % \begin{description}
+  % \item[Case 1: there are at least two 3¢ stamps]
+  %   In the case where there are at least two 3¢ stamps,
+  %   obtain $(k + 1)$¢
+  %   by exchanging two 3¢ stamps ($2 \cdot 3 = 6$) for one 7¢ stamp ($1 \cdot 7 = 7$).
+  % \item[Case 2: there are fewer than two 3¢ stamps]
+  %   In the case where there are less than two 3¢ stamps,
+  %   obtain $(k + 1)$¢
+  %   by exchanging two 7¢ stamps ($2 \cdot 7 = 14$) for five 3¢ stamps ($3 \cdot 5 = 15$).
+  % \end{description}
+
+  % In either case, $(k + 1)$¢ can be obtained using 3¢ and 7¢ stamps.
+
+  % By mathematical induction, $P(n)$ is true for any integer $n \ge 12$.
+
+  Suppose that $P(k)$ is true:
+  there are non-negative integers $a$ and $b$ such that $3a + 7b = k$.
+  This is the induction hypothesis.
+
+  Show that $(k + 1)$ is true: $3a + 7b = k + 1$.
+  \begin{description}
+  \item[Case 1: there are at least two 3¢ stamps]
+    In the case where there are at least two 3¢ stamps,
+    exchange two 3¢ stamps for one 7¢ stamp.
+    That is, subtract two 3¢ stamps and add one 7¢ stamp:
+    \begin{align*}
+      3(a - 2) + 7(b + 1) &= 3a - 6 + 7b + 7 \\
+                          &= (3a + 7b) + 1 \\
+                          &= k + 1 \tag{by induction hypothesis}
+    \end{align*}
+
+  \item[Case 2: there are fewer than two 3¢ stamps and at least two 7¢ stamps]
+    In the case where there are fewer than two 3¢ stamps,
+    exchange two 7¢ stamps for five 3¢ stamps.
+    That is, add five 3¢ stamps and subtract two 7¢ stamps:
+    \begin{align*}
+      3(a + 5) + 7(b - 2) &= 3a + 15 + 7b - 14 \\
+                          &= (3a + 7b) + 1 \\
+                          &= k + 1 \tag{by induction hypothesis}
+    \end{align*}
+  \end{description}
+  In both cases, $(k + 1)$¢ can be obtained using 3¢ and 7¢ stamps.
+
+  By mathematical induction, $P(n)$ is true for any integer $n \ge 12$.
+\end{solution}
+
+
+\prob{6}
+For each positive integer $n$, let $P(n)$ be the sentence:
+\begin{quote}
+  Any checkerboard with dimensions $2 \times 3n$ can be completely covered with L-shaped trominoes.
+\end{quote}
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Write $P(1)$. Is $P(1)$ true?
+  \begin{solution}
+    $P(1)$ is
+    \begin{quote}
+      Any checkerboard with dimensions $2 \times 3(1)$ can be completely covered with L-shaped trominoes.
+    \end{quote}
+    For $n = 1$, the dimensions of the checkerboard will be $2 \times 3(1) = 2 \times 3$.
+    Two L-shaped trominoes cover a board with dimensions $2 \times 3$.
+    Thus $P(1)$ is true.
+  \end{solution}
+
+\item Write $P(k)$.
+  \begin{solution}
+    $P(k)$ is
+    \begin{quote}
+      Any checkerboard with dimensions $2 \times 3k$ can be completely covered with L-shaped trominoes.
+    \end{quote}
+    for any integer $k$ with $k \ge 1$.
+  \end{solution}
+
+\item Write $P(k + 1)$.
+  \begin{solution}
+    $P(k + 1)$ is
+    \begin{quote}
+      Any checkerboard with dimensions $2 \times 3(k + 1)$ can be completely covered with L-shaped trominoes.
+    \end{quote}
+    for any integer $k$ with $k \ge 1$.
+  \end{solution}
+
+\item In a proof by mathematical induction that $P(n)$ is true for each integer $n \geq 1$,
+  what must be shown in the inductive step?
+
+  \begin{solution}
+    The inductive step must show that $P(k) \to P(k + 1)$ for any integer $k$ with $k \ge 1$.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{10}
+Prove each statement in 8--23 by mathematical induction.
+
+$n^3 - 7n + 3$ is divisible by 3, for each integer $n \geq 0$.
+
+\begin{solution}
+  \begin{proof}
+    Let $P(n)$ be the sentence, “\( \displaystyle n^3 - 7n + 3 \) is divisible by 3.”
+
+    Basis step:
+    show that $P(0)$ is true.
+    When $n = 0$, we have \( 0^3 - 7(0) + 3 = 0 - 0 + 3 = 3\) and 3 is divisible by 3 because \( 3 \cdot 1 = 3 \).
+    Thus $P(0)$ is true.
+
+    Inductive step:
+    Let $k$ be any integer with $k \ge 0$.
+    Show that $P(k) \to P(k + 1)$.
+
+    Suppose that $P(k)$ is true.
+    Then, by definition of divisibility, there is an integer $r$ such that \( k^3 - 7k + 3 = 3r \).
+    This is the inductive hypothesis.
+
+    Show that $P(k + 1)$ is true.
+    That is, show that there is an integer $s$ such that \( (k + 1)^3 - 7(k + 1) + 3 = 3s \).
+    Consider the left side of the equation.
+    \begin{align*}
+      & (k + 1)^3 - 7(k + 1) + 3 \\
+      &= k^3 + 3k^2 + 3k + 1 - 7k - 7 + 3 \\
+      &= k^3 + 3k^2 + 3k + 1 + (-7)k + (-7) + 3 \\
+      % &= k^3 + (-7)k + 3 + 3k^2 + 3k + 1 + (-7) \\
+      &= \left( k^3 - 7k + 3 \right) + 3k^2 + 3k - 6 \\
+      &= 3r + 3(k^2 + k - 2) \tag{by inductive hypothesis} \\
+      & = 3(r + k^2 + k - 2)
+    \end{align*}
+    Let $s = r + k^2 + k - 2$.
+    Then $s$ is an integer because $r$ and $k$ are integers and the products, sums, and differences of integers are integers.
+    Since we have the equality \( (k + 1)^3 - 7(k + 1) + 3 = 3s \), $P(k + 1)$ is divisible by three by definition of divisibility.
+
+    Thus $P(n)$ is true for any integer $n \ge 0$ by mathematical induction.
+  \end{proof}
+\end{solution}
+
+
+\prob{17}
+$1 + 3n \leq 4^n$, for every integer $n \geq 0$.
+
+\begin{solution}
+
+  \begin{proof}
+    Let $P(n)$ be the inequality $1 + 3n \leq 4^n$.
+
+    Basis step:  show that $P(0)$ is true.
+    When $n = 0$, we have a left side of $1 + 3(0) = 1 + 0 = 1$ and a right side of $4^0 = 1$.
+    Thus we have $1 \leq 1$, so $P(0)$ is true.
+
+    Inductive step:
+    let $k$ be any integer with $k \ge 0$
+    and show that $P(k) \to P(k + 1)$.
+
+    Suppose that $P(k)$ is true: \( 1 + 3k \leq 4^k \).
+    This is the inductive hypothesis.
+
+    Show that $P(k + 1)$ is true: \( 1 + 3(k + 1) \leq 4^{k + 1} \) or equivalently \( 3k + 4 \leq 4^{k + 1} \).
+
+    Using the laws of exponents gives
+    \[
+      4^{k + 1} = 4 \cdot 4^k,
+    \]
+    multiplying both sides of the inductive hypothesis by 4 gives
+    \[
+      4 \cdot 4^k \ge 4(1 + 3k),
+    \]
+    and since \( 4(1 + 3k) = 12k + 4 \), we have
+    \[
+      4^{k + 1} \ge 12k + 4.
+    \]
+    Compare $12k + 4$ to $3k + 4$ from the left side of the inequality for $P(k + 1)$:
+    \[
+      (12k + 4) - (3k + 4) = 9k
+    \]
+    We have \( 9k \ge 0 \) because \( k \ge 0 \) and therefore
+    \[
+      12k + 4 \ge 3k + 4.
+    \]
+    This gives us
+    \[
+      4^{k + 1} \ge 12k + 4 \ge 3k + 4
+    \]
+    Thus \( 3k + 4 \le 4^{k + 1} \), so $P(k + 1)$ is true.
+
+    By mathematical induction, $P(n)$ is true for every integer $n \ge 0$.
+  \end{proof}
+
+  I now understand that the inductive logic can be presented more concisely as:
+  \begin{align*}
+    4^{k + 1}
+    &= 4 \cdot 4^k \\
+    &\ge 4(1 + 3k) && \text{by inductive hypothesis} \\
+    &= 12k + 4 \\
+    &\ge 3k + 4 && \text{because } 9k \ge 0 \text{ when } k \ge 0
+  \end{align*}
+  but that assumes you know how to read it.
+\end{solution}
+
+
+\prob{24}
+A sequence $a_1, a_2, a_3, \ldots$
+is defined by letting $a_1 = 3$ and $a_k = 7a_{k-1}$
+for each integer $k \geq 2$.
+Show that $a_n = 3 \cdot 7^{n-1}$ for every integer $n \geq 1$.
+
+\begin{solution}
+  Prove using mathematical induction.
+
+  \begin{proof}
+    Let \( a_1, a_2, a_3, \ldots \) be the sequence defined by specifying $a_1 = 3$ and $a_k = 7a_{k-1}$ for every integer $k \ge 2$
+    and $P(n)$ be the equation \( \displaystyle a_n = 3 \cdot 7^{n-1} \).
+
+    Basis step:  show that $P(1)$ is true.
+
+    $P(1)$ is \( a_1 = 3 \cdot 7^{1-1} \).
+    On the left side, it is given that $a_1 = 3$.
+    On the right side, \( 3 \cdot 7^{1-1} = 3 \cdot 7^0 = 3 \cdot 1 = 3 \).
+    Thus, both sides of the equation are equal and $P(1)$ is true.
+
+    Inductive step:
+    let $k$ be any integer with $k \ge 1$
+    and show that \( P(k) \to P(k + 1) \).
+
+    Suppose that the equation $P(k)$ is true:  \( a_k = 3 \cdot 7^{k-1} \).
+    This is the inductive hypothesis.
+
+    Next, show that $P(k + 1)$ is true:
+    \[
+      a_{k+1} = 3 \cdot 7^{(k+1)-1}
+    \]
+    which is equivalent to
+    \[
+      a_{k+1} = 3 \cdot 7^k
+    \]
+    Consider the left side.
+    \begin{align*}
+      a_{k+1}
+      &= 7a_{(k+1)-1}
+      && \text{since $k + 1 \ge 2$} \\
+      &= 7a_k \\
+      &= 7 \left( 3 \cdot 7^{k-1} \right)
+      && \text{by inductive hypothesis} \\
+      &= 3 \cdot 7^1 \cdot k^{k-1} = 3 \cdot 7^k
+    \end{align*}
+    The left and right sides of $P(k + 1)$ are equal, and thus $P(k + 1)$ is true.
+
+    Therefore, by mathematical induction, $a_n = 3 \cdot 7^{n-1}$ for every integer $n \geq 1$.
+  \end{proof}
+\end{solution}
+
+
+\prob{31}
+Use mathematical induction to give an alternative proof for the statement proved in Example 4.9.9: For any positive integer $n$,
+a complete graph on $n$ vertices has $\frac{n(n - 1)}{2}$ edges.
+
+{\it Hint:} Let $P(n)$ be the sentence, ``the number of edges in a complete graph on $n$ vertices is $\frac{n(n - 1)}{2}$.''
+
+\begin{solution}
+  Let $P(n)$ be the sentence, ``the number of edges in a complete graph on $n$ vertices is $\frac{n(n - 1)}{2}$.''
+
+  % A complete graph is a simple undirected graph in which every distinct pair of vertices is connected by a unique edge.
+
+  Prove by mathematical induction.
+
+  \begin{proof}
+    Basis step:  show that $P(1)$ is true.
+
+    The sentence $P(1)$ is, ``the number of edges in a complete graph on $1$ vertex is $\frac{1(1 - 1)}{2}$.''
+
+    A complete graph on 1 vertex has no edges.
+    There are no pairs of vertices to join and a complete graph is a simple graph, which has no loops.
+    Also, $\frac{1(1 - 1)}{2} = \frac{1(0)}{2} = 0$.
+    So $P(1)$ is true.
+
+    Induction step:
+    let $k$ be any integer with $k \ge 1$ and show that $P(k) \to P(k+1)$.
+
+    Suppose that the sentence $P(k)$ is true:
+    ``the number of edges in a complete graph on $k$ vertices is $\frac{k(k - 1)}{2}$.''
+    This is the inductive hypothesis.
+
+    We must show that $P(k + 1)$ is true:
+    ``the number of edges in a complete graph on $k + 1$ vertices is $\frac{(k + 1)((k + 1) - 1)}{2} = \frac{(k + 1)k}{2}$.''
+
+    Let $G$ be a complete graph on $k + 1$ vertices and let $v$ be any vertex of $G$.
+    Because $G$ is a complete graph, vertex $v$ is joined to each of the other $k$ vertices by exactly one edge,
+    so exactly $k$ edges are incident on $v$.
+
+    Removing vertex $v$ from $G$ results in a graph with $k$ vertices,
+    which has \( \frac{k(k - 1)}{2} \) edges by the inductive hypothesis.
+    Therefore, the number of edges of $G$ is the number of edges in a complete graph with $k$ vertices plus $k$:
+    \[
+      \frac{k(k - 1)}{2} + k = \frac{k^2 - k + 2k}{2} = \frac{k^2 + k}{2} = \frac{(k + 1)k}{2}.
+    \]
+    Thus $P(k + 1)$ is true.
+
+    By mathematical induction, $P(n)$ is true for every integer $n \ge 1$.
+  \end{proof}
+\end{solution}
+
+
+\prob{34}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Use mathematical induction to prove that for each integer $n \geq 1$, any checkerboard with dimensions $2 \times 3n$ can be completely covered with L-shaped trominoes.
+
+{\it Hint:} For the inductive step, note that a $2 \times 3(k + 1)$ checkerboard can be split into a $2 \times 3k$ checkerboard and a $2 \times 3$ checkerboard.
+
+\begin{solution}
+  \begin{proof}
+    Let $P(n)$ be the sentence, “L-shaped trominoes can completely cover a checkerboard with dimensions $2 \times 3n$.”
+
+    Basis step: show that $P(1)$ is true.
+    When $n = 1$, the dimensions of the checkerboard are \( 2 \times 3(1) = 2 \times 3 \).
+    Two L-shaped trominoes completely cover a $2 \times 3$ checkerboard.
+    Thus $P(1)$ is true.
+
+    Inductive step: let $k$ be any integer with $k \ge 1$ and show that \( P(k) \to P(k + 1) \).
+
+    Suppose that $P(k)$ is true:
+    L-shaped trominoes can completely cover a checkerboard with dimensions \( 2 \times 3k \).
+    This is the inductive hypothesis.
+
+    Prove that $P(k + 1)$ is true:
+    L-shaped trominoes can completely cover a checkerboard with dimensions \( 2 \times 3(k + 1) \).
+
+    Consider the board's dimensions, \( 2 \times 3(k + 1) = 2 \times 3k + 3 \).
+    The board can be split into two pieces:
+    \begin{itemize}
+    \item one with dimensions \( 2 \times 3k \),
+      which can be completely covered with L-shaped trominoes by the inductive hypothesis; and
+    \item another with dimensions \( 2 \times 3 \),
+      which can also be completely covered with L-shaped trominoes by the basis step.
+    \end{itemize}
+    The two pieces do not overlap, so L-shaped trominoes can cover the entire board when they are put together.
+    Thus $P(k + 1)$ is true.
+
+    By mathematical induction, $P(n)$ is true for every integer $n \ge 1$.
+  \end{proof}
+\end{solution}
+
+\item Let $n$ be any integer greater than or equal to 1.
+  Use the result of part (a) to prove by mathematical induction that for every integer $m \geq 1$,
+  any checkerboard with dimensions $2m \times 3n$ can be completely covered with L-shaped trominoes.
+
+  \begin{solution}
+    \begin{proof}
+      Let $n$ be any integer $n \ge 1$ and use it as a constant throughout the proof.
+      And let $P(m)$ be the sentence,
+      “L-shaped trominoes can completely cover a checkerboard with dimensions $2m \times 3n$.”
+
+      Basis step: show that $P(1)$ is true.
+      When $m = 1$ and $n$ is any integer with $n \ge 1$, the dimensions are \( 2(1) \times 3n = 2 \times 3n \).
+      Part (a) proves that $P(1)$ is true.
+
+      Inductive step: let $k$ be any integer with $k \ge 1$ and suppose that $P(k)$ is true.
+      That is, “L-shaped trominoes can completely cover a checkerboard with dimensions $2k \times 3n$.”
+
+      Prove that $P(k + 1)$ is true.
+      That is, “L-shaped trominoes can completely cover a checkerboard with dimensions \( 2(k + 1) \times 3n \).”
+
+      Consider the board's dimensions, \( 2(k + 1) \times 3n = 2k + 2 \times 3n \).
+      The board can be split into two pieces:
+      \begin{itemize}
+      \item one with dimensions \( 2k \times 3n \),
+        which can be completely covered with L-shaped trominoes by the inductive hypothesis; and
+      \item another with dimensions \( 2 \times 3n \),
+        which can also be completely covered with L-shaped trominoes by the basis step.
+      \end{itemize}
+
+      The two pieces do not overlap, so L-shaped trominoes can cover the entire board when they are put together.
+      Thus $P(k + 1)$ is true.
+
+      By mathematical induction, $P(m)$ is true for every integer $m \ge 1$.
+      Since $n$ was an arbitrary integer with $n \ge 1$,
+      it follows that for all integers $m \ge 1$ and $n \ge 1$,
+      any $2m \times 3n$ checkerboard can be completely covered with L-shaped trominoes.
+    \end{proof}
+  \end{solution}
+\end{enumerate}
+
+
+
+\prob{36}
+In a round-robin tournament each team plays every other team exactly once with ties not allowed. If the teams are labeled $T_1, T_2, \ldots, T_n$, then the outcome of such a tournament can be represented by a directed graph, in which the teams are represented as dots and an arrow is drawn from one dot to another if, and only if, the following team represented by the first dot beats the team represented by the second dot. For example, the following directed graph shows one outcome of a round-robin tournament involving five teams, A, B, C, D, and E.
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[scale=0.5]{../include/5.3.36.png}
+\end{figure}
+
+Use mathematical induction to show that in any round-robin tournament involving $n$ teams, where $n \geq 2$, it is possible to label the teams $T_1, T_2, \ldots, T_n$ so that $T_i$ beats $T_{i + 1}$ for all $i = 1, 2, \ldots, n - 1$. (For instance, one such labeling in the example above is $T_1 = A, T_2 = B, T_3 = C, T_4 = E, T_5 = D$.) ({\it Hint:} Given $k+1$ teams, pick one, say $T'$, and apply the inductive hypothesis to the remaining teams to obtain an ordering $T_1, T_2, \ldots, T_k$. Consider three cases: $T'$ beats $T_1$, $T'$ loses to the first $m$ teams (where $1 \leq m \leq k - 1$) and beats the $(m + 1)$st team, and $T'$ loses to all the other teams.)
+
+
+\prob{37}
+On the outside rim of a circular disk the integers from 1 through 30 are painted in random order. Show that no matter what this order is, there must be three successive integers whose sum is at least 45.
+
+{\it Hint:} Use proof by contradiction. If the statement is false, then there exists some ordering of the integers from 1 to 30, say, $x_1, x_2, \ldots, x_{30}$, such that $x_1 + x_2 + x_3 < 45, x_2 + x_3 + x_4 < 45, \ldots$, and $x_{30} + x_1 + x_2 < 45$. Evaluate the sum of all these inequalities using the fact that $\sum_{i = 1}^{30} x_i = \sum_{i = 1}^{30} i$ and Theorem 5.2.1.
+
+
+
+\end{problems}
+\end{document}

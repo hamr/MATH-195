@@ -1,0 +1,288 @@
+\input{../include/preamble.tex}
+
+\DeclareMathOperator{\lcm}{lcm}
+
+\hwsetup{7}{4.10}{October 13, 2026}
+
+% for \coloneqq
+\usepackage{mathtools}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+Find the value of $z$ when each of the algorithm segments in 1 and 2 is executed.
+
+\begin{tabbing}
+$i \coloneqq 2$ \\
+{\bf if} \= ($i > 3$ or $i \leq 0$) \\
+         \> {\bf then} $z \coloneqq 1$ \\
+         \> {\bf else} $z \coloneqq 0$
+\end{tabbing}
+
+\begin{solution}
+  $z = 0$
+\end{solution}
+
+
+\prob{4}
+Find the values of $a$ and $e$
+after execution of the loops in 4 and 5 by first making trace tables for them.
+
+\begin{tabbing}
+$a \coloneqq 2$ \\
+{\bf for} \= $i \coloneqq 1$ {\bf to} 3 \\
+          \> $a \coloneqq 3a + 1$ \\
+{\bf next} $i$
+\end{tabbing}
+
+\begin{solution}
+  Trace table:
+
+  \begin{tabular}{rrrrr}
+      & 0 & 1 & 2 & 3 \\ \hline
+    a & 2 & 7 & 22 & 67 \\
+    i & 1 & 2 & 3 & 4
+  \end{tabular}
+
+  After execution: $a = 67$
+\end{solution}
+
+
+\prob{9}
+Find the greatest common divisor of each of the pairs of integers in 9--12.
+(Use any method you wish.)
+
+27 and 72
+
+\begin{solution}
+  Using the Euclidean algorithm:
+  \begin{alignat*}{2}
+    &\gcd(72, 27) &\quad 72 &= 27 \cdot 2 + 18 \\
+    &\gcd(27, 17) &\quad 17 &= 18 \cdot 1 + 9 \\
+    &\gcd(18, 9)  &\quad 19 &= 9 \cdot 2 + 0 \\
+    &\gcd(9, 0)   &\quad 9  &= 9
+  \end{alignat*}
+  Thus
+  \[
+    \gcd(72, 27) = \gcd(27, 17) = \gcd(18, 9) = \gcd(9, 0) = \boxed{9}
+  \]
+\end{solution}
+
+
+\prob{14}
+Use the Euclidean algorithm to hand-calculate the greatest common divisors of each of the pairs of integers in 13--16.
+
+509 and 1,177
+
+\begin{solution}
+\begin{align*}
+  & \gcd(1177, 509) & 1177 &= 509 \cdot 2 + 159 \\
+  &= \gcd(509, 159) & 509 &= 159 \cdot 3 + 32 \\
+  &= \gcd(159, 32) & 159 &= 32 \cdot 4 + 31 \\
+  &= \gcd(32, 31) & 32 &= 31 \cdot 1 + 1 \\
+  &= \gcd(31, 1) & 31 &= 1 \cdot 31 + 0 \\
+  &= \boxed{1}
+\end{align*}
+\end{solution}
+
+
+\prob{22}
+Prove that for all positive integers $a$ and $b$, $a \mid b$ if, and only if, $\gcd(a, b) = a$.
+(Note that to prove “$A$ if, and only if, $B$,” you need to prove “if $A$ then $B$” and “if $B$ then $A$.”)
+
+\begin{solution}
+  Statement: $\forall$ integers $a > 0$ and $b > 0$, $\gcd(a, b) = a \leftrightarrow a|b$.
+
+  That is, $\forall$ integers $a > 0$ and $b > 0$,
+  $\gcd(a, b) = a \to a|b$
+  and $a|b \to \gcd(a, b) = a$.
+
+  Note that, by definition of $\gcd$, $\gcd(a, b) = a$ states that
+  \begin{itemize*}
+  \item $a$ is a common divisor of $a$ and $b$: $a|a$ and $a|b$
+  \item $\forall$ integers $c$, $c|a \land c|b \to c \le a$.
+  \end{itemize*}
+
+  \begin{proof}
+    First, consider $\gcd(a, b) = a \to a|b$.
+    Suppose that $a$ and $b$ are any positive integers and $\gcd(a, b) = a$.
+    [Show that $a|b$.]
+
+    Since $\gcd(a, b) = a$ states that $a$ is a common divisor of $a$ and $b$,
+    $a|b$ by definition of $\gcd$.
+
+    Second, consider $a|b \to \gcd(a, b) = a$.
+    Suppose that $a$ and $b$ are any positive integers and $a|b$.
+    [Show that $\gcd(a, b) = a$ by demonstrating that $a \le \gcd(a, b)$ and $a \ge \gcd(a, b)$.]
+
+    By definition of divisibility,
+    $a|a$ because $a = a \cdot 1$.
+    % Since $a$ is positive, $k$ is also positive.
+    Since we also suppose $a|b$,
+    we have $a|a$ and $a|b$,
+    which matches the first part of the definition of $\gcd$.
+
+    Furthermore, since $a$ is a divisor of $a$ and $b$
+    and since $\gcd(a, b)$ is the greatest common divisor of $a$ and $b$,
+    we have $a \le \gcd(a, b)$.
+    [But we cannot yet deduce that $a = \gcd(a, b)$.]
+
+    Let $d = \gcd(a, b)$.
+    Then $d$ is positive by definition of $\gcd$:
+    $a$ and $b$ have a common divisor of $1$ and therefore $\gcd(a, b) \ge 1$.
+
+    Moreover, because $d|a$,
+    there is an integer $k$ such that $a = dk$.
+    $k$ is also positive because both $a$ and $d$ are positive.
+    So we have
+    \begin{align*}
+      a &= dk \tag{$d|a$} \\
+      1 &\le k \tag{$k$ is positive} \\
+      d &\le dk  \tag{multiply both sides by $d$.  $d$ is positive.} \\
+      \gcd(a, b) &\le a  \tag{substitution}
+    \end{align*}
+
+    Thus we can deduce both $a \le \gcd(a, b)$ and $a \ge \gcd(a, b)$ and therefore, $a = \gcd(a, b)$.
+  \end{proof}
+\end{solution}
+
+
+\prob{28}
+
+\textbf{Definition:}
+The {\bf least common multiple} of two nonzero integers $a$ and $b$,
+denoted {\bf lcm}$(a, b)$, is the positive integer $c$ such that
+\begin{enumerate}[label=\alph*.]
+\item $a \mid c$ and $b \mid c$
+\item for all positive integers $m$, if $a \mid m$ and $b \mid m$ then $c \leq m$.
+\end{enumerate}
+
+Find
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item lcm(12, 18)
+
+  \begin{solution}
+    \begin{align*}
+      12 &= 2^2 \cdot 3 \\
+      18 &= 2 \cdot 3^2 \\
+      \textrm{lcm}(12, 18) &= 2^2 \cdot 3^2 = \boxed{36}
+    \end{align*}
+  \end{solution}
+
+\item lcm$(2^2 \cdot 3 \cdot 5, 2^3 \cdot 3^2)$
+
+  \begin{solution}
+    \[
+      \textrm{lcm}(2^2 \cdot 3 \cdot 5, 2^3 \cdot 3^2) = 2^3 \cdot 3^2 \cdot 5 = \boxed{360}
+    \]
+  \end{solution}
+
+\item lcm(2800, 6125)
+  \begin{solution}
+    \begin{align*}
+      2800 &= 2^4 \cdot 5^2 \cdot 7 \\
+      6125 &= 5^3 \cdot 7^2 \\
+      \textrm{lcm}(2800, 6126) &= 2^4 \cdot 5^3 \cdot 7^2 = \boxed{98000}
+    \end{align*}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{29}
+Prove that for all positive integers $a$ and $b$, $\gcd(a, b) =$ lcm$(a, b)$ if, and only if, $a = b$.
+
+\begin{solution}
+  Statement:
+  $\forall$ integers $a > 0$ and $b > 0$, $\gcd(a, b) = \lcm(a, b) \leftrightarrow a = b$.
+
+  That is, $\forall$ integers $a > 0$ and $b > 0$,
+  $a = b \to \gcd(a, b) = \lcm(a, b)$
+  and $\gcd(a, b) = \lcm(a, b) \to a = b$.
+
+  By definition of $\gcd$, $\gcd(a, b) = d$ states that
+  \begin{itemize*}
+  \item $d$ is a common divisor of $a$ and $b$: $d|a$ and $d|b$
+  \item $\forall$ integers $c$, $c|a \land c|b \to c \le d$.
+  \end{itemize*}
+
+  By definition of lcm,
+  $\lcm(a, b) = c$ states that $c$ is a positive integer such that
+  \begin{itemize*}
+  \item $a \mid c$ and $b \mid c$
+  \item $\forall$ positive integers $m$, $a \mid m \land b \mid m \to c \leq m$.
+  \end{itemize*}
+
+
+  \begin{proof}
+    First, consider $a = b \to \gcd(a, b) = \lcm(a, b)$.
+    Suppose that $a$ and $b$ are positive integers and $a = b$.
+    [Show that $\gcd(a, b) = \lcm(a, b)$.]
+
+    Since $a = b$, $\gcd(a, b) = \gcd(a, a)$ by substitution.
+    And by definition of gcd, $\gcd(a, a) = a$ since $a$ is the greatest possible divisor of itself.
+    % $a \mid a$ makes $a$ a common divisor, and any common divisor $c$ of $a$ and $a$ divides $a > 0$, so $c \le a$.
+
+    Likewise, since $a = b$, $\lcm(a, b) = \lcm(a, a)$ by substitution.
+    And by definition of lcm, $\lcm(a, a) = a$ because $a \cdot 1 = a$.
+    % If $m$ is a positive integer with $a \mid m$, then $m = ak$ for some integer $k$.
+    % Since $a, m > 0$, $k \ge 1$, so $a \le ak = m$.
+
+    Thus, we have $\gcd(a, b) = \lcm(a, b)$.
+
+    Second, consider $\gcd(a, b) = \lcm(a, b) \to a = b$.
+    Suppose that $a$ and $b$ are positive integers and $\gcd(a, b) = \lcm(a, b)$.
+    [Show that $a = b$.]
+
+    Let $d = \gcd(a, b) = \lcm(a, b)$.
+    By definition of gcd, $d|a$ and $d|b$ and $\forall$ integers $c$, $c|a \land c|b \to c \le d$.
+    And by definition of lcm, $a|d$ and $b|d$ and $\forall$ integers $m$, $a \mid m \land b \mid m \to d \leq m$.
+
+    Note that $d$ is positive by definition of lcm.
+
+    Thus $d$ is both a divisor and multiple of $a$ and $b$.
+    $d|a$ means that $a = dk$ where $k$ is some integer
+    and $a|d$ means that $d = aj$ where $j$ is some integer.
+    So we have
+    \begin{align*}
+      a &= dk \tag{$d|a$} \\
+      d &= aj \tag{$a|d$} \\
+      a &= ajk \tag{substitution} \\
+      1 &= jk \tag{divide both sides by $a \ne 0$}
+    \end{align*}
+    Since $b$ and $d$ are positive and $d = aj$ and $a = dk$, $j$ and $k$ are positive.
+    The only positive integers whose product is $1$ are $j = 1$ and $k = 1$.
+    So $b = d$.
+
+    % Because $j$ and $k$ are integers and because $a$ and $d$ are positive integers, we have $j = 1$ and $k = 1$.
+    % And thus $a = d$.
+
+    In the same way,
+    $d|b$ means that $b = dp$ where $p$ is some integer
+    and $b|d$ means that $d = bq$ where $q$ is some integer.
+    So we have
+    \begin{align*}
+      b &= dp \tag{$d|b$} \\
+      d &= bq \tag{$b|d$} \\
+      b &= bpq \tag{substitution} \\
+      1 &= pq \tag{divide both sides by $b \ne 0$}
+    \end{align*}
+    Since $p$ and $q$ are positive and $d = bq$ and $b = dp$, $p$ and $q$ are positive.
+    The only positive integers whose product is $1$ are $p = 1$ and $q = 1$.
+    So $b = d$.
+
+    % Because $p$ and $q$ are integers and because $a$ and $d$ are positive integers, we have $p = 1$ and $q = 1$.
+    % And thus $b = d$.
+
+    Since $a = d$ and $b = d$, we have $a = b$.
+
+    % Consider this:  You can avoid the $jk = 1$ argument entirely.
+    % Since $d \mid a$ with $a, d > 0$, $d \le a$.
+    % Since $a \mid d$ with $a, d > 0$, $a \le d$.
+    % So $a = d$, and the same reasoning gives $b = d$.
+  \end{proof}
+\end{solution}
+
+\end{problems}
+\end{document}
+
