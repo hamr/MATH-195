@@ -1,0 +1,966 @@
+\input{../include/preamble.tex}
+
+
+\hwsetup{8}{8.5}{October 20, 2026}
+
+% \usepackage{tikz}
+% \usetikzlibrary{arrows.meta}
+\tikzset{
+  vertex/.style={circle, draw, minimum size=7mm, inner sep=0pt},
+  digraph/.style={->, >=Stealth, thick, shorten >=1pt},
+  hasse/.style={thick},
+}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+Each of the following is a relation on \(\{0, 1, 2, 3\}\).
+Draw directed graphs for each relation, and indicate which relations are antisymmetric.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  \( R_1 = \{(0, 0), (0, 2), (1, 0), (1, 3), (2, 2), (3, 0), (3, 1)\} \)
+
+  \begin{solution}
+    The relation is not antisymmetric.
+
+    \begin{tikzpicture}[digraph]
+      \node[vertex] (0) at (0,2) {0};
+      \node[vertex] (1) at (2,2) {1};
+      \node[vertex] (2) at (2,0) {2};
+      \node[vertex] (3) at (0,0) {3};
+
+      \path (0) edge[loop above] (0)
+      (2) edge[loop below] (2)
+      (0) edge (2)
+      (1) edge (0)
+      (3) edge (0)
+      (1) edge[bend left=15] (3)
+      (3) edge[bend left=15] (1);
+    \end{tikzpicture}
+
+    Let \( A = \{0, 1, 2, 3\} \).
+    Antisymmetric requires that for all \(x\) and \(y\) in \(A\),
+    if \( x \mathrel{R_1} y \) and \( y \mathrel{R_1} x \), then \( x = y \).
+
+    Let \( x = 1 \) and \( y = 3 \).
+    Then \( R_1 \) has
+    \( 1 \mathrel{R_1} 3 \) because \( (1, 3) \in R_1 \)
+    and \( 3 \mathrel{R_1} 1 \) because \( (3, 1) \in R_1 \), which makes the hypothesis true.
+    But \( 1 \ne 3 \), which makes the conclusion false.
+  \end{solution}
+
+\item
+  \( R_2 = \{(0, 1), (0, 2), (1, 1), (1, 2), (1, 3), (2, 2), (3, 2)\} \)
+
+  \begin{solution}
+    The relation is antisymmetric.
+
+    \begin{tikzpicture}[digraph]
+      \node[vertex] (0) at (0,2) {0};
+      \node[vertex] (1) at (2,2) {1};
+      \node[vertex] (2) at (2,0) {2};
+      \node[vertex] (3) at (0,0) {3};
+
+      \path (1) edge[loop above] (1)
+      (2) edge[loop below] (2)
+      (0) edge (1)
+      (0) edge (2)
+      (1) edge (2)
+      (1) edge (3)
+      (3) edge (2);
+    \end{tikzpicture}
+
+    Let \( A = \{0, 1, 2, 3\} \).
+    Antisymmetric requires that for all \(x\) and \(y\) in \(A\),
+    if \( x \mathrel{R_2} y \) and \( y \mathrel{R_2} x \), then \( x = y \).
+
+    The pairs in \(R_2\) that make the hypothesis true are \( (1, 1), (2, 2) \), where \( x = y \).
+  \end{solution}
+
+\item
+  \( R_3 = \{(0, 0), (0, 3), (1, 0), (1, 3), (2, 2), (3, 3), (3, 2)\} \)
+
+  \begin{solution}
+    The relation is antisymmetric.
+
+    \begin{tikzpicture}[digraph]
+      \node[vertex] (0) at (0,2) {0};
+      \node[vertex] (1) at (2,2) {1};
+      \node[vertex] (2) at (2,0) {2};
+      \node[vertex] (3) at (0,0) {3};
+
+      \path (0) edge[loop above] (0)
+      (2) edge[loop below] (2)
+      (3) edge[loop below] (3)
+      (0) edge (3)
+      (1) edge (0)
+      (1) edge (3)
+      (3) edge (2);
+    \end{tikzpicture}
+
+    Let \( A = \{0, 1, 2, 3\} \).
+    Antisymmetric requires that for all \(x\) and \(y\) in \(A\),
+    if \( x \mathrel{R_3} y \) and \( y \mathrel{R_3} x \), then \( x = y \).
+
+    The pairs in \(R_3\) that make the hypothesis true are \( (0, 0), (2, 2), (3, 3) \), where \( x = y \).
+\end{solution}
+
+\item
+  \( R_4 = \{(0, 0), (1, 0), (1, 2), (1, 3), (2, 0), (2, 1), (3, 2), (3, 0)\} \)
+
+  \begin{solution}
+    The relation is not antisymmetric.
+
+    \begin{tikzpicture}[digraph]
+      \node[vertex] (0) at (0,2) {0};
+      \node[vertex] (1) at (2,2) {1};
+      \node[vertex] (2) at (2,0) {2};
+      \node[vertex] (3) at (0,0) {3};
+
+      \path (0) edge[loop above] (0)
+      (1) edge (0)
+      (1) edge (3)
+      (2) edge (0)
+      (3) edge (2)
+      (3) edge (0)
+      (1) edge[bend left=15] (2)
+      (2) edge[bend left=15] (1);
+    \end{tikzpicture}
+
+    Let \( A = \{0, 1, 2, 3\} \).
+    Antisymmetric requires that for all \(x\) and \(y\) in \(A\),
+    if \( x \mathrel{R_4} y \) and \( y \mathrel{R_4} x \), then \( x = y \).
+
+    Let \( x = 1, y = 2 \).
+    Then \( R_4 \) has
+    \( 1 \mathrel{R_4} 2 \) because \( (1, 2) \in R_4 \)
+    and \( 2 \mathrel{R_4} 1 \) because \( (2, 1) \in R_4 \), which makes the hypothesis true.
+    But \( 1 \ne 2 \), which makes the conclusion false.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{4}
+Let $R$ be the “less than” relation on $\R$, the set of all real numbers:
+For every \( x, y \in \R, x \mathrel{R} y \iff x < y \).
+Is $R$ antisymmetric? Prove or give a counterexample.
+
+The definition of antisymmetric is:
+for all \( x, y \in \R \),
+if \( x \mathrel{R} y \) and \( y \mathrel{R} x \), then \( x = y \).
+
+\begin{solution}
+  The relation \(R\) is vacuously antisymmetric.
+
+  \begin{proof}
+    Suppose that \(x\) and \(y\) are any real numbers
+    such that \( x \mathrel{R} y \) and \( y \mathrel{R} x \).
+
+    By the Trichotomy law, \(x\) and \(y\) are in exactly one of three relations: \(<\), \(>\), or \(=\).
+    We have \( x < y \) and \( y < x \), that is, \( x < y \) and \( x > y \), which is a contradiction.
+
+    Thus, no real numbers satisfy the hypothesis of antisymmetry,
+    so the conditional is always vacuously true.
+    Therefore, relation \(R\) is antisymmetric.
+  \end{proof}
+\end{solution}
+
+
+\prob{5}
+Let $\R$ be the set of all real numbers and define a relation $R$ on \(\R \times \R\) as follows:
+For every \((a, b)\) and \((c, d)\) in \(\R \times \R, (a, b) \mathrel{R} (c, d) \iff\) either \(a < c\) or both \(a = c\) and \(b \leq d\).
+Is $R$ a partial order relation?
+Prove or give a counterexample.
+
+\begin{solution}
+  Yes, \(R\) is a partial order relation:  it is reflexive, antisymmetric, and transitive.
+
+  \begin{proof}
+    \begin{description}
+    \item[Reflexive]
+      Suppose that \( (a, b) \in \R \times \R \).
+      Then we have
+      \[
+        (a, b) \mathrel{R} (a, b) \iff a < a \lor \left( a = a \land b \leq b \right)
+      \]
+      The second condition \( a = a \land b \leq b \) is always true because \(b = b\).
+      Thus \( (a, b) \mathrel{R} (a, b) \), so \(R\) is reflexive.
+
+    \item[Antisymmetric]
+      Suppose that \( (a, b), (c, d) \in \R \times \R \)
+      and \( (a, b) \mathrel{R} (c, d) \) and \( (c, d) \mathrel{R} (a, b) \).
+      [Show that \( (a, b) = (c, d) \).]
+
+      For \( (a, b) \mathrel{R} (c, d) \), we have
+      \[
+        a < c \lor \left( a = c \land b \leq d \right).
+      \]
+      Isolate \( a \le c \) as follows.
+      % \begin{align*}
+      %   \left( a < c \lor a = c \right) &\land \left( a < c \lor b \leq d \right) \\
+      %   \left( a < c \lor a = c \right) & \\
+      %   a \le c &
+      % \end{align*}
+      \begin{align*}
+        & a < c \lor \left( a = c \land b \leq d \right) \\
+        \equiv\   & \left( a < c \lor a = c \right) \land \left( a < c \lor b \leq d \right)
+            && \text{by distribution} \\
+        \implies\ & a < c \lor a = c
+            && \text{by specialization} \\
+        \equiv\   & a \le c
+            && \text{by definition of } \le
+      \end{align*}
+
+      For \( (c, d) \mathrel{R} (a, b) \), we have
+      \[
+        c < a \lor \left( c = a \land d \leq b \right).
+      \]
+      Isolate \( c \le a \) as follows
+      % \begin{align*}
+      %   \left( c < a \lor c = a \right) &\land \left( c < a \lor d \leq b \right) \\
+      %   \left( c < a \lor c = a \right) & \\
+      %   c \le a &
+      % \end{align*}
+      \begin{align*}
+        & c < a \lor \left( c = a \land d \leq b \right) \\
+        \equiv\   & \left( c < a \lor c = a \right) \land \left( c < a \lor d \leq b \right)
+            && \text{by distribution} \\
+        \implies\ & c < a \lor c = a
+            && \text{by specialization} \\
+        \equiv\   & c \le a
+            && \text{by definition of } \le
+      \end{align*}
+      Since \( a \le c \) and \( c \le a \), \( a = c \).
+
+      As for \(b\) and \(d\),
+      since \( a = c \),
+      \( (a, b) \mathrel{R} (c, d) \) reduces to
+      \begin{align*}
+        a < c &\lor \left( a = c \land b \leq d \right) \\
+        \mathbf{F} &\lor \left( \mathbf{T} \land b \le d \right) \\
+        & b \le d
+      \end{align*}
+      % \begin{align*}
+      %   & a < c \lor \left( a = c \land b \leq d \right) \\
+      %   \equiv\   & \mathbf{F} \lor \left( \mathbf{T} \land b \le d \right) \\
+      %   \implies\ & \mathbf{T} \land b \le d
+      %       && \text{by elimination} \\
+      %   \implies\ & b \le d
+      %       && \text{by specialization}
+      % \end{align*}
+      by elimination and specialization since \( a < c \) is false and \( a = c \) is true.
+
+      And since \( a = c \),
+      \( (c, d) \mathrel{R} (a, b) \) reduces to
+      \begin{align*}
+        c < a &\lor \left( c = a \land d \leq b \right) \\
+        \mathbf{F} &\lor \left( \mathbf{T} \land d \le b \right) \\
+        & d \le b
+      \end{align*}
+      by elimination and specialization since \( c < a \) is false and \( c = a \) is true.
+      Thus \( b \le d \) and \( d \le b \), so \( b = d \).
+
+      So the conclusion \( (a, b) = (c, d) \) is true,
+      and therefore \(R\) is antisymmetric.
+
+    \item[Transitive]
+      Suppose that \( (a, b), (c, d), (e, f) \in \R \times \R \)
+      and that \( (a, b) \mathrel{R} (c, d) \) and \( (c, d) \mathrel{R} (e, f) \).
+      [Show that \( (a, b) \mathrel{R} (e, f) \).]
+
+      From \( (a, b) \mathrel{R} (c, d) \), we have
+      \[
+        a < c \lor \left( a = c \land b \leq d \right)
+      \]
+      and from \( (c, d) \mathrel{R} (e, f) \), we have
+      \[
+        c < e \lor \left( c = e \land d \leq f \right).
+      \]
+
+      The two statements are composed of two conditions in an or statement,
+      so there are four cases to consider:
+      \begin{description}
+      \item[Case] \( a < c \) and \( c < e \):
+
+        Since \( a < c \) and \( c < e \), we have \( a < e \) by transitivity,
+        which satisfies the first condition
+        \[
+          a < e \lor \left( a = e \land b \leq f \right),
+        \]
+        so \( (a, b) \mathrel{R} (e, f) \) in this case.
+
+      \item[Case] \( a < c \) and \( c = e \) with \( d \le f \):
+
+        Since \( a < c \) and \( c = e \), we have \( a < e \) by substitution,
+        which satisfies the first condition in
+        \[
+          a < e \lor \left( a = e \land b \leq f \right),
+        \]
+        so \( (a, b) \mathrel{R} (e, f) \) in this case.
+
+      \item[Case] \( a = c \) with \( b \le d \) and \( c < e \):
+
+        Since \( a = c \) and \( c < e \), we have \( a < e \) by substitution,
+        which satisfies the first condition in
+        \[
+          a < e \lor \left( a = e \land b \leq f \right),
+        \]
+        so \( (a, b) \mathrel{R} (e, f) \) in this case.
+
+      \item[Case] \( a = c \) with \( b \le d \) and \( c = e \) with \( d \le f \):
+
+        We are given that \( b \le d \) and \( d \le f \) in this case, so by transitivity we get \( b \le f \).
+        Also, since \( a = c \) and \( c = e \), \( a = e \) by substitution.
+        These satisfy the second condition in
+        \[
+          a < e \lor \left( a = e \land b \leq f \right),
+        \]
+        so \( (a, b) \mathrel{R} (e, f) \) in this case.
+      \end{description}
+
+      In each case, the conclusion \( (a, b) \mathrel{R} (e, f) \) is true, so \(R\) is transitive.
+    \end{description}
+    \(R\) is reflexive, antisymmetric, and transitive, and therefore a partial order relation.
+  \end{proof}
+\end{solution}
+
+
+\prob{7}
+Define a relation $R$ on $\Z$, the set of all integers as follows:
+For every \(m, n \in \Z, m \mathrel{R} n \iff\) every prime factor of $m$ is a prime factor of $n$.
+Is $R$ a partial order relation?
+Prove or give a counterexample.
+
+\begin{solution}
+  No, relation \(R\) is not a partial order relation because it is not antisymmetric.
+
+  \begin{proof}
+    Antisymmetry requires that for all \( a, b \in \Z \), if \( a \mathrel{R} b \) and \( b \mathrel{R} a \), then \( a = b \).
+
+    Let \( m = 2 \) and \( n = 4 \), both integers.
+    Then the only prime factor of each is 2.
+    So \( m \mathrel{R} n \) and \( n \mathrel{R} m \) are true, since every prime factor of \(m\) is a prime factor of \( n \) and vice versa.
+
+    Thus the hypothesis of antisymmetry is true, but the conclusion is false because \( 2 \ne 4 \).
+
+    Therefore, the relation \(R\) is not antisymmetric
+    and so is not a partial order relation since a partial order relation is antisymmetric.
+  \end{proof}
+\end{solution}
+
+
+\prob{11}
+Let \(A = \{a, b\}\), and suppose \(A\) has the partial order relation \(R = \{(a, a),(a, b), (b, b)\}\).
+Let \(S\) be the set of all strings in \(a\)’s and \(b\)’s and let \( \preceq \) be the corresponding lexicographic order on \(S\).
+Indicate which of the following statements are true,
+and for each true statement cite as a reason part (1), (2), or (3) of the definition of lexicographic order given in Theorem 8.5.1.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item \(aab \preceq aaba\)
+
+  \begin{solution}
+    True by property (1) of \( \preceq \) from Theorem 8.5.1.
+  \end{solution}
+
+\item \(bbab \preceq bba\)
+
+  \begin{solution}
+    False because it does not match the properties in Theorem 8.5.1.
+  \end{solution}
+
+\item \(\lambda \preceq aba\)
+
+  \begin{solution}
+    True by property (3) of \( \preceq \) from Theorem 8.5.1.
+  \end{solution}
+
+\item \(aba \preceq abb\)
+  \begin{solution}
+    True by property (2) of \( \preceq \) from Theorem 8.5.1.
+  \end{solution}
+
+\item \(bbab \preceq bbaa\)
+  \begin{solution}
+    False because it does not match the properties in Theorem 8.5.1.
+    It does not match property (2) because \( (b, a) \) is not in relation \( R \).
+  \end{solution}
+
+\item \(ababa \preceq ababaa\)
+  \begin{solution}
+    True by property (1) of \( \preceq \) from Theorem 8.5.1.
+  \end{solution}
+
+\item \(bbaba \preceq bbabb\)
+  \begin{solution}
+    True by property (2) of \( \preceq \) from Theorem 8.5.1.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{13}
+Let \(A = \{a, b\}\). Describe all partial order relations on \(A\).
+
+\begin{solution}
+  \begin{itemize}
+  \item \( R_1 = \{ (a, a), (b, b) \} \)
+  \item \( R_2 = \{ (a, a), (b, b), (a, b) \} \)
+  \item \( R_3 = \{ (a, a), (b, b), (b, a) \} \)
+  \end{itemize}
+
+  Note that \( R_1 \) is the equality relation, \( R_2 \) is the total order with \( a \preceq b \), and \( R_3 \) is the total order with \( b \preceq a \).
+\end{solution}
+
+
+\prob{15}
+Suppose a relation $R$ on a set $A$ is reflexive, symmetric, transitive, and antisymmetric.
+What can you conclude about $R$? Prove your answer.
+
+{\it Hint:} $R$ is the identity relation on $A$:
+\(x \mathrel{R} x\) for each \(x \in A\), and \(x \not\mathrel{R} y\) if \(x \neq y\).
+
+\begin{solution}
+  The relation \( R \) is the identity relation on $A$:
+  \(x \mathrel{R} x\) for each \(x \in A\), and \(x \not\mathrel{R} y\) if \(x \neq y\).
+
+  \begin{proof}
+    Suppose a relation $R$ on a set $A$ is reflexive, symmetric, transitive, and antisymmetric.
+
+    First, suppose that \( x \) is in \( A \).
+    Since \( R \) is reflexive, \( x \mathrel{R} x \).
+
+    Second, suppose \( x, y \in A \) and \( x \mathrel{R} y \).
+    [Show that \(x = y\).]
+
+    Since \( R \) is symmetric and \( x \mathrel{R} y \), we have \( y \mathrel{R} x \).
+
+    And since \( R \) is antisymmetric and \( x \mathrel{R} y \) and \( y \mathrel{R} x \),
+    \( x = y \).
+    Equivalently, if \( x \ne y \), then\( x \not\mathrel{R} y \).
+  \end{proof}
+\end{solution}
+
+
+\prob{16}
+Consider the ``divides'' relation on each of the following sets A.
+Draw the Hasse diagram for each relation.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item \(A = \{1, 2, 4, 5, 10, 15, 20\}\)
+
+  \begin{solution}
+    \begin{tikzpicture}[hasse]
+      \node[vertex] (1)  at (1,0)    {1};
+      \node[vertex] (2)  at (0,1.5)  {2};
+      \node[vertex] (5)  at (2,1.5)  {5};
+      \node[vertex] (4)  at (-1,3)   {4};
+      \node[vertex] (10) at (1,3)    {10};
+      \node[vertex] (15) at (3,3)    {15};
+      \node[vertex] (20) at (0,4.5)  {20};
+
+      \draw (1) -- (2)  (1) -- (5)
+      (2) -- (4)  (2) -- (10)
+      (5) -- (10) (5) -- (15)
+      (4) -- (20) (10) -- (20);
+    \end{tikzpicture}
+  \end{solution}
+
+\item \(A = \{2, 3, 4, 6, 8, 9, 12, 18\}\)
+
+  \begin{solution}
+    \begin{tikzpicture}[hasse]
+      \node[vertex] (2)  at (0,0)    {2};
+      \node[vertex] (3)  at (2,0)    {3};
+      \node[vertex] (4)  at (-1,1.5) {4};
+      \node[vertex] (6)  at (1,1.5)  {6};
+      \node[vertex] (9)  at (3,1.5)  {9};
+      \node[vertex] (8)  at (-2,3)   {8};
+      \node[vertex] (12) at (0,3)    {12};
+      \node[vertex] (18) at (2,3)    {18};
+
+      \draw (2) -- (4)  (2) -- (6)
+      (3) -- (6)  (3) -- (9)
+      (4) -- (8)  (4) -- (12)
+      (6) -- (12) (6) -- (18)
+      (9) -- (18);
+    \end{tikzpicture}
+  \end{solution}
+
+\end{enumerate}
+
+
+
+\prob{22}
+In 22--29, find all greatest, least, maximal, and minimal elements for the relations in each of the
+referenced exercises.
+
+Exercise 16(a)
+
+\begin{solution}
+  Maximal: 15 and 20, because no element of \( A \) other than 15 is a multiple of 15
+  and no element of \( A \) other than 20 is a multiple of 20.
+  Every other element is below 15 and 20.
+
+  Greatest: none, because a greatest element would have to be a multiple of 15 and 20 and there is no such element in \( A \).
+
+  Least: 1, because \( 1 \mid x \) for all \( x \) in \( A \).
+
+  Minimal: 1, because the only positive divisor of 1 is 1 and nothing lies below it.
+\end{solution}
+
+
+\prob{23}
+Exercise 16(b)
+
+\begin{solution}
+  Maximal: 8, 12, and 18, because no element of \( A \) is a multiple of 8, 12, and 18 other than 8, 12, and 18, respectively.
+  Every other element either divides 8, 12, and 18 or is not comparable.
+
+  Greatest: none, because a greatest element would have to be a multiple of 8, 12, and 18
+  and there is no such element in \( A \).
+
+  % A greatest element must be maximal and comparable to every element of \(A\).
+  % The only candidates are 8, 12, and 18.
+  % But 8 and 12 are not comparable (\(8 \nmid 12\) and \(12 \nmid 8\)),
+  % and 18 is not comparable to 8 (\(8 \nmid 18\) and \(18 \nmid 8\)).
+  % So none of 8, 12, or 18 is
+  % comparable to every element of \(A\).
+  % \(A\) has no greatest element.
+
+  Minimal: 2 and 3, because no element of \( A \) divides 2 and 3 other than 2 and 3, respectively.
+
+  Least: none, the least element would have to divide 2 and 3, but there is no such element in \( A \).
+\end{solution}
+
+
+\prob{31}
+Let \(A = \{a, b, c, d\}\),
+and let \(R\) be the relation \[
+  R = \{(a, a), (b, b), (c, c), (d, d), (c, a), (a, d) (c, d), (b, c), (b, d), (b, a)\}.
+\]
+Is \(R\) a total order on \(A\)? Justify your answer.
+
+\begin{solution}
+  Yes, \(R\) is a total order on \(A\).
+
+  \( R \) is a total order relation on \( A \)
+  if \( R \) is a partial order relation on \( A \)
+  and for any two elements \( x \) and \( y \) in \( A \),
+  either \( x \mathrel{R} y \) or \( y \mathrel{R} x \).
+
+  First, \( R \) is reflexive, antisymmetric, and transitive.
+
+  Reflexive requires that
+  for every \(x\) in \(A\),
+  \((x, x) \in R \).
+  We have: \( (a, a), (b, b), (c, c), (d, d) \).
+  So \( R \) is reflexive.
+
+  Antisymmetric requires that
+  for every \( x,  y \) in \( A \), if \( (x, y) \in R \) and \( (y, x) \in R \), then \( x = y \).
+  The only elements \( x, y \) in \( R \) that satisfies the hypothesis are the \( (x, x) \) pairs, so \( R \) is antisymmetric.
+  % The pairs with \( x \ne y \) are (c, a), (a, d), (c, d), (b, c), (b, d), and (b, a).
+  % None of their reverses, (a, c), (d, a), (d, c), (c, b), (d, b), (a, b), is in R.
+
+  Transitive requires that
+  for every \( x, y, z \) in \( A \),
+  if \( (x, y) \in R \) and \( (y, z) \in R \),
+  then \( (x, z) \in R \).
+  We have the following chains:
+  \begin{itemize}
+  \item \( (c, a), (a, d), (c, d) \)
+  \item \( (b, c), (c, a), (b, a) \)
+  \item \( (b, c), (c, d), (b, d) \)
+  \item \( (b, a), (a, d), (b, d) \)
+  \end{itemize}
+  So \( R \) is transitive.
+
+  Second, for any two elements \( x \) and \( y \) in \( A \),
+  either \( x \mathrel{R} y \) or \( y \mathrel{R} x \):
+
+  \begin{tabular}{ll|l}
+    \(x\) & \(y\) & \( \in R \) \\ \hline
+    a & a & \( (a, a) \) \\
+    a & b & \( (b, a) \) \\
+    a & c & \( (c, a) \) \\
+    a & d & \( (a, d) \) \\
+    b & a & \( (b, a) \) \\
+    b & b & \( (b, b) \) \\
+    b & c & \( (b, c) \) \\
+    b & d & \( (b, d) \) \\
+    c & a & \( (c, a) \) \\
+    c & b & \( (b, c) \) \\
+    c & c & \( (c, c) \) \\
+    c & d & \( (c, d) \) \\
+    d & a & \( (a, d) \) \\
+    d & b & \( (b, d) \) \\
+    d & c & \( (c, d) \) \\
+    d & d & \( (d, d) \) \\
+  \end{tabular}
+
+  Thus \(R\) is a total order on \(A\).
+\end{solution}
+
+
+\prob{39}
+Suppose that $A$ is a totally ordered set.
+Use mathematical induction to prove that for any integer \(n \geq 1\),
+every subset of $A$ with $n$ elements has both a least element and a greatest element.
+
+\begin{solution}
+  Prove by induction.
+
+  \begin{proof}
+    Let \( P(n) \) be the statement,
+    ``every subset of \( A \) with \( n \) elements has both a least element and a greatest element.''
+
+    % Note that each subset of \(A\) is ordered by the same relation \(\preceq\) as \(A\).
+
+    Basis step.
+
+    Consider \( P(1) \):
+    ``every subset of \( A \) with 1 element has both a least element and a greatest element.''
+
+    Suppose that \( S \) is a subset of \( A \) with one element.
+    Then \( S = \{ x \} \) for some \( x \in A \).
+    [Show that \( S \) has a least and greatest element.]
+
+    By definition of least element,
+    \( x \) is the least element of \( S \)
+    if, and only if,
+    for each \( y \) in \( S \), \( x \preceq y \).
+
+    By definition of greatest element,
+    \( x \) is the greatest element of \( S \)
+    if, and only if,
+    for each \( y \) in \( S \), \( y \preceq x \).
+
+    Since \( x \in A \) and \( A \) is a totally ordered set,
+    \( A \) is partially ordered and therefore reflexive.
+    So the relation \( \preceq \) is reflexive on \( A \) and \( x \preceq x \).
+
+    Because \( x \) is the only element of \( S \),
+    the only possible value for \( y \) is \( x \),
+    so we have \( x \preceq x \) in both definitions.
+
+    Therefore, \( x \) is both the least and greatest element of \( S \) and \( P(1) \) is true.
+
+
+    Inductive step.
+
+    Suppose that \( k \) is any integer such that \( k \ge 1 \) and that \( P(k) \) is true:
+    ``every subset of \( A \) with \( k \) elements has both a least element and a greatest element.''
+    This is the inductive hypothesis.
+    [Show that \( P(k + 1) \) is true:
+    every subset of \( A \) with \( k + 1 \) elements has both a least element and a greatest element.]
+
+    Let \( S \) be any subset of \( A \) that has \( k + 1 \) elements.
+    \( S \) is not empty because \( k + 1 \ge 2 \).
+
+    Let \( a \) be any element of \( S \).
+    [Show that \( S \) has a least element and a greatest element.]
+
+    Removing \( a \) from \( S \) results in a subset of \( A \):  \( S - \{a\} \).
+    \( S - \{a\} \) has \( k \) elements because \( k + 1 - 1 = k \) and is not empty because \( k \ge 1 \).
+    By the inductive hypothesis,
+    \( S - \{a\} \) has a least element \( m \) and a greatest element \( M \).
+
+    Since \( a \in A \) and \( A \) is a totally ordered set,
+    \( \preceq \) is a partial order where
+    any two elements of \( A \) are comparable, including \( m \) and \( M \).
+    So either \( a \preceq m \) or \( m \preceq a \); and also, either \( a \preceq M \) or \( M \preceq a \).
+
+    Least element of \( S \) cases:
+    \begin{description}
+    \item[Case 1]
+      Consider the case where \( a \preceq m \)
+      and show that \( a \preceq y \) for every \( y \) in \( S \).
+
+      % By definition of least,
+      % \( a \) is the least element of \( S \)
+      % if \( a \preceq y \) for each \( y \in S \).
+
+      Let \( y \in S \).
+      Then either \( y = a \) or \( y \in S - \{ a \} \).
+
+      When \( y = a \), we have \( a \preceq a \) because \( \preceq \) is reflexive.
+      When \( y \in S - \{ a \} \), we have \( a \preceq m \) from the case assumption
+      and \( m \preceq y \) from the inductive hypothesis.
+      Because \( \preceq \) is transitive, we get \( a \preceq y \).
+
+      Thus \( a \) is the least element of \( S \) when \( a \preceq m \).
+
+    \item[Case 2]
+      Consider the case where \( m \preceq a \)
+      and show that \( m \preceq y \) for every \( y \) in \( S \).
+
+      Let \( y \in S \).
+      Then either \( y = a \) or \( y \in S - \{ a \} \).
+
+      When \( y = a \), we have \( m \preceq y \) from the case assumption.
+      When \( y \in S - \{ a \} \), we have \( m \preceq y \) from the inductive hypothesis.
+
+      Thus \( m \) is the least element of \( S \) when \( m \preceq a \).
+    \end{description}
+    \( S \) has a least element when either \( a \preceq m \) or \( m \preceq a \).
+
+    Greatest element of \( S \) cases:
+    \begin{description}
+    \item[Case 3]
+      Consider the case where \( M \preceq a \)
+      and show that \( y \preceq a \) for every \( y \) in \( S \).
+
+      Let \( y \in S \).
+      Then either \( y = a \) or \( y \in S - \{ a \} \).
+
+      When \( y = a \), we have \( a \preceq a \) because \( \preceq \) is reflexive.
+      When \( y \in S - \{ a \} \),
+      we have \( y \preceq M \) from the inductive hypothesis
+      and \( M \preceq a \) from the case assumption.
+      Thus we have \( y \preceq a \) because \( \preceq \) is transitive.
+
+      Thus \( a \) is the greatest element of \( S \) when \( M \preceq a \).
+
+    \item[Case 4]
+      Consider the case where \( a \preceq M \)
+      and show that \( y \preceq M \) for every \( y \) in \( S \).
+
+      Let \( y \in S \).
+      Then either \( y = a \) or \( y \in S - \{ a \} \).
+
+      When \( y = a \), we have \( y \preceq M \) from the case assumption.
+      When \( y \in S - \{ a \} \), we have \( y \preceq M \) from the inductive hypothesis.
+
+      Thus \( M \) is the greatest element of \( S \) when \( a \preceq M \).
+    \end{description}
+    \( S \) has a greatest element when either \( m \preceq a \) or \( a \preceq m \).
+
+    \( S \) has both a least and greatest element, so \( P(k + 1) \) is true.
+\end{proof}
+\end{solution}
+
+
+\prob{40}
+Prove that a nonempty, finite, partially ordered set has
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item at least one minimal element,
+\item at least one maximal element.
+\end{enumerate}
+
+Prove that a nonempty, finite, partially ordered set has at least one minimal element.
+\begin{solution}
+  \begin{proof}
+    Suppose that \( A \) is a nonempty, finite, partially ordered set with relation \( \preceq \).
+    [Prove that \( A \) has a minimal element by induction.]
+
+    Let \( P(n) \) be the statement,
+    ``every subset of \( A \) with \( n \) elements has a minimal element''
+    where \( n \ge 1 \).
+
+    % By the definition of minimal,
+    % \( x \) is the minimal element of \( A \)
+    % if, and only if,
+    % for each \( y \) in \( A \),
+    % either \( x \preceq y \) or \( x \) is not comparable to \( y \).
+
+    \textbf{Basis step.}
+
+    Consider \( P(1) \):
+    ``every subset of \( A \) with 1 element has a minimal element''
+
+    Suppose that \( S \) is a subset of \( A \) with one element.
+    Then \( S = \{ x \} \) for some \( x \in A \).
+    [Show that \( S \) has a minimal element.]
+
+    Because \( x \in A \) and \( A \) is a partially ordered set,
+    \( x \preceq x \) because \( \preceq \) is reflexive.
+
+    By the definition of minimal,
+    \( x \) is the minimal element of \( S \)
+    if, and only if,
+    for each \( y \) in \( S \),
+    either \( x \preceq y \) or \( x \) is not comparable to \( y \).
+
+    Let \( y \in S \).
+    Then \( x \) is the only possible value for \( y \).
+    Since \( x \) is comparable to itself,
+    \( x \) is the minimal element in \( S \).
+
+    \textbf{Inductive step.}
+
+    Suppose that \( k \) is any integer \( k \ge 1 \) and \( P(k) \) is true:
+    ``every subset of \( A \) with \( k \) elements has a minimal element''
+    This is the inductive hypothesis.
+    [Show that \( P(k + 1) \) is true:
+    ``every subset of \( A \) with \( k + 1 \) elements has a minimal element.'']
+
+    Let \( S \) be any subset of \( A \) that has \( k + 1 \) elements.
+    \( S \) is not empty because \( k + 1 \ge 2 \), so let \( a \) be any element of \( S \).
+
+    Removing \( a \) from \( S \) results in \( S - \{ a \} \),
+    which is a subset of \( A \).
+    Subset \( S - \{ a \} \) has \( k \) elements because \( k + 1 - 1 = k \) and is not empty because \( k \ge 1 \).
+    By the inductive hypothesis,
+    \( S - \{ a \} \) has a minimal element.
+
+    Let \( m \) be the minimal element of \( S - \{ a \} \).
+    Since \( a, m \in A \) and by definition of comparable,
+    there are three cases to consider:
+    \begin{enumerate*}[label=(\arabic*)]
+    \item \( a \preceq m \),
+    \item \( m \preceq a \), and
+    \item \( a \) and \( m \) are not comparable.
+    \end{enumerate*}
+
+    \begin{description}
+    \item[Case 1: \( a \preceq m \).]
+      [Show that \( a \) is a minimal element of \( S \)
+      by demonstrating that \( a \preceq y \) or \( a \) and \( y \) are not comparable
+      for every \( y \) in \( S \).]
+
+      Let \( y \in S \) and consider the following subcases:
+      \begin{itemize}
+      \item \( y = a \).
+        Then \( a \preceq y \) because \( \preceq \) is reflexive.
+
+        This satisfies the first condition of the definition.
+
+      \item \( y \in S - \{ a \} \) and \( a \preceq y \)
+
+        \( a \preceq y \) satisfies the first condition of the definition.
+
+      \item \( y \in S - \{ a \} \) and \( y \preceq a \)
+
+        We have \( a \preceq m \) from the case assumption.
+        And since \( y \preceq a \), we have \( y \preceq m \) by transitivity.
+
+        Since \( m \) is a minimal element of \( S - \{ a \} \),
+        either \( m \preceq y \) or \( y \) and \( m \) are not comparable.
+        But \( y \preceq m \), so \( y \) and \( m \) are comparable and therefore \( m \preceq y \).
+        Since both \( y \preceq m \) and \( m \preceq y \),
+        \( y = m \) because \( \preceq \) is antisymmetric.
+
+        Substituting \( y = m \) in \( y \preceq a \) gives \( m \preceq a \).
+        Together with \( a \preceq m \) from the case assumption,
+        we get \( a = m \) because \( \preceq \) is antisymmetric.
+
+        But we know that \( m \in S - \{ a \} \).
+        This is a contradiction,
+        so the supposition that \( y \preceq a \) is false
+        and this subcase cannot occur.
+
+      \item \( y \in S - \{ a \} \) and \( y \) and \( a \) are not comparable
+
+        This satisfies the second condition of the definition.
+      \end{itemize}
+
+      Thus \( a \) is a minimal element of \( S \) in every subcase.
+
+    \item[Case 2: \( m \preceq a \).]
+      [Show that \( m \) is a minimal element of \( S \)
+      by demonstrating that \( m \preceq y \) or \( m \) and \( y \) are not comparable
+      for every \( y \) in \( S \).]
+
+      Let \( y \in S \) and consider the following subcases:
+      \begin{itemize}
+      \item \( y = a \)
+
+        Since \( y = a \) and \( m \preceq a \), \( m \preceq y \),
+        which satisfies the first condition of the definition.
+
+      \item \( y \in S - \{ a \} \) and \( m \preceq y \)
+
+        \( m \preceq y \) satisfies the first condition of the definition.
+
+      \item \( y \in S - \{ a \} \) and \( y \preceq m \)
+
+        Since \( m \) is a minimal element of \( S - \{ a \} \),
+        either \( m \preceq y \) or \( m \) and \( y \) are not comparable.
+        But \( y \preceq m \) indicates that \( m \) and \( y \) are comparable,
+        so \( m \preceq y \) must be true.
+
+        (And since both \( m \preceq y \) and \( y \preceq m \),
+        \( m = y \) because \( \preceq \) is antisymmetric.)
+
+        This meets the first condition of the definition.
+
+      \item \( y \in S - \{ a \} \) and \( m \) and \( y \) are not comparable.
+
+        This satisfies the second condition of the definition.
+      \end{itemize}
+
+      Thus \( m \) is a minimal element of \( S \) in this case.
+
+    \item[Case 3: \( a \) and \( m \) are not related.]
+      [Show that \( m \) is a minimal element of \( S \)
+      by demonstrating that \( m \preceq y \)
+      or that \( m \) and \( y \) are not comparable
+      for every \( y \) in \( S \).]
+
+      Let \( y \in S \) and consider the following subcases:
+      \begin{itemize}
+      \item \( y = a \)
+
+        Since \( y = a \) and \( a \) and \( m \) are not comparable,
+        \( y \) and \( m \) are not related.
+        This satisfies the second condition of the definition.
+
+      \item \( y \in S - \{ a \} \) and \( m \preceq y \)
+
+        Identical to Case 2, since it did not use the case assumption.
+
+      \item \( y \in S - \{ a \} \) and \( y \preceq m \)
+
+        Identical to Case 2, since it did not use the case assumption.
+
+      \item \( y \in S - \{ a \} \) and \( m \) and \( y \) are not comparable.
+
+        Identical to Case 2, since it did not use the case assumption.
+      \end{itemize}
+
+      Thus \( m \) is a minimal element of \( S \) in this case.
+
+    \end{description}
+
+    Every case on \( S \) has a minimal element, so \( P(k + 1) \)  is true.
+
+    Since \( A \) is finite and nonempty,
+    it has \( n \) elements for some integer \( n \ge 1 \),
+    and  \( A \) is a subset of itself,
+    so \( P(n) \) gives \( A \) a minimal element.
+  \end{proof}
+
+  That was way too exhausting for me to face the ``at least one maximal element'' proof!
+\end{solution}
+
+\prob{45}
+Use the algorithm given in the text
+to find a topological sorting for the relation of exercise 16(b)
+that is different from the “less than or equal to” relation \(\leq\).
+
+\begin{solution}
+  Exercise 16b has \(A = \{2, 3, 4, 6, 8, 9, 12, 18\}\)
+
+  \begin{tikzpicture}[hasse]
+    \node[vertex] (2)  at (0,0)    {2};
+    \node[vertex] (3)  at (2,0)    {3};
+    \node[vertex] (4)  at (-1,1.5) {4};
+    \node[vertex] (6)  at (1,1.5)  {6};
+    \node[vertex] (9)  at (3,1.5)  {9};
+    \node[vertex] (8)  at (-2,3)   {8};
+    \node[vertex] (12) at (0,3)    {12};
+    \node[vertex] (18) at (2,3)    {18};
+
+    \draw (2) -- (4)  (2) -- (6)
+    (3) -- (6)  (3) -- (9)
+    (4) -- (8)  (4) -- (12)
+    (6) -- (12) (6) -- (18)
+    (9) -- (18);
+  \end{tikzpicture}
+
+  One alternative topological sorting is: \( 3, 2, 9, 6, 4, 18, 12, 8 \).
+\end{solution}
+\end{problems}
+\end{document}

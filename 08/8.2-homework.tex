@@ -1,0 +1,583 @@
+\input{../include/preamble.tex}
+\usepackage{cancel}
+
+\hwsetup{8}{8.2}{October 20, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+
+In 1--8, a number of relations are defined on the set \( A = \{0, 1, 2, 3\} \). For each relation:
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Draw the directed graph.
+\item Determine whether the relation is reflexive.
+\item Determine whether the relation is symmetric.
+\item Determine whether the relation is transitive.
+\end{enumerate}
+
+Give a counterexample in each case in which the relation does not satisfy one of the properties.
+
+\( R_1 = \{(0, 0), (0, 1), (0, 3), (1, 1), (1, 0), (2, 3), (3, 3)\} \)
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item
+    \begin{tikzpicture}[
+      ->,                 % draw every path (edge) with an arrowhead at its end
+      >=stealth,          % use the "stealth" style for arrowheads (sharp, filled)
+      thick,              % make lines thicker than the default
+      node distance=2cm,  % spacing used by "right of=" and "below of="
+      every node/.style={ % style applied to all nodes in this picture:
+        circle,           %   circular node shape
+        draw,             %   draw the outline of the circle
+        minimum size=7mm  %   make every circle at least 7mm across
+      }
+      ]
+      % Place the vertices in a 2x2 grid
+      \node (0) {0};
+      \node (1) [right of=0] {1};
+      \node (3) [below of=0] {3};
+      \node (2) [right of=3] {2};
+
+      % Draw the edges; each "edge" draws an arrow from the first node to the second
+      \path (0) edge [loop left]  (0)
+      (1) edge [loop right] (1)
+      (3) edge [loop left]  (3)
+      (0) edge [bend left]  (1)
+      (1) edge [bend left]  (0)
+      (0) edge              (3)
+      (2) edge              (3);
+    \end{tikzpicture}
+  \item Not reflexive:  \( (2, 2) \notin \in R_1 \).
+  \item Not symmetric:  \( (0, 3) \in R_1 \), but \( (3, 0) \notin R_1 \).
+  \item Not transitive: \( (1, 0) \in R_1 \) and \( (0, 3) \in R_1 \), but \( (1, 3) \notin R_1 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{3}
+\( R_3 = \{(2, 3), (3, 2)\} \)
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+    \item
+      % Directed graph of R_3 on A = {0, 1, 2, 3}
+      \begin{tikzpicture}[
+        ->,
+        >=stealth,
+        thick,
+        node distance=2cm,
+        every node/.style={
+          circle,
+          draw,
+          minimum size=7mm
+        }
+        ]
+        % Same layout as R_1; vertices 0 and 1 are isolated
+        \node (0) {0};
+        \node (1) [right of=0] {1};
+        \node (3) [below of=0] {3};
+        \node (2) [right of=3] {2};
+
+        % Edges: (2,3) and (3,2)
+        \path (2) edge [bend left] (3)
+        (3) edge [bend left] (2);
+      \end{tikzpicture}
+    \item Not reflexive:
+      \( (0, 0) \notin R_3 \).
+    \item Symmetric:
+      the only pairs in \( R_3 \) are \( (2, 3) \) and \( (3, 2) \).
+    The reverse of each is in \( R_3 \).
+  \item Not transitive:
+    we have \( (2, 3) \in R_3 \) and \( (3, 2) \in R_3 \), but \( (2, 2) \notin R_3 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{6}
+\( R_6 = \{(0, 1), (0, 2)\} \)
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item
+    % Directed graph of R_6 on A = {0, 1, 2, 3}
+    \begin{tikzpicture}[
+      ->,
+      >=stealth,
+      thick,
+      node distance=2cm,
+      every node/.style={
+        circle,
+        draw,
+        minimum size=7mm
+      }
+      ]
+      % Same layout as R_1; vertex 3 is isolated
+      \node (0) {0};
+      \node (1) [right of=0] {1};
+      \node (3) [below of=0] {3};
+      \node (2) [right of=3] {2};
+
+      % Edges: (0,1) and (0,2)
+      \path (0) edge (1)
+      (0) edge (2);
+    \end{tikzpicture}
+  \item Not reflexive:
+    \( (0, 0) \notin R_6 \).
+  \item Not symmetric:
+    \( (0, 1) \in R_6 \), but \( (1, 0) \notin R_6 \).
+  \item Transitive (vacuously):
+    there are no instances of \( (x, y) \in R_6 \) and \( (y, z) \in R_6 \)
+    because no pair begins with 1 or 2.
+  \end{enumerate}
+\end{solution}
+
+
+\prob{9}
+In 9--33, determine whether the given relation is reflexive, symmetric, transitive, or none of these.
+Justify your answers.
+
+$R$ is the “greater than or equal to” relation on the set of real numbers:
+For every \(x, y \in \R, x \, R \, y \iff x \geq y\).
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Reflexive:
+    for every \( x \in \R \), \( x \ge x \), so \( x \mathrel{R} x \).
+  \item Not symmetric:
+    % \( (1, 0) \in R \) because \( 1 \ge 0 \), but \( (0, 1) \notin R \) because \( 0 \ngeq 1 \).
+     \( 1 \mathrel{R} 0 \) because \( 1 \ge 0 \), but \( 0 \not\mathrel{R} 1 \) because \( 0 \ngeq 1 \).
+  \item Transitive:
+    if \( x \ge y \ge z \), then \( x \ge z \) by the transitive property of \( \ge \) on \( \R \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{10}
+$C$ is the circle relation on the set of real numbers:
+For every \(x, y \in \R, x \mathrel{C} y \iff x^2 + y^2 = 1\).
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Not reflexive:
+    \( 0 \not\mathrel{C} 0 \) because \( 0^2 + 0^2 \ne 1 \).
+  \item Symmetric:
+    % since addition is commutative, if \( x \mathrel{C} y \) because \( x^2 + y^2 = 1 \), then \( y \mathrel{C} x \) because \( y^2 + x^2 = 1\).
+    suppose that $x$ and $y$ are real numbers and \( x \mathrel{C} y \) because \( x^2 + y^2 = 1 \).
+    Since addition is commutative, \( y^2 + x^2 = 1 \), so \( y \mathrel{C} x \) by definition of $C$.
+  \item Not transitive:
+    \( 1 \mathrel{C} 0 \) because \( 1^2 + 0^2 = 1 \)
+    and \( 0 \mathrel{C} 1 \) because \( 0^2 + 1^2 = 1 \).
+    However, \( 1 \not\mathrel{C} 1 \) because \( 1^2 + 1^2 = 2 \ne 1 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{17}
+Recall that a prime number is an integer that is greater than 1 and has no positive integer divisors other than 1 and itself.
+(In particular, 1 is not prime.)
+
+A relation $P$ is defined on $\Z$ as follows:
+For every \( m, n \in \Z, m \mathrel{P} n \iff \exists \) a prime number $p$ such that \( p \mid m \) and \( p \mid n \).
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Not reflexive:
+    we have \( 1 \not\mathrel{P} 1 \).
+    Prime numbers are greater than one,
+    so there is no prime number $p$ such that \( p \mid 1 \).
+
+  \item Symmetric:
+    suppose \( m, n \in \Z \) and \( m \mathrel{P} n \).
+    By definition of $P$, $\exists$ a prime number $p$ such that \( p \mid m \) and \( p \mid n \).
+    Then the opposite order, \( p \mid n \) and  \( p \mid m \), is also true because logical AND is commutative.
+
+  \item Not transitive:
+    We have
+    \( 2 \mathrel{P} 6 \) because there is \( p = 2 \) such that \( 2 \mid 2 \) and \( 2 \mid 6 \)
+    and \( 6 \mathrel{P} 9 \) because there is \( p = 3 \) such that \( 3 \mid 6 \) and \( 3 \mid 9 \).
+    However, the transitive \( 2 \not\mathrel{P} 9 \) because the only prime that divides 2 is 2 and \( 2 \nmid 9 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{19}
+Define a relation $I$ on $\R$ as follows:
+For all real numbers $x$ and $y$, \( x \mathrel{I} y \iff x - y \) is irrational.
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Not reflexive:
+    \( x \not\mathrel{I} x \) because \( 1 - 1 = 0 \), and \( 0 \) is a rational number.
+
+  \item Symmetric:
+    suppose \( x, y \in \R \) and \( x \mathrel{I} y \).
+    By definition of \( I \), \( x - y \) is irrational.
+
+    Now suppose that \( y - x \) is rational.
+    By definition of rational, there are integers $a$ and $b$ such that \( y - x = a/b \) with \( b \ne 0 \).
+    Then \( x - y = -(y - x) = -a/b \), which is rational because $-a$ and $b$ are integers and \( b \ne 0 \).
+    This contradicts that \( x - y \) is irrational.
+    Therefore, the supposition is false and \( y - x \) is irrational and \( y \mathrel{I} x \).
+
+  \item Not transitive:
+    let \( x = 2 \), \( y = \sqrt{2} \), and \( z = 1 \).
+    Then \( x \mathrel{I} y \) because \( x - y = 2 - \sqrt{2} \), which is irrational,
+    and \( y \mathrel{I} z \) because \( y - z = \sqrt{2} - 1 \), which is irrational.
+    However, \( x \not\mathrel{I} z \) because \( x - z = 2 - 1 = 1 \), which is rational.
+  \end{enumerate}
+\end{solution}
+
+
+\prob{27}
+Let \(A\) be the set of all English statements.
+A relation \textbf{I} is defined on \(A\) as follows:
+For every \( p, q \in A, p \mathrel{\mathbf{I}} q \iff p \to q \) is true.
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Reflexive:
+    suppose that \( p \in A \).
+    Then \( p \mathrel{\mathbf{I}} p \) because \( p \to p \) is always true:
+    when \( p \) is true, we have T \( \to \) T, which is true;
+    and when \( p \) is false, we have F \( \to \) F, which is also true.
+
+  \item Not symmetric:
+    when \( p \to q \) is true, it does not follow that \( q \to p \).
+    A conditional is not logically equivalent to its converse.
+
+    For example, let $p$ be ``1 = 0'' and $q$ be ``0 = 0.''
+    Then \( p \to q \) is true because F $\to$ T is true,
+    but \( q \to p \) is false because T $\to$ F is false.
+
+  \item Transitive:
+    suppose that \( p, q, r \in A \) and \( p \mathrel{I} q \) and \( q \mathrel{I} r \).
+    By definition of $I$, \( p \to q \) and \( q \to r \).
+
+    \begin{itemize}
+    \item When $p$ is false,
+      any conditional with $p$ as a hypothesis is true.
+      Thus \( p \to r \) is true.
+
+    \item When \( p \) is true, \( q \) is true because \( p \to q \) is true.
+      Furthermore, $r$ is true because $q$ is true and \( q \to r \) is true.
+      Thus \( p \to r \), since $p$ and $r$ are true.
+    \end{itemize}
+
+    In either case, we have \( p \mathrel{I} r \) because \( p \to r \) is true.
+  \end{enumerate}
+\end{solution}
+
+
+\prob{31}
+Let \(A\) be the set of people living in the world today.
+A relation \(R\) is defined on \(A\) as follows:
+For all people \(p\) and \(q\) in \(A\),
+\(p \mathrel{R} q \iff \) ``$p$ lives within 100 miles of $q$.''
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Reflexive:
+    suppose that \( p \in A \).
+    Then $p$ lives 0 miles from themself and \( 0 \le 100 \),
+    so \( p \mathrel{R} p \) by definition of $R$.
+
+  \item Symmetric:
+    Suppose that \( p, q \in A \) and \( p \mathrel{R} q \).
+
+    Let $D$ be the distance between $p$ and $q$ on a Cartesian grid
+    where $p$ has the coordinates \( (x_p, y_p) \)
+    and $q$ has the coordinates \( x_q, y_q \).
+    Then the predicate, ``$p$ lives within 100 miles of $q$'' can be stated as \( D \le 100 \).
+
+    By definition of $R$,
+    $p$ lives within 100 miles of $q$.
+    % The distance between $p$ and $q$ is
+    % \[
+    %   D_1 = \sqrt{(x_q - x_p)^2 + (y_q - y_p)^2} \le 100.
+    % \]
+
+    % Because \( \left( x_q - x_p \right)^2 = \left( -(x_p - x_q ) \right)^2 \)
+    % and \( \left( y_q - y_p \right)^2 = \left( -(y_p - y_q ) \right)^2 \),
+    % the distance between $q$ and $p$ is
+    % \[
+    %   D_2 = \sqrt{(x_p - x_q)^2 + (y_p - y_q)^2} = \sqrt{(x_q - x_p)^2 + (y_q - y_p)^2} \le 100
+    % \]
+    % Thus $q$ lives within 100 miles of $p$ and so \( q \mathrel{R} p \).
+    Because distance is symmetric (axiomatically),
+    the distance between \( q \) and \( p \)
+    equals the distance between \( p \) and \( q \).
+    So \( q \) lives within 100 miles of \( p \),
+    and therefore \( q \mathrel{R} p \) by definition of \( R \).
+
+  \item Not transitive:
+    suppose that there are people $p$, $q$, and $r$ in $A$,
+    where $p$ lives at \( (0, 0) \),
+    $q$ lives at \( (0, 75) \),
+    and $r$ lives at \( (0, 150) \).
+    Then \( p \mathrel{R} q \) because the distance between $p$ and $q$ is \( 75 \le 100 \)
+    and \( q \mathrel{R} r \) because the distance between $q$ and $r$ is \( 75 \le 100 \).
+    However, \( p \not\mathrel{R} r \) because \( 150 - 0 = 150 \nleq 100 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{34}
+In 34--36, assume that $R$ is a relation on a set $A$.
+Prove or disprove each statement.
+
+If \(R\) is reflexive, then \(R^{-1}\) is reflexive.
+
+\begin{solution}
+  True.
+  \begin{proof}
+    Suppose that $R$ is a reflexive relation on a set $A$
+    and $x$ is any element of set $A$.
+    [Show that $x \mathrel{R^{-1}} x$.]
+
+    By definition of reflexive, we have \( x \mathrel{R} x \).
+
+    The definition of inverse relation is
+    \[
+      R^{-1} = \{ (b, a) \in A \times A \mid (a, b) \in R \}
+    \]
+    or equivalently, for all \( a, b \in A \)
+    \[
+      b \mathrel{R^{-1}} a \iff a \mathrel{R} b.
+    \]
+    Taking \( a = x \) and \( b = x \) and \( x \mathrel{R} x \),
+    \( x \mathrel{R^{-1}} x \) by definition of inverse relation.
+    Since \( x \) was an arbitrary element of \(A\), \(R^{-1}\) is reflexive.
+  \end{proof}
+\end{solution}
+
+
+\prob{35}
+If \(R\) is symmetric, then \(R^{-1}\) is symmetric.
+
+\begin{solution}
+  True.
+
+  Note that the statement has nested if-then forms.
+  \begin{quote}
+    If \( \bigl[\, \forall a, b \in A,\ a \mathrel{R} b \to b \mathrel{R} a \,\bigr] \)
+    \hfill (\( R \) is symmetric)\\
+    then \( \bigl[\, \forall x, y \in A,\ x \mathrel{R^{-1}} y \to y \mathrel{R^{-1}} x \,\bigr] \)
+    \hfill (\( R^{-1} \) is symmetric, to prove)
+  \end{quote}
+
+  The following direct proof supposes the statement's hypothesis and the nested hypothesis in its conclusion:
+  \begin{itemize}
+  \item \(R\) is symmetric, which is a statement about every pair of elements of \(A\).
+    It is applied once the argument produces a trio in \( R \).
+  \item \(x \mathrel{R^{-1}} y \), which is a statement about arbitrary elements \(x\) and \(y\).
+    The argument begins here because it is the hypothesis of the conditional to be proved.
+  \end{itemize}
+
+  \begin{proof}
+    Suppose that \(R\) is a symmetric relation on \(A\)
+    and \(x\) and \(y\) are any elements of set \(A\)
+    such that \( x \mathrel{R^{-1}} y \).
+    [Show that \( y \mathrel{R^{-1}} x \).]
+
+    The definition of inverse relation is
+    \[
+      R^{-1} = \{ (b, a) \in A \times A \mid (a, b) \in R \}.
+    \]
+    or equivalently, for all \( a, b \in A \)
+    \[
+      b \mathrel{R^{-1}} a \iff a \mathrel{R} b.
+    \]
+    Taking \( b = x \) and \( a = y \),
+    and since \( x \mathrel{R^{-1}} y \),
+    we have \( y \mathrel{R} x \) by definition of inverse relation.
+
+    Furthermore, because $R$ is symmetric, \( y \mathrel{R} x \) gives us \( x \mathrel{R} y \).
+    So taking \( b = y \) and \( a = x \),
+    gives us \( y \mathrel{R^{-1}} x \) by definition of inverse relation.
+
+    Since \( x \) and \( y \) were arbitrary elements of \( A \),
+    \( R^{-1} \) is symmetric.
+  \end{proof}
+\end{solution}
+
+
+\prob{36}
+If \(R\) is transitive, then \(R^{-1}\) is transitive.
+
+\begin{solution}
+  True.
+
+  The statement has nested if-then forms.
+  \begin{quote}
+    If \( \bigl[\, \forall a, b, c \in A,\ a \mathrel{R} b \text{ and } b \mathrel{R} c \to a \mathrel{R} c \,\bigr] \)
+    \hfill (\( R \) is transitive)\\
+    then \( \bigl[\, \forall x, y, z \in A,\ x \mathrel{R^{-1}} y \text{ and } y \mathrel{R^{-1}} z \to x \mathrel{R^{-1}} z  \,\bigr] \)
+    \hfill (\( R^{-1} \) is transitive)
+  \end{quote}
+
+  The following direct proof supposes the statement's hypothesis and the nested hypothesis in its conclusion:
+  \begin{itemize}
+  \item \(R\) is transitive, which is a statement about every trio of elements of \(A\).
+    It is applied once the argument produces a pair in \( R \).
+  \item \(x \mathrel{R^{-1}} y \), which is a statement about arbitrary elements \(x\), \(y\), and \(z\).
+    The argument begins here because it is the hypothesis of the conditional to be proved.
+  \end{itemize}
+
+  \begin{proof}
+    Suppose that \(R\) is a transitive relation on \(A\)
+    and \(x\), \(y\), and \(z\) are any elements of \(A\)
+    such that \( x \mathrel{R^{-1}} y \) and \( y \mathrel{R^{-1}} z \).
+    [Show that \( x \mathrel{R^{-1}} z \).]
+
+    By definition of inverse relation,
+    for all \( a, b \in A \), \(
+      b \mathrel{R^{-1}} a \iff a \mathrel{R} b.
+    \)
+
+    Taking \( b = x \) and \( a = y \) in the definition,
+    and because \( x \mathrel{R^{-1}} y \),
+    we get \( y \mathrel{R} x \).
+
+    Next, taking \( b = y \) and \( a = z \) in the definition,
+    and because \( y \mathrel{R^{-1}} z \),
+    we get \( z \mathrel{R} y \).
+
+    Thus we have \( z \mathrel{R} y \) and \( y \mathrel{R} x \),
+    and \(R\) is transitive,
+    so \( z \mathrel{R} x \).
+    Therefore, \( x \mathrel{R^{-1}} z \) by definition of inverse relation.
+    Because \(x\), \(y\), and \(z\) were arbitrary elements of \(A\), \(R^{-1}\) is transitive.
+  \end{proof}
+\end{solution}
+
+
+\prob{43}
+In 43--50, the following definitions are used:
+a relation on a set \(A\) is defined to be
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item \textbf{irreflexive} if, and only if,
+  for every \(x \in A, x \, \not\mathrel{R} \, x\);
+
+\item \textbf{asymmetric} if, and only if,
+  for every \(x, y \in A\) if \(x \, \mathrel{R} \, y\) then \(y \not\mathrel{R} x\);
+
+\item \textbf{intransitive} if, and only if,
+  for every \(x, y, z \in A\), if \(x \mathrel{R} y\) and \(y R z\) then \(x \not\mathrel{R} z\).
+\end{enumerate}
+
+For each of the relations in the referenced exercise,
+determine whether the relation is irreflexive, asymmetric, intransitive, or none of these.
+
+Exercise 1
+\[ R_1 = \{(0, 0), (0, 1), (0, 3), (1, 1), (1, 0), (2, 3), (3, 3)\} \]
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Not irreflexive:
+    irreflexive requires that \( x \not\mathrel{R_1} x \) for all \( x \) in \(A\),
+    but we have \( (0, 0) \), so \( 0 \mathrel{R_1} 0 \).
+
+  \item Not asymmetric:
+    asymmetric requires that if \( x \mathrel{R_1} y \), then \( y \not\mathrel{R_1} x \)
+    for all \(x, y\) in \(A\).
+    Let \( x = 0 \) and \( y = 1 \).
+    Then the hypothesis \( 0 \mathrel{R_1} 1 \) is true because \( (0, 1) \in R_1 \),
+    but the conclusion \(1 \not\mathrel{R_1} 0\) is false
+    because \( (1, 0) \in R_1 \) so \( 1 \mathrel{R_1} 0 \).
+
+  \item Not intransitive:
+    intransitive requires that if \( x \mathrel{R_1} y \) and \( y \mathrel{R_1} z \),
+    then \( x \not\mathrel{R_1} z \) for all \( x, y, z \) in \(A\).
+    Let \( x = 0 \), \( y = 1 \), and \( z = 0 \).
+    Then the hypothesis is true, \( 0 \mathrel{R_1} 1 \) and \( 1 \mathrel{R_1} 0 \),
+    because \( (0, 1) \in R_1 \) and \( (1, 0) \in R_1 \).
+    However, the conclusion \( 0 \not\mathrel{R_1} 0 \) is false
+    because \( (0, 0) \in R_1 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{48}
+Exercise 6
+\[ R_6 = \{(0, 1), (0, 2)\} \]
+
+\begin{solution}
+  \begin{enumerate}[label=\alph*.]
+  \item Irreflexive:
+    irreflexive requires that \( x \not\mathrel{R_6} x \) for all \( x \) in \(A\).
+    The pairs \( (x, x) \) with \(x\) in \(A\) are \( (0, 0), (1, 1), (2, 2), (3, 3) \).
+    None of these is in \( R_6 \), so \( R_6 \) is irreflexive.
+
+  \item Asymmetric:
+    asymmetric requires that if \( x \mathrel{R_6} y \), then \( y \not\mathrel{R_6} x \)
+    for all \(x, y\) in \(A\).
+
+    The hypothesis \( x \mathrel{R_6} y \) is true for the pairs
+    \( (0, 1) \) and \( (0, 2) \) in \(R_6\).
+    But the reversed pairs \( (1, 0) \) and \( (2, 0) \) are not in \(R_6\),
+    so \( R_6 \) is asymmetric.
+
+  \item Intransitive:
+    intransitive requires that if \( x \mathrel{R_6} y \) and \( y \mathrel{R_6} z \),
+    then \( x \not\mathrel{R_6} z \) for all \( x, y, z \) in \(A\).
+
+    The two pairs in \(R_6\), \( (0, 1), (0, 2) \),
+    cannot make a chain of the form \( x, y \) and \( y, z \).
+
+    The chain needs the same value to be in the second element of one pair and the first element of another.
+    In \(R_6\), the second elements are 1 and 2,
+    but the first element of both pairs is 0,
+    so no match is possible.
+
+    % The hypothesis requires two pairs \( (x, y) \) and \( (y, z) \) in \( R_6 \),
+    % where the second coordinate of the first pair equals the first coordinate of the second.
+    % The second coordinates of the pairs in \( R_6 \) are 1 and 2,
+    % but every pair in \( R_6 \) has first coordinate 0,
+    % so no such chain exists.
+
+    Thus, the hypothesis \( x \mathrel{R_6} y \) and \( y \mathrel{R_6} z \) is always false,
+    so \(R_6\) is vacuously intransitive.
+  \end{enumerate}
+\end{solution}
+
+
+\prob{51}
+In 51--53, \(R\), \(S\), and \(T\) are relations defined on \(A = \{0, 1, 2, 3\}\).
+
+Let \(R = \{(0, 1), (0, 2), (1, 1), (1, 3), (2, 2), (3, 0)\}\).
+Find \(R^t\), the transitive closure of \(R\).
+
+\begin{solution}
+  For the transitive closure $R^t$: \( R \subseteq R^t \).
+
+  Trace the missing transitive relations.
+  \begin{tabular}{ll|l}
+    \( (x, y) \) & \( (y, z) \) & \( (x, z) \) \\ \hline
+    (0, 1) & (1, 3) & (0, 3) \\
+    (0, 3) & (3, 0) & (0, 0) \\
+    (1, 3) & (3, 0) & (1, 0) \\
+    (1, 0) & (0, 2) & (1, 2) \\
+    (3, 0) & (0, 1) & (3, 1) \\
+    (3, 0) & (0, 2) & (3, 2) \\
+    (3, 0) & (0, 3) & (3, 3) \\
+  \end{tabular}
+
+  So we have
+  \[
+    R^t = R \cup \{ (0, 0), (0, 3), (1, 0), (1, 2), (3, 1), (3, 2), (3, 3) \}
+  \]
+  which is
+  \[
+    \{ (0, 0), (0, 1), (0, 2), (0, 3), (1, 0), (1, 1), (1, 2), (1, 3), (2, 2), (3, 0), (3, 1), (3, 2), (3, 3) \}.
+  \]
+  A more compact notation:
+  \[
+    R^t = (\{0, 1, 3\} \times A) \cup \{(2, 2)\}.
+  \]
+\end{solution}
+
+\end{problems}
+\end{document}

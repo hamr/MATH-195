@@ -1088,22 +1088,13 @@
 <attribute name="Width" >3</attribute>
 <attribute name="Xpos" >0</attribute>
 <attribute name="Ypos" >0</attribute>
-<item ID="1791337007" Creator="Robert Hamrick" >
-<attribute name="Alias" >1790954646</attribute>
-<attribute name="Created" >2026-10-02T08:24:05-07:00</attribute>
-<attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-02T08:24:05-07:00</attribute>
-<attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
-<attribute name="Ypos" >0.5</attribute>
-</item>
 <item ID="1791337006" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790263174</attribute>
 <attribute name="Created" >2026-09-24T08:19:33-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-06T18:25:31-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >0.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791337008" Creator="Robert Hamrick" >
@@ -1112,8 +1103,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-24T08:20:35-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
-<attribute name="Ypos" >3.98</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791337004" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790263261</attribute>
@@ -1121,7 +1112,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-24T08:21:00-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >0.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 </agent>
@@ -1141,13 +1132,22 @@
 <attribute name="Width" >3</attribute>
 <attribute name="Xpos" >0</attribute>
 <attribute name="Ypos" >0</attribute>
+<item ID="1792293838" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792291778</attribute>
+<attribute name="Created" >2026-10-17T19:49:37-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T20:06:00-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
 <item ID="1791289603" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790532415</attribute>
 <attribute name="Created" >2026-09-27T11:06:54-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-27T11:06:54-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >5.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791337449" Creator="Robert Hamrick" >
@@ -1156,7 +1156,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-06T18:38:33-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >10.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791289555" Creator="Robert Hamrick" >
@@ -1165,7 +1165,16 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:32:52-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1792291407" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792290812</attribute>
+<attribute name="Created" >2026-10-17T19:33:31-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T19:37:46-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >20.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791954415" Creator="Robert Hamrick" >
@@ -1174,7 +1183,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-13T22:02:06-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
+<attribute name="Xpos" >25.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791289558" Creator="Robert Hamrick" >
@@ -1183,7 +1192,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:04:27-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
+<attribute name="Xpos" >30.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791289606" Creator="Robert Hamrick" >
@@ -1192,7 +1201,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:27:03-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
+<attribute name="Xpos" >35.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791954414" Creator="Robert Hamrick" >
@@ -1201,7 +1210,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-13T22:03:23-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
+<attribute name="Xpos" >40.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
 </item>
 <item ID="1791289623" Creator="Robert Hamrick" >
@@ -1210,8 +1219,26 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-23T17:19:20-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1792293837" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792293436</attribute>
+<attribute name="Created" >2026-10-17T20:17:15-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T20:23:55-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >50.5</attribute>
+<attribute name="Ypos" >0.5</attribute>
+</item>
+<item ID="1792341044" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792339447</attribute>
+<attribute name="Created" >2026-10-18T09:04:06-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-18T09:06:35-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289581" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789563179</attribute>
@@ -1219,8 +1246,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:00:17-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >0.5</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289568" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788626800</attribute>
@@ -1228,8 +1255,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:46:39-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >0.5</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289615" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789702506</attribute>
@@ -1237,8 +1264,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-17T20:36:08-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >0.5</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289572" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788625939</attribute>
@@ -1246,7 +1273,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:45:58-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >20.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289553" Creator="Robert Hamrick" >
@@ -1255,7 +1282,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-31T08:17:05-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >25.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289597" Creator="Robert Hamrick" >
@@ -1264,7 +1291,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-14T21:20:55-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
+<attribute name="Xpos" >30.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289556" Creator="Robert Hamrick" >
@@ -1273,7 +1300,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T08:11:05-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
+<attribute name="Xpos" >35.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289544" Creator="Robert Hamrick" >
@@ -1282,7 +1309,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:33:46-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
+<attribute name="Xpos" >40.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289560" Creator="Robert Hamrick" >
@@ -1291,7 +1318,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T05:30:28-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289617" Creator="Robert Hamrick" >
@@ -1300,7 +1327,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-17T20:49:55-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >3.98</attribute>
 </item>
 <item ID="1791289601" Creator="Robert Hamrick" >
@@ -1309,8 +1336,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-27T11:06:13-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >3.98</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289570" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788626806</attribute>
@@ -1318,8 +1345,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:46:45-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >3.98</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289538" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668323</attribute>
@@ -1327,8 +1354,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:32:02-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >3.98</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289536" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668270</attribute>
@@ -1336,8 +1363,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:31:09-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >3.98</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791814415" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791813610</attribute>
@@ -1345,7 +1372,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-12T07:06:22-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >20.5</attribute>
 <attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289616" Creator="Robert Hamrick" >
@@ -1354,7 +1381,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-20T14:19:17-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >25.5</attribute>
 <attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289613" Creator="Robert Hamrick" >
@@ -1363,7 +1390,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-17T20:34:35-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
+<attribute name="Xpos" >30.5</attribute>
 <attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289585" Creator="Robert Hamrick" >
@@ -1372,7 +1399,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-08T17:03:26-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
+<attribute name="Xpos" >35.5</attribute>
 <attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289580" Creator="Robert Hamrick" >
@@ -1381,7 +1408,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:00:06-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
+<attribute name="Xpos" >40.5</attribute>
 <attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289595" Creator="Robert Hamrick" >
@@ -1390,7 +1417,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-14T14:24:20-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289577" Creator="Robert Hamrick" >
@@ -1399,7 +1426,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T05:57:58-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >7.46</attribute>
 </item>
 <item ID="1791289624" Creator="Robert Hamrick" >
@@ -1408,8 +1435,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-27T22:27:49-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >7.46</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791289537" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668294</attribute>
@@ -1417,8 +1444,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:43:40-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >7.46</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791289569" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788626761</attribute>
@@ -1426,8 +1453,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:46:00-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >7.46</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791289612" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789566225</attribute>
@@ -1435,8 +1462,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:49:53-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >7.46</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791520851" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791510418</attribute>
@@ -1444,7 +1471,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-08T18:46:57-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >20.5</attribute>
 <attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791954417" Creator="Robert Hamrick" >
@@ -1453,7 +1480,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-13T22:03:33-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >25.5</attribute>
 <attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791954412" Creator="Robert Hamrick" >
@@ -1462,7 +1489,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-13T22:03:12-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
+<attribute name="Xpos" >30.5</attribute>
 <attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791289546" Creator="Robert Hamrick" >
@@ -1471,7 +1498,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-19T13:18:55-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
+<attribute name="Xpos" >35.5</attribute>
 <attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791289564" Creator="Robert Hamrick" >
@@ -1480,7 +1507,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-14T14:40:22-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
+<attribute name="Xpos" >40.5</attribute>
 <attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791289576" Creator="Robert Hamrick" >
@@ -1489,7 +1516,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T08:10:25-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >10.94</attribute>
 </item>
 <item ID="1791289541" Creator="Robert Hamrick" >
@@ -1498,8 +1525,26 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-31T07:45:13-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >10.94</attribute>
+</item>
+<item ID="1792252389" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792251715</attribute>
+<attribute name="Created" >2026-10-17T08:41:54-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T08:43:10-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
+</item>
+<item ID="1792293836" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792292763</attribute>
+<attribute name="Created" >2026-10-17T20:06:02-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T20:06:02-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289554" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668418</attribute>
@@ -1507,8 +1552,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:33:37-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >10.94</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791954416" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791954208</attribute>
@@ -1516,8 +1561,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-13T22:03:27-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >10.94</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289618" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789704014</attribute>
@@ -1525,8 +1570,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-18T08:04:15-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >10.94</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289598" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789418747</attribute>
@@ -1534,8 +1579,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-14T13:46:41-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >10.94</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289602" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790532396</attribute>
@@ -1543,7 +1588,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-27T11:06:35-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >30.5</attribute>
 <attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289583" Creator="Robert Hamrick" >
@@ -1552,7 +1597,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:31:36-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >35.5</attribute>
 <attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289534" Creator="Robert Hamrick" >
@@ -1561,7 +1606,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:31:42-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
+<attribute name="Xpos" >40.5</attribute>
 <attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289539" Creator="Robert Hamrick" >
@@ -1570,7 +1615,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:33:24-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289571" Creator="Robert Hamrick" >
@@ -1579,7 +1624,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-06T06:27:38-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >14.42</attribute>
 </item>
 <item ID="1791289596" Creator="Robert Hamrick" >
@@ -1588,8 +1633,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-15T06:46:19-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
-<attribute name="Ypos" >14.42</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289589" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789046540</attribute>
@@ -1597,8 +1642,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-10T06:28:59-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
-<attribute name="Ypos" >14.42</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289599" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789046981</attribute>
@@ -1606,8 +1651,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-14T13:39:29-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >14.42</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289590" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789046522</attribute>
@@ -1615,8 +1660,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-10T06:27:16-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >14.42</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289592" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789312866</attribute>
@@ -1624,8 +1669,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-15T06:55:32-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >14.42</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289578" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789702697</attribute>
@@ -1633,8 +1678,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-17T20:40:11-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >14.42</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289540" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668409</attribute>
@@ -1642,7 +1687,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:33:28-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >30.5</attribute>
 <attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289604" Creator="Robert Hamrick" >
@@ -1651,7 +1696,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-06T06:25:57-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >35.5</attribute>
 <attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289542" Creator="Robert Hamrick" >
@@ -1660,7 +1705,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:32:56-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
+<attribute name="Xpos" >40.5</attribute>
 <attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289552" Creator="Robert Hamrick" >
@@ -1669,7 +1714,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:32:54-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289608" Creator="Robert Hamrick" >
@@ -1678,7 +1723,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:19:33-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >17.9</attribute>
 </item>
 <item ID="1791289551" Creator="Robert Hamrick" >
@@ -1687,8 +1732,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-31T07:32:10-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
-<attribute name="Ypos" >17.9</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289574" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668384</attribute>
@@ -1696,8 +1741,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-31T07:57:23-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
-<attribute name="Ypos" >17.9</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289588" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668611</attribute>
@@ -1705,8 +1750,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-31T08:33:31-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >17.9</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289587" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668617</attribute>
@@ -1714,8 +1759,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-22T10:32:57-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >17.9</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289549" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668629</attribute>
@@ -1723,8 +1768,26 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-31T20:47:19-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >17.9</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1792291408" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792291345</attribute>
+<attribute name="Created" >2026-10-17T19:42:24-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T19:43:17-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
+</item>
+<item ID="1792341043" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792340653</attribute>
+<attribute name="Created" >2026-10-18T09:24:12-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-18T09:26:27-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289584" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789418446</attribute>
@@ -1732,8 +1795,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-14T13:41:46-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >17.9</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289614" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789701246</attribute>
@@ -1741,7 +1804,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-18T07:37:01-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >40.5</attribute>
 <attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289567" Creator="Robert Hamrick" >
@@ -1750,7 +1813,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:46:53-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791731158" Creator="Robert Hamrick" >
@@ -1759,7 +1822,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-11T07:57:49-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >21.38</attribute>
 </item>
 <item ID="1791289548" Creator="Robert Hamrick" >
@@ -1768,8 +1831,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:32:42-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289622" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789703631</attribute>
@@ -1777,8 +1840,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-17T20:58:04-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289620" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789703433</attribute>
@@ -1786,8 +1849,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-17T20:52:30-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289625" Creator="Robert Hamrick" >
 <attribute name="Alias" >1790532185</attribute>
@@ -1795,8 +1858,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-27T11:04:44-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289619" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789940340</attribute>
@@ -1804,8 +1867,17 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-20T14:41:52-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
+</item>
+<item ID="1792071938" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792071499</attribute>
+<attribute name="Created" >2026-10-15T06:38:18-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-15T06:44:11-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289611" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789565346</attribute>
@@ -1813,8 +1885,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:37:20-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289535" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668258</attribute>
@@ -1822,8 +1894,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:09:28-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289559" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789563760</attribute>
@@ -1831,8 +1903,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:03:31-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >21.38</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289565" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788626786</attribute>
@@ -1840,7 +1912,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:46:25-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >45.5</attribute>
 <attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289573" Creator="Robert Hamrick" >
@@ -1849,7 +1921,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-03T09:26:38-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >24.86</attribute>
 </item>
 <item ID="1791289594" Creator="Robert Hamrick" >
@@ -1858,8 +1930,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-13T08:42:59-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >10.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791289609" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789565270</attribute>
@@ -1867,8 +1939,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:28:15-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >15.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791289575" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789564260</attribute>
@@ -1876,8 +1948,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:17:50-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >20.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >10.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791731157" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791730150</attribute>
@@ -1885,8 +1957,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-11T07:49:53-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >25.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >15.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791731155" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791730217</attribute>
@@ -1894,8 +1966,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-11T08:05:54-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >30.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >20.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791731156" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791730088</attribute>
@@ -1903,8 +1975,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-11T07:48:55-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >25.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791289557" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789563943</attribute>
@@ -1912,8 +1984,17 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-16T06:08:06-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >30.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
+</item>
+<item ID="1792071936" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792071485</attribute>
+<attribute name="Created" >2026-10-15T06:38:04-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-15T06:45:31-07:00</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >35.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791289543" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668434</attribute>
@@ -1921,8 +2002,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:33:53-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >40.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791289582" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791040687</attribute>
@@ -1930,8 +2011,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-03T08:20:38-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >24.86</attribute>
+<attribute name="Xpos" >45.5</attribute>
+<attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791289547" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668545</attribute>
@@ -1939,7 +2020,7 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-08-25T07:35:44-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >0.5</attribute>
+<attribute name="Xpos" >50.5</attribute>
 <attribute name="Ypos" >28.34</attribute>
 </item>
 <item ID="1791954413" Creator="Robert Hamrick" >
@@ -1948,8 +2029,8 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-13T22:03:46-07:00</attribute>
 <attribute name="Width" >4</attribute>
-<attribute name="Xpos" >5.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Xpos" >0.5</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791954418" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791954201</attribute>
@@ -1957,8 +2038,17 @@
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-10-13T22:03:20-07:00</attribute>
 <attribute name="Width" >4</attribute>
+<attribute name="Xpos" >5.5</attribute>
+<attribute name="Ypos" >31.82</attribute>
+</item>
+<item ID="1792071937" Creator="Robert Hamrick" >
+<attribute name="Alias" >1792071506</attribute>
+<attribute name="Created" >2026-10-15T06:38:25-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-15T06:38:25-07:00</attribute>
+<attribute name="Width" >4</attribute>
 <attribute name="Xpos" >10.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289566" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788626810</attribute>
@@ -1967,7 +2057,7 @@
 <attribute name="Modified" >2026-09-05T09:46:49-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >15.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289593" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789418522</attribute>
@@ -1976,7 +2066,7 @@
 <attribute name="Modified" >2026-09-14T13:42:55-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >20.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289550" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668415</attribute>
@@ -1985,7 +2075,7 @@
 <attribute name="Modified" >2026-08-25T07:33:34-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >25.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289563" Creator="Robert Hamrick" >
 <attribute name="Alias" >1791044751</attribute>
@@ -1994,7 +2084,7 @@
 <attribute name="Modified" >2026-10-05T07:41:19-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >30.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289561" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789563203</attribute>
@@ -2003,7 +2093,7 @@
 <attribute name="Modified" >2026-09-16T06:01:11-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >35.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289591" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788912231</attribute>
@@ -2012,7 +2102,7 @@
 <attribute name="Modified" >2026-09-14T14:27:53-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >40.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289610" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789570700</attribute>
@@ -2021,7 +2111,7 @@
 <attribute name="Modified" >2026-09-16T08:02:50-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >45.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289607" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789570930</attribute>
@@ -2030,7 +2120,7 @@
 <attribute name="Modified" >2026-09-16T08:04:36-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >50.5</attribute>
-<attribute name="Ypos" >28.34</attribute>
+<attribute name="Ypos" >31.82</attribute>
 </item>
 <item ID="1791289579" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789571105</attribute>
@@ -2039,7 +2129,7 @@
 <attribute name="Modified" >2026-09-16T08:06:50-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >0.5</attribute>
-<attribute name="Ypos" >31.82</attribute>
+<attribute name="Ypos" >35.3</attribute>
 </item>
 <item ID="1791289586" Creator="Robert Hamrick" >
 <attribute name="Alias" >1788912197</attribute>
@@ -2048,7 +2138,7 @@
 <attribute name="Modified" >2026-09-08T17:09:26-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >5.5</attribute>
-<attribute name="Ypos" >31.82</attribute>
+<attribute name="Ypos" >35.3</attribute>
 </item>
 <item ID="1791289562" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789563113</attribute>
@@ -2057,7 +2147,7 @@
 <attribute name="Modified" >2026-09-16T06:00:24-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >10.5</attribute>
-<attribute name="Ypos" >31.82</attribute>
+<attribute name="Ypos" >35.3</attribute>
 </item>
 <item ID="1791289600" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789418726</attribute>
@@ -2066,7 +2156,7 @@
 <attribute name="Modified" >2026-09-14T13:48:27-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >15.5</attribute>
-<attribute name="Ypos" >31.82</attribute>
+<attribute name="Ypos" >35.3</attribute>
 </item>
 <item ID="1791289605" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789698992</attribute>
@@ -2075,7 +2165,7 @@
 <attribute name="Modified" >2026-09-17T19:36:31-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >20.5</attribute>
-<attribute name="Ypos" >31.82</attribute>
+<attribute name="Ypos" >35.3</attribute>
 </item>
 <item ID="1791289545" Creator="Robert Hamrick" >
 <attribute name="Alias" >1787668401</attribute>
@@ -2084,7 +2174,7 @@
 <attribute name="Modified" >2026-08-25T07:33:20-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >25.5</attribute>
-<attribute name="Ypos" >31.82</attribute>
+<attribute name="Ypos" >35.3</attribute>
 </item>
 <item ID="1791289621" Creator="Robert Hamrick" >
 <attribute name="Alias" >1789940531</attribute>
@@ -2093,7 +2183,7 @@
 <attribute name="Modified" >2026-09-20T14:42:40-07:00</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >30.5</attribute>
-<attribute name="Ypos" >31.82</attribute>
+<attribute name="Ypos" >35.3</attribute>
 </item>
 </agent>
 <item ID="1787584933" Creator="Robert Hamrick" proto="Module" >
@@ -3113,7 +3203,7 @@ The condition “John is at least 18 years old” is necessary for the condition
     \end{align*} \\)
 11. Negations of **t** and **c**
 </text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7YDAAAKwAAAAEAAADQDAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNjYwXGZpLTY2MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSAxLiBDb21tdXRhdGl2ZSBsYXdzXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIDIuIEFzc29jaWF0aXZlIGxhd3NcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgMy4gRGlzdHJpYnV0aXZlIGxhd3M6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIChxIFxcbG9yIHIpICZcXGVxdWl2IChwIFxcbGFuZCBxKSBcXGxvciAocCBcXGxhbmQgcikgXFxcXFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgcCBcXGxvciAocSBcXGxhbmQgcikgJlxcZXF1aXYgKHAgXFxsb3IgcSkgXFxsYW5kIChwIFxcbG9yIHIgKVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA0LiBJZGVudGl0eSBsYXdzXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIFxcbWF0aGJmXHt0XH0gJlxcZXF1aXYgcCBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICAgICBwIFxcbG9yIFxcbWF0aGJmXHtjXH0gJlxcZXF1aXYgcFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA1LiBOZWdhdGlvbiBsYXdzXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsb3IgXFxuZWcgcCAmXFxlcXVpdiBcXG1hdGhiZlx7dFx9IFxcXFxcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIFxcbmVnIHAgJlxcZXF1aXYgXFxtYXRoYmZce2NcfVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA2LiBEb3VibGUgTmVnYXRpdmUgbGF3c1xjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSA3LiBJZGVtcG90ZW50IGxhd3M6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIHAgJlxcZXF1aXYgcCBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICAgICBwIFxcbG9yIHAgJlxcZXF1aXYgcFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA4LiBVbml2ZXJzYWwgYm91bmQgbGF3c1xjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSA5LiBEZSBNb3JnYW4ncyBsYXdzXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIDEwLiBBYnNvcnB0aW9uIGxhd3NcY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpODgwXGZpLTg4MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lICAgICBcXFxcKCBcXGJlZ2luXHthbGlnbipcfVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgcCBcXGxvciAocCBcXGxhbmQgcSkgXFxlcXVpdiBwIFxcXFxcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIChwIFxcbG9yIHEpIFxcZXF1aXYgcFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAxMS4gTmVnYXRpb25zIG9mIApcaSAqKgpcaTBcYiB0ClxpXGIwICoqClxpMCAgYW5kIApcaSAqKgpcaTBcYiBjClxpXGIwICoqXGNiMSBcdWxub25lIFwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAEa6smq2AQAAAAAAAAAAAAA=</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7YDAAAKwAAAAEAAADQDAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNjYwXGZpLTY2MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSAxLiBDb21tdXRhdGl2ZSBsYXdzXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIDIuIEFzc29jaWF0aXZlIGxhd3NcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgMy4gRGlzdHJpYnV0aXZlIGxhd3M6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIChxIFxcbG9yIHIpICZcXGVxdWl2IChwIFxcbGFuZCBxKSBcXGxvciAocCBcXGxhbmQgcikgXFxcXFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgcCBcXGxvciAocSBcXGxhbmQgcikgJlxcZXF1aXYgKHAgXFxsb3IgcSkgXFxsYW5kIChwIFxcbG9yIHIgKVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA0LiBJZGVudGl0eSBsYXdzXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIFxcbWF0aGJmXHt0XH0gJlxcZXF1aXYgcCBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICAgICBwIFxcbG9yIFxcbWF0aGJmXHtjXH0gJlxcZXF1aXYgcFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA1LiBOZWdhdGlvbiBsYXdzXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsb3IgXFxuZWcgcCAmXFxlcXVpdiBcXG1hdGhiZlx7dFx9IFxcXFxcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIFxcbmVnIHAgJlxcZXF1aXYgXFxtYXRoYmZce2NcfVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA2LiBEb3VibGUgTmVnYXRpdmUgbGF3c1xjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSA3LiBJZGVtcG90ZW50IGxhd3M6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTg4MFxmaS04ODBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgXFxcXCggXFxiZWdpblx7YWxpZ24qXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIHAgJlxcZXF1aXYgcCBcXFxcXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICAgICBwIFxcbG9yIHAgJlxcZXF1aXYgcFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSA4LiBVbml2ZXJzYWwgYm91bmQgbGF3c1xjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSA5LiBEZSBNb3JnYW4ncyBsYXdzXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIDEwLiBBYnNvcnB0aW9uIGxhd3NcY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpODgwXGZpLTg4MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lICAgICBcXFxcKCBcXGJlZ2luXHthbGlnbipcfVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgcCBcXGxvciAocCBcXGxhbmQgcSkgXFxlcXVpdiBwIFxcXFxcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgICAgIHAgXFxsYW5kIChwIFxcbG9yIHEpIFxcZXF1aXYgcFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgXFxlbmRce2FsaWduKlx9IFxcXFwpXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAxMS4gTmVnYXRpb25zIG9mIApcaSAqKgpcaTBcYiB0ClxpXGIwICoqClxpMCAgYW5kIApcaSAqKgpcaTBcYiBjClxpXGIwICoqXGNiMSBcdWxub25lIFwKfQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAALUP1Wq2AQAAAAAAAAAAAAA=</rtfd>
 <html ><![CDATA[1. Commutative laws
 2. Associative laws
 3. Distributive laws:
@@ -3381,6 +3471,8 @@ Chapter 2.5 covers some applications of what we've covered to (fairly theoretica
 <attribute name="Height" >2.48</attribute>
 <attribute name="Modified" >2026-09-05T09:46:25-07:00</attribute>
 <attribute name="Name" >specialization</attribute>
+<attribute name="Sentiment" >-0.6000000238</attribute>
+<attribute name="Sentiments" >-0.6</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >63</attribute>
 <attribute name="Ypos" >0</attribute>
@@ -5625,7 +5717,7 @@ Method:
 Common techniques:
 * transform left and right sides so that they are equivalent
 * transform one side so that it is equivalent to the other</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4ECQAAKwAAAAEAAAD8CAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCAkUChuKSQgYmUgYSBwcm9wZXJ0eSB0aGF0IGlzIGRlZmluZWQgZm9yIGludGVnZXJzICRuJCwgYW5kIGxldCAkYSQgYmUgYSBmaXhlZCBpbnRlZ2VyLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBTdXBwb3NlIHRoZSBmb2xsb3dpbmcgdHdvIHN0YXRlbWVudHMgYXJlIHRydWU6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAxLiAkUChuKSQgaXMgdHJ1ZS5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgMi4gRm9yIGV2ZXJ5IGludGVnZXIgJGsgPSBhJCwgaWYgJFAoaykkIGlzIHRydWUsIHRoZW4gJFAoayArIDEpJCBpcyB0cnVlLlxjYjEgXHVsbm9uZSBcClxwYXJkXHBhcmRlZnRhYjcyMFxzbDM2MFxzbG11bHQxXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcZXhwbmQwXGV4cG5kdHcwXGtlcm5pbmcwClx1bG5vbmUgVGhlbiAkUChuKSQgaXMgdHJ1ZSBmb3IgYWxsIGludGVnZXJzICRuIFx1YzBcdTg4MDUgIGEkLlxjYjEgXGtlcm5pbmcxXGV4cG5kMFxleHBuZHR3MCBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIE1ldGhvZDpcY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lICogU3RlcCAxIChiYXNpcyBzdGVwKTogc2hvdyB0aGF0ICRQKGEpJCBpcyB0cnVlLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAqIFN0ZXAgMiAoaW5kdWN0aXZlIHN0ZXApOlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcbGkxMzIwXGZpLTEzMjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgKiBpbmR1Y3RpdmUgaHlwb3RoZXNpczogU3VwcG9zZSB0aGF0ICRQKGspJCBpcyB0cnVlLCB3aGVyZSAkayQgaXMgYW55IGludGVnZXIgd2l0aCAkayBcXGdlIGEkLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgKiBzaG93IHRoYXQgJFAoayArIDEpJCBpcyB0cnVlXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTEzMjBcZmktMTMyMFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgQ29tbW9uIHRlY2huaXF1ZXM6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAqIHRyYW5zZm9ybSBsZWZ0IGFuZCByaWdodCBzaWRlcyBzbyB0aGF0IHRoZXkgYXJlIGVxdWl2YWxlbnRcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiB0cmFuc2Zvcm0gb25lIHNpZGUgc28gdGhhdCBpdCBpcyBlcXVpdmFsZW50IHRvIHRoZSBvdGhlcn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADxh81qtgEAAAAAAAAAAAAA</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4ECQAAKwAAAAEAAAD8CAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCAkUChuKSQgYmUgYSBwcm9wZXJ0eSB0aGF0IGlzIGRlZmluZWQgZm9yIGludGVnZXJzICRuJCwgYW5kIGxldCAkYSQgYmUgYSBmaXhlZCBpbnRlZ2VyLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBTdXBwb3NlIHRoZSBmb2xsb3dpbmcgdHdvIHN0YXRlbWVudHMgYXJlIHRydWU6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAxLiAkUChuKSQgaXMgdHJ1ZS5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgMi4gRm9yIGV2ZXJ5IGludGVnZXIgJGsgPSBhJCwgaWYgJFAoaykkIGlzIHRydWUsIHRoZW4gJFAoayArIDEpJCBpcyB0cnVlLlxjYjEgXHVsbm9uZSBcClxwYXJkXHBhcmRlZnRhYjcyMFxzbDM2MFxzbG11bHQxXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcZXhwbmQwXGV4cG5kdHcwXGtlcm5pbmcwClx1bG5vbmUgVGhlbiAkUChuKSQgaXMgdHJ1ZSBmb3IgYWxsIGludGVnZXJzICRuIFx1YzBcdTg4MDUgIGEkLlxjYjEgXGtlcm5pbmcxXGV4cG5kMFxleHBuZHR3MCBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTY2MFxmaS02NjBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIE1ldGhvZDpcY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lICogU3RlcCAxIChiYXNpcyBzdGVwKTogc2hvdyB0aGF0ICRQKGEpJCBpcyB0cnVlLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAqIFN0ZXAgMiAoaW5kdWN0aXZlIHN0ZXApOlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcbGkxMzIwXGZpLTEzMjBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAgICAgKiBpbmR1Y3RpdmUgaHlwb3RoZXNpczogU3VwcG9zZSB0aGF0ICRQKGspJCBpcyB0cnVlLCB3aGVyZSAkayQgaXMgYW55IGludGVnZXIgd2l0aCAkayBcXGdlIGEkLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAgICAgKiBzaG93IHRoYXQgJFAoayArIDEpJCBpcyB0cnVlXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTEzMjBcZmktMTMyMFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgQ29tbW9uIHRlY2huaXF1ZXM6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAqIHRyYW5zZm9ybSBsZWZ0IGFuZCByaWdodCBzaWRlcyBzbyB0aGF0IHRoZXkgYXJlIGVxdWl2YWxlbnRcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiB0cmFuc2Zvcm0gb25lIHNpZGUgc28gdGhhdCBpdCBpcyBlcXVpdmFsZW50IHRvIHRoZSBvdGhlcn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAABTr9VqtgEAAAAAAAAAAAAA</rtfd>
 <html ><![CDATA[Let $P(n)$ be a property that is defined for integers $n$, and let $a$ be a fixed integer.
 Suppose the following two statements are true:
 1. $P(n)$ is true.
@@ -5791,7 +5883,7 @@ Intuitive explanation:
 <attribute name="Ypos" >0</attribute>
 <text >* Chapter 8.2: 1, 3, 6, 9, 10, 17, 19, 27, 31, 34, 35, 36, 43, 48, 51
 * Chapter 8.5: 1, 4, 5, 7, 11, 13, 15, 16, 22, 23, 31, 39, 40, 45</text>
-<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5QAgAAKwAAAAEAAABIAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSAqIENoYXB0ZXIgOC4yOiAxLCAzLCA2LCA5LCAxMCwgMTcsIDE5LCAyNywgMzEsIDM0LCAzNSwgMzYsIDQzLCA0OCwgNTEKXGZzMjggXGNiMSBcdWxub25lIFwKClxmczM2IFxjYjMgXHVsbm9uZSAqIENoYXB0ZXIgOC41OiAxLCA0LCA1LCA3LCAxMSwgMTMsIDE1LCAxNiwgMjIsIDIzLCAzMSwgMzksIDQwLCA0NX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAiDs9qtgEAAAAAAAAAAAAA</rtfd>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5QAgAAKwAAAAEAAABIAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSAqIENoYXB0ZXIgOC4yOiAxLCAzLCA2LCA5LCAxMCwgMTcsIDE5LCAyNywgMzEsIDM0LCAzNSwgMzYsIDQzLCA0OCwgNTEKXGZzMjggXGNiMSBcdWxub25lIFwKClxmczM2IFxjYjMgXHVsbm9uZSAqIENoYXB0ZXIgOC41OiAxLCA0LCA1LCA3LCAxMSwgMTMsIDE1LCAxNiwgMjIsIDIzLCAzMSwgMzksIDQwLCA0NX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAjUdVqtgEAAAAAAAAAAAAA</rtfd>
 <html ><![CDATA[* Chapter 8.2: 1, 3, 6, 9, 10, 17, 19, 27, 31, 34, 35, 36, 43, 48, 51
 * Chapter 8.5: 1, 4, 5, 7, 11, 13, 15, 16, 22, 23, 31, 39, 40, 45]]></html>
 </item>
@@ -5849,6 +5941,100 @@ Be familiar with the definitions *Hasse Diagram*, *total order*, *chain*, *maxim
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >58.5</attribute>
 <attribute name="Ypos" >0</attribute>
+<item ID="1792251715" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-17T08:41:54-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T08:58:52-07:00</attribute>
+<attribute name="Name" >inverse relations</attribute>
+<attribute name="Sentiment" >-0.5142857305</attribute>
+<attribute name="Sentiments" >0;-0.6;-0.4;-0.6;-0.6;-0.6;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >108</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Let $R$ be a relation from $A$ to $B$:
+\\[
+R^{-1} = {(y, x) \in B \times A | (x, y) \in R }
+\\]
+
+For only one set:
+\\[
+R^{-1} = \{ (y, x) \in A \times A | (x, y) \in R \}.
+\\]
+or equivalently 
+\\[
+\forall u, v \in A, v \mathrel{R^{-1}} u \iff u \mathrel{R} v.
+\\]</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7rAwAAKwAAAAEAAADjAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCAkUiQgYmUgYSByZWxhdGlvbiBmcm9tICRBJCB0byAkQiQ6XGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcXFxbXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFJeXHstMVx9ID0gXHsoeSwgeCkgXFxpbiBCIFxcdGltZXMgQSB8ICh4LCB5KSBcXGluIFIgXH1cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgXFxcXF1cY2IxIFx1bG5vbmUgXApcClxjYjMgXHVsbm9uZSBGb3Igb25seSBvbmUgc2V0OlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBcXFxcW1xjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBSXlx7LTFcfSA9IFxcXHsgKHksIHgpIFxcaW4gQSBcXHRpbWVzIEEgfCAoeCwgeSkgXFxpbiBSIFxcXH0uXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIFxcXFxdXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIG9yIGVxdWl2YWxlbnRseSBcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgXFxcXFtcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgXFxmb3JhbGwgdSwgdiBcXGluIEEsIHYgXFxtYXRocmVsXHtSXlx7LTFcfVx9IHUgXFxpZmYgdSBcXG1hdGhyZWxce1JcfSB2LlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBcXFxcXX0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADVL9RqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[Let $R$ be a relation from $A$ to $B$:
+\\[
+R^{-1} = {(y, x) \in B \times A | (x, y) \in R }
+\\]
+
+For only one set:
+\\[
+R^{-1} = \{ (y, x) \in A \times A | (x, y) \in R \}.
+\\]
+or equivalently 
+\\[
+\forall u, v \in A, v \mathrel{R^{-1}} u \iff u \mathrel{R} v.
+\\] ]]></html>
+</item>
+<item ID="1792071499" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-15T06:38:18-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-15T06:44:11-07:00</attribute>
+<attribute name="Name" >reflexive</attribute>
+<attribute name="Sentiment" >-0.4500000142</attribute>
+<attribute name="Sentiments" >-0.2;-0.4;-0.6;-0.6</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >99</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >* Each element is related to itself.
+* $R$ is reflexive if, and only if, for every $x \in A, x\,R\,X$.
+* $R$ is reflexive $\iff$ for every $x$ in $A$, $(x, x) \in R$.
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4pAwAAKwAAAAEAAAAhAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDU2MFx0eDExMjBcdHgxNjgwXHR4MjI0MFx0eDI4MDBcdHgzMzYwXHR4MzkyMFx0eDQ0ODBcdHg1MDQwXHR4NTYwMFx0eDYxNjBcdHg2NzIwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lICogRWFjaCBlbGVtZW50IGlzIHJlbGF0ZWQgdG8gaXRzZWxmLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcbGk0NDBcZmktNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgKiAkUiQgaXMgcmVmbGV4aXZlIGlmLCBhbmQgb25seSBpZiwgZm9yIGV2ZXJ5ICR4IFxcaW4gQSwgeFxcLFJcXCxYJC5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiAkUiQgaXMgcmVmbGV4aXZlICRcXGlmZiQgZm9yIGV2ZXJ5ICR4JCBpbiAkQSQsICQoeCwgeCkgXFxpbiBSJC5cY2IxIFx1bG5vbmUgXAp9AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAAOqnVarYBAAAAAAAAAAAAAA==</rtfd>
+<html ><![CDATA[* Each element is related to itself.
+* $R$ is reflexive if, and only if, for every $x \in A, x\,R\,X$.
+* $R$ is reflexive $\iff$ for every $x$ in $A$, $(x, x) \in R$.
+]]></html>
+</item>
+<item ID="1792071485" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-15T06:38:04-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-15T06:48:20-07:00</attribute>
+<attribute name="Name" >symmetric</attribute>
+<attribute name="Sentiment" >-0.7000000104</attribute>
+<attribute name="Sentiments" >-0.8;-0.4;-0.8;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >94.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >* If any one element is related to any other element, then the second element is related to the first.
+* Let R be a relation on a set A.  $R$ is symmetric if, and only if, for every element $x, y \in A$, if $x R y$, then $y\,R\,x$.
+* $R$ is symmetric $\iff$ for every $x$ and $y$ in $A$, if $(x, y) \in R$, then $(y, x) \in R$.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4jAwAAKwAAAAEAAAAbAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSAqIElmIGFueSBvbmUgZWxlbWVudCBpcyByZWxhdGVkIHRvIGFueSBvdGhlciBlbGVtZW50LCB0aGVuIHRoZSBzZWNvbmQgZWxlbWVudCBpcyByZWxhdGVkIHRvIHRoZSBmaXJzdC5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiBMZXQgUiBiZSBhIHJlbGF0aW9uIG9uIGEgc2V0IEEuICAkUiQgaXMgc3ltbWV0cmljIGlmLCBhbmQgb25seSBpZiwgZm9yIGV2ZXJ5IGVsZW1lbnQgJHgsIHkgXFxpbiBBJCwgaWYgJHggUiB5JCwgdGhlbiAkeVxcLFJcXCx4JC5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiAkUiQgaXMgc3ltbWV0cmljICRcXGlmZiQgZm9yIGV2ZXJ5ICR4JCBhbmQgJHkkIGluICRBJCwgaWYgJCh4LCB5KSBcXGluIFIkLCB0aGVuICQoeSwgeCkgXFxpbiBSJC59AQAAACMAAAABAAAABwAAAFRYVC5ydGYQAAAA3i/UarYBAAAAAAAAAAAAAA==</rtfd>
+<html ><![CDATA[* If any one element is related to any other element, then the second element is related to the first.
+* Let R be a relation on a set A.  $R$ is symmetric if, and only if, for every element $x, y \in A$, if $x R y$, then $y\,R\,x$.
+* $R$ is symmetric $\iff$ for every $x$ and $y$ in $A$, if $(x, y) \in R$, then $(y, x) \in R$.]]></html>
+</item>
+<item ID="1792071506" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-15T06:38:25-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-15T06:54:03-07:00</attribute>
+<attribute name="Name" >transitive</attribute>
+<attribute name="Sentiment" >-0.450000003</attribute>
+<attribute name="Sentiments" >0.6;-0.6;-0.8;-1</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >103.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >* If any one element is related to a second and that second element is related to a third, then the first element is related to the third.
+* Let $R$ be a relation on a set $A$.  $R$ is transitive if, and only if, for every $x$, $y$, $z$ in $A$, if $x\,R\,y$ and $y\,R\,z$, then $x\,R\,z$.
+* $R$ is transitive $\iff$ for every $x$, $y$, $z$ in $A$, **if** $(x, y) \in R$ and $(y, z) \in R$, then $(x, z) \in R$.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC70AwAAKwAAAAEAAADsAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcZjBcZnMzNiBcY2YyIFxjYjMgXHVsbm9uZSAqIElmIGFueSBvbmUgZWxlbWVudCBpcyByZWxhdGVkIHRvIGEgc2Vjb25kIGFuZCB0aGF0IHNlY29uZCBlbGVtZW50IGlzIHJlbGF0ZWQgdG8gYSB0aGlyZCwgdGhlbiB0aGUgZmlyc3QgZWxlbWVudCBpcyByZWxhdGVkIHRvIHRoZSB0aGlyZC5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiBMZXQgJFIkIGJlIGEgcmVsYXRpb24gb24gYSBzZXQgJEEkLiAgJFIkIGlzIHRyYW5zaXRpdmUgaWYsIGFuZCBvbmx5IGlmLCBmb3IgZXZlcnkgJHgkLCAkeSQsICR6JCBpbiAkQSQsIGlmICR4XFwsUlxcLHkkIGFuZCAkeVxcLFJcXCx6JCwgdGhlbiAkeFxcLFJcXCx6JC5cY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXGxpNDQwXGZpLTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcaSBcY2YyIFxjYjMgXHVsbm9uZSAqICRSJCBpcyB0cmFuc2l0aXZlICRcXGlmZiQgZm9yIGV2ZXJ5ICR4JCwgJHkkLCAkeiQgaW4gJEEkLCAqKmlmKgpcaTBcYiAqClxiMCAgJCh4LCB5KSBcXGluIFIkIGFuZCAkKHksIHopIFxcaW4gUiQsIHRoZW4gJCh4LCB6KSBcXGluIFIkLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAD4L9RqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[* If any one element is related to a second and that second element is related to a third, then the first element is related to the third.
+* Let $R$ be a relation on a set $A$.  $R$ is transitive if, and only if, for every $x$, $y$, $z$ in $A$, if $x\,R\,y$ and $y\,R\,z$, then $x\,R\,z$.
+* $R$ is transitive $\iff$ for every $x$, $y$, $z$ in $A$, **if** $(x, y) \in R$ and $(y, z) \in R$, then $(x, z) \in R$.]]></html>
+</item>
 <item ID="1791954127" Creator="Robert Hamrick" proto="ModuleDefinition" >
 <attribute name="Created" >2026-10-13T22:02:06-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
@@ -5858,73 +6044,368 @@ Be familiar with the definitions *Hasse Diagram*, *total order*, *chain*, *maxim
 <attribute name="Xpos" >63</attribute>
 <attribute name="Ypos" >0</attribute>
 </item>
+<item ID="1792290812" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-17T19:33:31-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T19:37:46-07:00</attribute>
+<attribute name="Name" >antisymmetry</attribute>
+<attribute name="Sentiment" >-0.7000000179</attribute>
+<attribute name="Sentiments" >-0.8;-0.6;-0.6;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >112.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Let $R$ be a relation on a set $A$.
+
+$R$ is **antisymmetric** if, and only if, for every $a$ and $b$ in $A$, if $a \mathrel{R} b$ and $b \mathrel{R} a$ \, then $a = b$.
+
+$R$ is **not antisymmetric** if, and only if, there are elements $a$ and $b$ in $A$ such that $a \mathrel{R} b$ and $b \mathrel{R} a$, but $a \ne b$.
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5VAwAAKwAAAAEAAABNAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCAkUiQgYmUgYSByZWxhdGlvbiBvbiBhIHNldCAkQSQuXGNiMSBcdWxub25lIFwKXApcY2IzIFx1bG5vbmUgJFIkIGlzIApcaSAqKgpcaTBcYiBhbnRpc3ltbWV0cmljClxpXGIwICoqClxpMCAgaWYsIGFuZCBvbmx5IGlmLCBmb3IgZXZlcnkgJGEkIGFuZCAkYiQgaW4gJEEkLCBpZiAkYSBcXG1hdGhyZWxce1JcfSBiJCBhbmQgJGIgXFxtYXRocmVsXHtSXH0gYSQgXFwsIHRoZW4gJGEgPSBiJC5cY2IxIFx1bG5vbmUgXApcClxjYjMgXHVsbm9uZSAkUiQgaXMgClxpICoqClxpMFxiIG5vdCBhbnRpc3ltbWV0cmljClxpXGIwICoqClxpMCAgaWYsIGFuZCBvbmx5IGlmLCB0aGVyZSBhcmUgZWxlbWVudHMgJGEkIGFuZCAkYiQgaW4gJEEkIHN1Y2ggdGhhdCAkYSBcXG1hdGhyZWxce1JcfSBiJCBhbmQgJGIgXFxtYXRocmVsXHtSXH0gYSQsIGJ1dCAkYSBcXG5lIGIkLlxjYjEgXHVsbm9uZSBcCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAC7qtVqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[Let $R$ be a relation on a set $A$.
+
+$R$ is **antisymmetric** if, and only if, for every $a$ and $b$ in $A$, if $a \mathrel{R} b$ and $b \mathrel{R} a$ \, then $a = b$.
+
+$R$ is **not antisymmetric** if, and only if, there are elements $a$ and $b$ in $A$ such that $a \mathrel{R} b$ and $b \mathrel{R} a$, but $a \ne b$.
+]]></html>
+</item>
+<item ID="1792291345" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-17T19:42:24-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-18T16:37:49-07:00</attribute>
+<attribute name="Name" >partial order relations</attribute>
+<attribute name="Sentiment" >-0.5750000179</attribute>
+<attribute name="Sentiments" >-0.6;-0.6;-0.4;-0.4;-0.6;-0.6;-0.6;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >117</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Let $R$ be a relation defined on a set $A$.
+
+$R$ is a **partial order relation** if, and only if, $R$ is reflexive, antisymmetric, and transitive.
+
+Two fundamental partial order relations are
+* the &quot;less than or equal to&quot; relations of a set of real numbers and 
+* the &quot;subset&quot; relation on a set of sets.
+
+My notes:
+* partial order relations are &quot;acyclic&quot; (ignoring loops) because antisymmetry rules out cycles of length 2 and transitivity rules out loops of length $\ge 3$.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5BBwAAKwAAAAEAAAA5BwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCAkUiQgYmUgYSByZWxhdGlvbiBkZWZpbmVkIG9uIGEgc2V0ICRBJC5cY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAkUiQgaXMgYSAKXGkgKioKXGkwXGIgcGFydGlhbCBvcmRlciByZWxhdGlvbgpcaVxiMCAqKgpcaTAgIGlmLCBhbmQgb25seSBpZiwgJFIkIGlzIHJlZmxleGl2ZSwgYW50aXN5bW1ldHJpYywgYW5kIHRyYW5zaXRpdmUuClxpIFxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwCgpcaTAgXGNmMiBcY2IzIFx1bG5vbmUgVHdvIGZ1bmRhbWVudGFsIHBhcnRpYWwgb3JkZXIgcmVsYXRpb25zIGFyZVxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcbGk0NDBcZmktNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgKiB0aGUgImxlc3MgdGhhbiBvciBlcXVhbCB0byIgcmVsYXRpb25zIG9mIGEgc2V0IG9mIHJlYWwgbnVtYmVycyBhbmQgXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICogdGhlICJzdWJzZXQiIHJlbGF0aW9uIG9uIGEgc2V0IG9mIHNldHMuXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIE15IG5vdGVzOlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcbGk0NDBcZmktNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgKiBwYXJ0aWFsIG9yZGVyIHJlbGF0aW9ucyBhcmUgImFjeWNsaWMiIChpZ25vcmluZyBsb29wcykgYmVjYXVzZSBhbnRpc3ltbWV0cnkgcnVsZXMgb3V0IGN5Y2xlcyBvZiBsZW5ndGggMiBhbmQgdHJhbnNpdGl2aXR5IHJ1bGVzIG91dCBsb29wcyBvZiBsZW5ndGggJFxcZ2UgMyQufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAJyo1Wq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[Let $R$ be a relation defined on a set $A$.
+
+$R$ is a **partial order relation** if, and only if, $R$ is reflexive, antisymmetric, and transitive.
+
+Two fundamental partial order relations are
+* the "less than or equal to" relations of a set of real numbers and 
+* the "subset" relation on a set of sets.
+
+My notes:
+* partial order relations are "acyclic" (ignoring loops) because antisymmetry rules out cycles of length 2 and transitivity rules out loops of length $\ge 3$.]]></html>
+</item>
+<item ID="1792291778" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-17T19:49:37-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-17T20:06:00-07:00</attribute>
+<attribute name="Name" >\preceq</attribute>
+<attribute name="Sentiment" >-0.2666666706</attribute>
+<attribute name="Sentiments" >0.6;-0.8;-0.6</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >121.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >$x \preceq y$: &quot;$x$ is less than or equal to $y$&quot; or &quot;$y$ is greater than or equal to $x$.&quot;
+
+Used to refer to a general partial order relation because of the paradigmatic role played by the $\ge$ relation in the study of partial order relations.
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6YAgAAKwAAAAEAAACQAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lICR4IFxccHJlY2VxIHkkOiAiJHgkIGlzIGxlc3MgdGhhbiBvciBlcXVhbCB0byAkeSQiIG9yICIkeSQgaXMgZ3JlYXRlciB0aGFuIG9yIGVxdWFsIHRvICR4JC4iXGNiMSBcClxjYjMgXApVc2VkIHRvIHJlZmVyIHRvIGEgZ2VuZXJhbCBwYXJ0aWFsIG9yZGVyIHJlbGF0aW9uIGJlY2F1c2Ugb2YgdGhlIHBhcmFkaWdtYXRpYyByb2xlIHBsYXllZCBieSB0aGUgJFxcZ2UkIHJlbGF0aW9uIGluIHRoZSBzdHVkeSBvZiBwYXJ0aWFsIG9yZGVyIHJlbGF0aW9ucy5cCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAACYN9RqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[$x \preceq y$: "$x$ is less than or equal to $y$" or "$y$ is greater than or equal to $x$."
+
+Used to refer to a general partial order relation because of the paradigmatic role played by the $\ge$ relation in the study of partial order relations.
+]]></html>
+</item>
+<item ID="1792292763" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-17T20:06:02-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-18T16:18:51-07:00</attribute>
+<attribute name="Name" >lexicographic order</attribute>
+<attribute name="Sentiment" >-0.7692307784</attribute>
+<attribute name="Sentiments" >-0.4;-0.6;-0.4;-0.8;-0.8;-0.8;-0.6;-1;-1;-0.8;-0.8;-1;-1</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >126</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Let $A$ be a set with a partial order relation $R$,
+and let $S$ be a set of strings over $A$.
+Define a relation $\preceq$ on $S$ as follows:
+
+Let $s$ and $t$ be any strings in $S$ of lengths $m$ and $n$, respectively,
+where $m$ and $n$ are positive integers,
+and let $s_m$ and $t_m$ be the characters in the $m$-th position for $s$ and $t$, respectively.
+
+1. If $m \le n$ and the first $m$ characters of $s$ and $t$ are the same, then $s \preceq t$.  [String s is substring of t.]
+2. If the first $k - 1$ characters in $s$ and $t$ are the same, $s_k \mathrel{R} t_k$, and $s_k \ne t_k$, then $s \preceq t$.  [Compare first different character using R.]
+3. If $\lambda$ is the null string then $\lambda \preceq s$. [Empty string first.]
+
+If no strings are related by $\preceq$ other than by these three conditions,
+then $\preceq$ is a partial order relation on $S$.
+
+The partial order relation of $\preceq$ on $S$ is called **lexicographic order for $S$** that corresponds to the partial order $R$ on $A$.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6pBgAAKwAAAAEAAAChBgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCAkQSQgYmUgYSBzZXQgd2l0aCBhIHBhcnRpYWwgb3JkZXIgcmVsYXRpb24gJFIkLFwKYW5kIGxldCAkUyQgYmUgYSBzZXQgb2Ygc3RyaW5ncyBvdmVyICRBJC5cCkRlZmluZSBhIHJlbGF0aW9uICRcXHByZWNlcSQgb24gJFMkIGFzIGZvbGxvd3M6XApcCkxldCAkcyQgYW5kICR0JCBiZSBhbnkgc3RyaW5ncyBpbiAkUyQgb2YgbGVuZ3RocyAkbSQgYW5kICRuJCwgcmVzcGVjdGl2ZWx5LFwKd2hlcmUgJG0kIGFuZCAkbiQgYXJlIHBvc2l0aXZlIGludGVnZXJzLFwKYW5kIGxldCAkcwpcaSBfbSQgYW5kICR0XwpcaTAgbSQgYmUgdGhlIGNoYXJhY3RlcnMgaW4gdGhlICRtJC10aCBwb3NpdGlvbiBmb3IgJHMkIGFuZCAkdCQsIHJlc3BlY3RpdmVseS5cY2IxIFwKXGNiMyBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcbGk2NjBcZmktNjYwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiAxLiBJZiAkbSBcXGxlIG4kIGFuZCB0aGUgZmlyc3QgJG0kIGNoYXJhY3RlcnMgb2YgJHMkIGFuZCAkdCQgYXJlIHRoZSBzYW1lLCB0aGVuICRzIFxccHJlY2VxIHQkLiAgW1N0cmluZyBzIGlzIHN1YnN0cmluZyBvZiB0Ll1cY2IxIFwKXGNiMyAyLiBJZiB0aGUgZmlyc3QgJGsgLSAxJCBjaGFyYWN0ZXJzIGluICRzJCBhbmQgJHQkIGFyZSB0aGUgc2FtZSwgJHMKXGkgX2sgXFxtYXRocmVsXHtSXH0gdF8KXGkwIGskLCBhbmQgJHMKXGkgX2sgXFxuZSB0XwpcaTAgayQsIHRoZW4gJHMgXFxwcmVjZXEgdCQuICBbQ29tcGFyZSBmaXJzdCBkaWZmZXJlbnQgY2hhcmFjdGVyIHVzaW5nIFIuXVwKMy4gSWYgJFxcbGFtYmRhJCBpcyB0aGUgbnVsbCBzdHJpbmcgdGhlbiAkXFxsYW1iZGEgXFxwcmVjZXEgcyQuIFtFbXB0eSBzdHJpbmcgZmlyc3QuXVwKXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBJZiBubyBzdHJpbmdzIGFyZSByZWxhdGVkIGJ5ICRcXHByZWNlcSQgb3RoZXIgdGhhbiBieSB0aGVzZSB0aHJlZSBjb25kaXRpb25zLFwKdGhlbiAkXFxwcmVjZXEkIGlzIGEgcGFydGlhbCBvcmRlciByZWxhdGlvbiBvbiAkUyQuXApcClRoZSBwYXJ0aWFsIG9yZGVyIHJlbGF0aW9uIG9mICRcXHByZWNlcSQgb24gJFMkIGlzIGNhbGxlZCAKXGkgKioKXGkwXGIgbGV4aWNvZ3JhcGhpYyBvcmRlciBmb3IgJFMkClxpXGIwICoqClxpMCAgdGhhdCBjb3JyZXNwb25kcyB0byB0aGUgcGFydGlhbCBvcmRlciAkUiQgb24gJEEkLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADbU9VqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[Let $A$ be a set with a partial order relation $R$,
+and let $S$ be a set of strings over $A$.
+Define a relation $\preceq$ on $S$ as follows:
+
+Let $s$ and $t$ be any strings in $S$ of lengths $m$ and $n$, respectively,
+where $m$ and $n$ are positive integers,
+and let $s_m$ and $t_m$ be the characters in the $m$-th position for $s$ and $t$, respectively.
+
+1. If $m \le n$ and the first $m$ characters of $s$ and $t$ are the same, then $s \preceq t$.  [String s is substring of t.]
+2. If the first $k - 1$ characters in $s$ and $t$ are the same, $s_k \mathrel{R} t_k$, and $s_k \ne t_k$, then $s \preceq t$.  [Compare first different character using R.]
+3. If $\lambda$ is the null string then $\lambda \preceq s$. [Empty string first.]
+
+If no strings are related by $\preceq$ other than by these three conditions,
+then $\preceq$ is a partial order relation on $S$.
+
+The partial order relation of $\preceq$ on $S$ is called **lexicographic order for $S$** that corresponds to the partial order $R$ on $A$.]]></html>
+</item>
 <item ID="1791954193" Creator="Robert Hamrick" proto="ModuleDefinition" >
 <attribute name="Created" >2026-10-13T22:03:12-07:00</attribute>
-<attribute name="DominantLanguage" >it</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-13T22:03:12-07:00</attribute>
+<attribute name="Modified" >2026-10-17T20:14:32-07:00</attribute>
 <attribute name="NLNames" >Hasse diagram</attribute>
 <attribute name="Name" >Hasse diagram</attribute>
-<attribute name="Sentiment" >0.200000003</attribute>
-<attribute name="Sentiments" >0.2</attribute>
+<attribute name="Sentiment" >-0.4461538551</attribute>
+<attribute name="Sentiments" >0.2;-0.8;-0.2;-0.8;0.6;-0.6;-0.2;-0.6;-0.8;-0.4;-0.8;-0.6;-0.8</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >67.5</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >Take a directed graph of a partial order relation:
+* loop at every vertex
+* all other arrows point upward
+* transitive
+
+Then eliminate:
+* the loops at all the vertices
+* all arrows whose existence is implied by the transitive property
+* the direction indicators on the arrows
+
+To recover the directed graph:
+* reinsert the direction markers on the arrows
+* add loops at each vertex
+* add implied transitive arrows.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5UBgAAKwAAAAEAAABMBgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIFRha2UgYSBkaXJlY3RlZCBncmFwaCBvZiBhIHBhcnRpYWwgb3JkZXIgcmVsYXRpb246XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAqIGxvb3AgYXQgZXZlcnkgdmVydGV4XGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICogYWxsIG90aGVyIGFycm93cyBwb2ludCB1cHdhcmRcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKiB0cmFuc2l0aXZlXGNiMSBcdWxub25lIFwKXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgVGhlbiBlbGltaW5hdGU6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAqIHRoZSBsb29wcyBhdCBhbGwgdGhlIHZlcnRpY2VzXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICogYWxsIGFycm93cyB3aG9zZSBleGlzdGVuY2UgaXMgaW1wbGllZCBieSB0aGUgdHJhbnNpdGl2ZSBwcm9wZXJ0eVxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAqIHRoZSBkaXJlY3Rpb24gaW5kaWNhdG9ycyBvbiB0aGUgYXJyb3dzXGNiMSBcdWxub25lIFwKXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgVG8gcmVjb3ZlciB0aGUgZGlyZWN0ZWQgZ3JhcGg6XGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxsaTQ0MFxmaS00NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSAqIHJlaW5zZXJ0IHRoZSBkaXJlY3Rpb24gbWFya2VycyBvbiB0aGUgYXJyb3dzXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICogYWRkIGxvb3BzIGF0IGVhY2ggdmVydGV4XGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lICogYWRkIGltcGxpZWQgdHJhbnNpdGl2ZSBhcnJvd3MufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAKfy1Gq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[Take a directed graph of a partial order relation:
+* loop at every vertex
+* all other arrows point upward
+* transitive
+
+Then eliminate:
+* the loops at all the vertices
+* all arrows whose existence is implied by the transitive property
+* the direction indicators on the arrows
+
+To recover the directed graph:
+* reinsert the direction markers on the arrows
+* add loops at each vertex
+* add implied transitive arrows.]]></html>
+</item>
+<item ID="1792293436" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-17T20:17:15-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-18T09:20:35-07:00</attribute>
+<attribute name="Name" >comparable, noncomparable</attribute>
+<attribute name="Sentiment" >-0.8750000075</attribute>
+<attribute name="Sentiments" >-1;-1;-1;-0.8;-0.8;-0.6;-1;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >130.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Suppose $\preceq$ is a partial order relation on set $A$.
+Elements $a$ and $b$ of $A$ are said to be **comparable** if, and only if, either $a \preceq b$ or $b \preceq a$.
+Otherwise, $a$ and $b$ are called **noncomparable**.
+
+Comparable example:  given any two numbers $x$ and $y$, either $x \le y$ or $y \le x$.  $x$ and $y$ are comparable.
+
+Noncomparable example: Let $A = \{a, b\}$ and $B = \{b, c\}$.
+Then $A \nsubseteq B$ and $B \nsubseteq A$.  $A$ and $B$ are noncomparable.
+
+When all the elements of a partial order relation are comparable, the relation is called *total order*.
+
+</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC5jBwAAKwAAAAEAAABbBwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIFN1cHBvc2UgJFxccHJlY2VxJCBpcyBhIHBhcnRpYWwgb3JkZXIgcmVsYXRpb24gb24gc2V0ICRBJC5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgRWxlbWVudHMgJGEkIGFuZCAkYiQgb2YgJEEkIGFyZSBzYWlkIHRvIGJlIApcaSAqKgpcaTBcYiBjb21wYXJhYmxlClxpXGIwICoqClxpMCAgaWYsIGFuZCBvbmx5IGlmLCBlaXRoZXIgJGEgXFxwcmVjZXEgYiQgb3IgJGIgXFxwcmVjZXEgYSQuXGNiMSBcdWxub25lIFwKXGNiMyBcdWxub25lIE90aGVyd2lzZSwgJGEkIGFuZCAkYiQgYXJlIGNhbGxlZCAKXGkgKioKXGkwXGIgbm9uY29tcGFyYWJsZQpcaVxiMCAqKgpcaTAgLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIENvbXBhcmFibGUgZXhhbXBsZTogIGdpdmVuIGFueSB0d28gbnVtYmVycyAkeCQgYW5kICR5JCwgZWl0aGVyICR4IFxcbGUgeSQgb3IgJHkgXFxsZSB4JC4gICR4JCBhbmQgJHkkIGFyZSBjb21wYXJhYmxlLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIE5vbmNvbXBhcmFibGUgZXhhbXBsZTogTGV0ICRBID0gXFxce2EsIGJcXFx9JCBhbmQgJEIgPSBcXFx7YiwgY1xcXH0kLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBUaGVuICRBIFxcbnN1YnNldGVxIEIkIGFuZCAkQiBcXG5zdWJzZXRlcSBBJC4gICRBJCBhbmQgJEIkIGFyZSBub25jb21wYXJhYmxlLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIFdoZW4gYWxsIHRoZSBlbGVtZW50cyBvZiBhIHBhcnRpYWwgb3JkZXIgcmVsYXRpb24gYXJlIGNvbXBhcmFibGUsIHRoZSByZWxhdGlvbiBpcyBjYWxsZWQgClxpICp0b3RhbCBvcmRlcioKXGkwIC5cY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcCn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADWXtZqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[Suppose $\preceq$ is a partial order relation on set $A$.
+Elements $a$ and $b$ of $A$ are said to be **comparable** if, and only if, either $a \preceq b$ or $b \preceq a$.
+Otherwise, $a$ and $b$ are called **noncomparable**.
+
+Comparable example:  given any two numbers $x$ and $y$, either $x \le y$ or $y \le x$.  $x$ and $y$ are comparable.
+
+Noncomparable example: Let $A = \{a, b\}$ and $B = \{b, c\}$.
+Then $A \nsubseteq B$ and $B \nsubseteq A$.  $A$ and $B$ are noncomparable.
+
+When all the elements of a partial order relation are comparable, the relation is called *total order*.
+
+]]></html>
 </item>
 <item ID="1791954201" Creator="Robert Hamrick" proto="ModuleDefinition" >
 <attribute name="Created" >2026-10-13T22:03:20-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-13T22:03:20-07:00</attribute>
+<attribute name="Modified" >2026-10-17T20:21:06-07:00</attribute>
 <attribute name="Name" >total order</attribute>
-<attribute name="Sentiment" >-0.6000000238</attribute>
-<attribute name="Sentiments" >-0.6</attribute>
+<attribute name="Sentiment" >-0.6500000209</attribute>
+<attribute name="Sentiments" >-0.6;-0.6;-0.6;-0.8</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >72</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >If $R$ is a partial order relation on $A$,
+and for any two elements $a$ and $b$ in $A$ either $a \mathrel{R} b$ or $b \mathrel{R} a$,
+then $R$ is a **total order relation** on $A$.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6aAgAAKwAAAAEAAACSAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIElmICRSJCBpcyBhIHBhcnRpYWwgb3JkZXIgcmVsYXRpb24gb24gJEEkLFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBhbmQgZm9yIGFueSB0d28gZWxlbWVudHMgJGEkIGFuZCAkYiQgaW4gJEEkIGVpdGhlciAkYSBcXG1hdGhyZWxce1JcfSBiJCBvciAkYiBcXG1hdGhyZWxce1JcfSBhJCxcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgdGhlbiAkUiQgaXMgYSAKXGkgKioKXGkwXGIgdG90YWwgb3JkZXIgcmVsYXRpb24KXGlcYjAgKioKXGkwICBvbiAkQSQufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAE0k1mq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[If $R$ is a partial order relation on $A$,
+and for any two elements $a$ and $b$ in $A$ either $a \mathrel{R} b$ or $b \mathrel{R} a$,
+then $R$ is a **total order relation** on $A$.]]></html>
+</item>
+<item ID="1792340653" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-18T09:24:12-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-18T09:26:27-07:00</attribute>
+<attribute name="Name" >partially ordered set</attribute>
+<attribute name="Sentiment" >-0.8000000119</attribute>
+<attribute name="Sentiments" >-0.6;-0.8;-1;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >139.5</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >A set $A$ is called a **partially ordered set** (or **poset**) wrt a relation $\preceq$
+if, and only if, $\preceq$ is a partial order relation on $A$, e.g. with $\le$ or $\subseteq$.
+
+Any subset of a partially ordered set is partially ordered.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC67AgAAKwAAAAEAAACzAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEEgc2V0ICRBJCBpcyBjYWxsZWQgYSAKXGkgKioKXGkwXGIgcGFydGlhbGx5IG9yZGVyZWQgc2V0ClxpXGIwICoqClxpMCAgKG9yIApcaSAqKgpcaTBcYiBwb3NldApcaVxiMCAqKgpcaTAgKSB3cnQgYSByZWxhdGlvbiAkXFxwcmVjZXEkXAppZiwgYW5kIG9ubHkgaWYsICRcXHByZWNlcSQgaXMgYSBwYXJ0aWFsIG9yZGVyIHJlbGF0aW9uIG9uICRBJCwgZS5nLiB3aXRoICRcXGxlJCBvciAkXFxzdWJzZXRlcSQuXApcCkFueSBzdWJzZXQgb2YgYSBwYXJ0aWFsbHkgb3JkZXJlZCBzZXQgaXMgcGFydGlhbGx5IG9yZGVyZWQufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAADPz1Gq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[A set $A$ is called a **partially ordered set** (or **poset**) wrt a relation $\preceq$
+if, and only if, $\preceq$ is a partial order relation on $A$, e.g. with $\le$ or $\subseteq$.
+
+Any subset of a partially ordered set is partially ordered.]]></html>
 </item>
 <item ID="1791954204" Creator="Robert Hamrick" proto="ModuleDefinition" >
 <attribute name="Created" >2026-10-13T22:03:23-07:00</attribute>
-<attribute name="DominantLanguage" >fr</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-13T22:03:23-07:00</attribute>
+<attribute name="Modified" >2026-10-18T09:15:20-07:00</attribute>
 <attribute name="Name" >chain</attribute>
-<attribute name="Sentiment" >0.200000003</attribute>
-<attribute name="Sentiments" >0.2</attribute>
+<attribute name="Sentiment" >-0.5714285821</attribute>
+<attribute name="Sentiments" >0.2;-1;-0.8;-0.6;-0.6;-0.8;-0.4</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >76.5</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >A set that is partially ordered but not totally ordered may have totally ordered subsets.  Such subsets are called *chains*.
+
+Let $A$ be a set that is partially ordered with respect to a relation $\preceq$.
+A subset $B$ of $A$ is called a **chain** if, and only if
+the elements in each pair of elements in $B$ are comparable.
+($a \preceq b$ or $b \preceq a$ for every $a$ and $b$ in $B$.)
+
+The **length of a chain** is one less than the number of elements in the chain.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC7zBAAAKwAAAAEAAADrBAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEEgc2V0IHRoYXQgaXMgcGFydGlhbGx5IG9yZGVyZWQgYnV0IG5vdCB0b3RhbGx5IG9yZGVyZWQgbWF5IGhhdmUgdG90YWxseSBvcmRlcmVkIHN1YnNldHMuICBTdWNoIHN1YnNldHMgYXJlIGNhbGxlZCAKXGkgKmNoYWlucyoKXGkwIC4KXGZzMjggXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCAkQSQgYmUgYSBzZXQgdGhhdCBpcyBwYXJ0aWFsbHkgb3JkZXJlZCB3aXRoIHJlc3BlY3QgdG8gYSByZWxhdGlvbiAkXFxwcmVjZXEkLlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSBBIHN1YnNldCAkQiQgb2YgJEEkIGlzIGNhbGxlZCBhIApcaSAqKgpcaTBcYiBjaGFpbgpcaVxiMCAqKgpcaTAgIGlmLCBhbmQgb25seSBpZlxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSB0aGUgZWxlbWVudHMgaW4gZWFjaCBwYWlyIG9mIGVsZW1lbnRzIGluICRCJCBhcmUgY29tcGFyYWJsZS5cY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgKCRhIFxccHJlY2VxIGIkIG9yICRiIFxccHJlY2VxIGEkIGZvciBldmVyeSAkYSQgYW5kICRiJCBpbiAkQiQuKVxjYjEgXHVsbm9uZSBcClwKXGNiMyBcdWxub25lIFRoZSAKXGkgKioKXGkwXGIgbGVuZ3RoIG9mIGEgY2hhaW4KXGlcYjAgKioKXGkwICBpcyBvbmUgbGVzcyB0aGFuIHRoZSBudW1iZXIgb2YgZWxlbWVudHMgaW4gdGhlIGNoYWluLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAS8tRqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[A set that is partially ordered but not totally ordered may have totally ordered subsets.  Such subsets are called *chains*.
+
+Let $A$ be a set that is partially ordered with respect to a relation $\preceq$.
+A subset $B$ of $A$ is called a **chain** if, and only if
+the elements in each pair of elements in $B$ are comparable.
+($a \preceq b$ or $b \preceq a$ for every $a$ and $b$ in $B$.)
+
+The **length of a chain** is one less than the number of elements in the chain.]]></html>
 </item>
 <item ID="1791954208" Creator="Robert Hamrick" proto="ModuleDefinition" >
 <attribute name="Created" >2026-10-13T22:03:27-07:00</attribute>
-<attribute name="DominantLanguage" >de</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-13T22:03:27-07:00</attribute>
+<attribute name="Modified" >2026-10-18T21:50:07-07:00</attribute>
 <attribute name="Name" >maximal/minimal</attribute>
-<attribute name="Sentiment" >-0.200000003</attribute>
-<attribute name="Sentiments" >-0.2</attribute>
+<attribute name="Sentiment" >-0.7500000037</attribute>
+<attribute name="Sentiments" >-0.2;-0.8;-1;-1</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >81</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >Let a set $A$ be partially ordered with respect to a relation $\preceq$.
+
+An element $a$ in $A$ is called a **maximal element of $A$** if, and only if, for each $b$ in $A$, either $b \preceq a$ or $a$ and $b$ are not comparable.
+
+An element $a$ in $A$ is called a **minimal element of $A$** if, and only if, for each $b$ in $A$, either $a \preceq b$ or $a$ and $b$ are not comparable.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC58AwAAKwAAAAEAAAB0AwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCBhIHNldCAkQSQgYmUgcGFydGlhbGx5IG9yZGVyZWQgd2l0aCByZXNwZWN0IHRvIGEgcmVsYXRpb24gJFxccHJlY2VxJC5cY2IxIFx1bG5vbmUgXApcClxjYjMgXHVsbm9uZSBBbiBlbGVtZW50ICRhJCBpbiAkQSQgaXMgY2FsbGVkIGEgClxpICoqClxpMFxiIG1heGltYWwgZWxlbWVudCBvZiAkQSQKXGlcYjAgKioKXGkwICBpZiwgYW5kIG9ubHkgaWYsIGZvciBlYWNoICRiJCBpbiAkQSQsIGVpdGhlciAkYiBcXHByZWNlcSBhJCBvciAkYSQgYW5kICRiJCBhcmUgbm90IGNvbXBhcmFibGUuXGNiMSBcdWxub25lIFwKXApcY2IzIFx1bG5vbmUgQW4gZWxlbWVudCAkYSQgaW4gJEEkIGlzIGNhbGxlZCBhIApcaSAqKgpcaTBcYiBtaW5pbWFsIGVsZW1lbnQgb2YgJEEkClxpXGIwICoqClxpMCAgaWYsIGFuZCBvbmx5IGlmLCBmb3IgZWFjaCAkYiQgaW4gJEEkLCBlaXRoZXIgJGEgXFxwcmVjZXEgYiQgb3IgJGEkIGFuZCAkYiQgYXJlIG5vdCBjb21wYXJhYmxlLn0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAADbpNZqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[Let a set $A$ be partially ordered with respect to a relation $\preceq$.
+
+An element $a$ in $A$ is called a **maximal element of $A$** if, and only if, for each $b$ in $A$, either $b \preceq a$ or $a$ and $b$ are not comparable.
+
+An element $a$ in $A$ is called a **minimal element of $A$** if, and only if, for each $b$ in $A$, either $a \preceq b$ or $a$ and $b$ are not comparable.]]></html>
 </item>
 <item ID="1791954214" Creator="Robert Hamrick" proto="ModuleDefinition" >
 <attribute name="Created" >2026-10-13T22:03:33-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-13T22:03:33-07:00</attribute>
+<attribute name="Modified" >2026-10-18T21:54:49-07:00</attribute>
 <attribute name="Name" >greatest/least</attribute>
-<attribute name="Sentiment" >0.6000000238</attribute>
-<attribute name="Sentiments" >0.6</attribute>
+<attribute name="Sentiment" >-0.1428571386</attribute>
+<attribute name="Sentiments" >0.6;-0.8;0.8;-1;-0.4;-1;0.8</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >85.5</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >Let a set $A$ be partially ordered with respect to a relation $\preceq$.
+
+An element $a$ in $A$ is the **greatest element of $A$** if, and only if, for each $b$ in $A$, $b \preceq a$.
+
+An element $a$ in $A$ is the **least element of $A$** if, and only if, for each $b$ in $A$, $a \preceq b$.
+
+A greatest element is maximal, but a maximal element does not need to be a greatest element.
+
+A least element is minimal, but a minimal element does not need to be a least element.
+
+A greatest element is comparable to every element in the set.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC4KCAAAKwAAAAEAAAACCAAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIExldCBhIHNldCAkQSQgYmUgcGFydGlhbGx5IG9yZGVyZWQgd2l0aCByZXNwZWN0IHRvIGEgcmVsYXRpb24gJFxccHJlY2VxJC5cY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSBBbiBlbGVtZW50ICRhJCBpbiAkQSQgaXMgdGhlIApcaSAqKgpcaTBcYiBncmVhdGVzdCBlbGVtZW50IG9mICRBJApcaVxiMCAqKgpcaTAgIGlmLCBhbmQgb25seSBpZiwgZm9yIGVhY2ggJGIkIGluICRBJCwgJGIgXFxwcmVjZXEgYSQuXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgQW4gZWxlbWVudCAkYSQgaW4gJEEkIGlzIHRoZSAKXGkgKioKXGkwXGIgbGVhc3QgZWxlbWVudCBvZiAkQSQKXGlcYjAgKioKXGkwICBpZiwgYW5kIG9ubHkgaWYsIGZvciBlYWNoICRiJCBpbiAkQSQsICRhIFxccHJlY2VxIGIkLlxjYjEgXHVsbm9uZSBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wyODhcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDM2MFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXGNiMyBcdWxub25lIEEgZ3JlYXRlc3QgZWxlbWVudCBpcyBtYXhpbWFsLCBidXQgYSBtYXhpbWFsIGVsZW1lbnQgZG9lcyBub3QgbmVlZCB0byBiZSBhIGdyZWF0ZXN0IGVsZW1lbnQuXGNiMSBcdWxub25lIFwKXHBhcmRcdHgzNjBcdHg3MjBcdHgxMDgwXHR4MTQ0MFxzbDI4OFxzbG11bHQxXHNiMTBcc2ExMFxwYXJkaXJuYXR1cmFsXHBhcnRpZ2h0ZW5mYWN0b3IwClxjZjIgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcY2IzIFx1bG5vbmUgQSBsZWFzdCBlbGVtZW50IGlzIG1pbmltYWwsIGJ1dCBhIG1pbmltYWwgZWxlbWVudCBkb2VzIG5vdCBuZWVkIHRvIGJlIGEgbGVhc3QgZWxlbWVudC5cY2IxIFx1bG5vbmUgXApccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKXGNmMiBcClxwYXJkXHR4MzYwXHR4NzIwXHR4MTA4MFx0eDE0NDBcc2wzNjBcc2xtdWx0MVxzYjEwXHNhMTBccGFyZGlybmF0dXJhbFxwYXJ0aWdodGVuZmFjdG9yMApcY2YyIFxjYjMgXHVsbm9uZSBBIGdyZWF0ZXN0IGVsZW1lbnQgaXMgY29tcGFyYWJsZSB0byBldmVyeSBlbGVtZW50IGluIHRoZSBzZXQufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAEIl1mq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[Let a set $A$ be partially ordered with respect to a relation $\preceq$.
+
+An element $a$ in $A$ is the **greatest element of $A$** if, and only if, for each $b$ in $A$, $b \preceq a$.
+
+An element $a$ in $A$ is the **least element of $A$** if, and only if, for each $b$ in $A$, $a \preceq b$.
+
+A greatest element is maximal, but a maximal element does not need to be a greatest element.
+
+A least element is minimal, but a minimal element does not need to be a least element.
+
+A greatest element is comparable to every element in the set.]]></html>
+</item>
+<item ID="1792339447" Creator="Robert Hamrick" proto="ModuleDefinition" >
+<attribute name="Created" >2026-10-18T09:04:06-07:00</attribute>
+<attribute name="Height" >2.48</attribute>
+<attribute name="Modified" >2026-10-18T09:06:35-07:00</attribute>
+<attribute name="Name" >compatible</attribute>
+<attribute name="Sentiment" >-0.7000000067</attribute>
+<attribute name="Sentiments" >-0.2;-0.8;-1;-0.8</attribute>
+<attribute name="Width" >4</attribute>
+<attribute name="Xpos" >135</attribute>
+<attribute name="Ypos" >0</attribute>
+<text >Given partial order relations $\preceq$ and $\preceq^{&apos;}$ on a set $A$,
+$\preceq^{&apos;}$ is **compatible** with $\preceq$ if, and only if,
+for every $a$ and $b$ in $A$, if $a \preceq b$, then $a \preceq^{&apos;} b$.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC67AgAAKwAAAAEAAACzAgAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMzYwXHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBcdWxub25lIEdpdmVuIHBhcnRpYWwgb3JkZXIgcmVsYXRpb25zICRcXHByZWNlcSQgYW5kICRcXHByZWNlcV5ceydcfSQgb24gYSBzZXQgJEEkLFxjYjEgXHVsbm9uZSBcClxjYjMgXHVsbm9uZSAkXFxwcmVjZXFeXHsnXH0kIGlzIApcaSAqKgpcaTBcYiBjb21wYXRpYmxlClxpXGIwICoqClxpMCAgd2l0aCAkXFxwcmVjZXEkIGlmLCBhbmQgb25seSBpZixcY2IxIFx1bG5vbmUgXApcY2IzIFx1bG5vbmUgZm9yIGV2ZXJ5ICRhJCBhbmQgJGIkIGluICRBJCwgaWYgJGEgXFxwcmVjZXEgYiQsIHRoZW4gJGEgXFxwcmVjZXFeXHsnXH0gYiQufQEAAAAjAAAAAQAAAAcAAABUWFQucnRmEAAAAPuj1Wq2AQAAAAAAAAAAAAA=</rtfd>
+<html ><![CDATA[Given partial order relations $\preceq$ and $\preceq^{'}$ on a set $A$,
+$\preceq^{'}$ is **compatible** with $\preceq$ if, and only if,
+for every $a$ and $b$ in $A$, if $a \preceq b$, then $a \preceq^{'} b$.]]></html>
 </item>
 <item ID="1791954227" Creator="Robert Hamrick" proto="ModuleDefinition" >
 <attribute name="Created" >2026-10-13T22:03:46-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-13T22:03:46-07:00</attribute>
+<attribute name="Modified" >2026-10-18T09:17:45-07:00</attribute>
 <attribute name="Name" >topological sorting</attribute>
+<attribute name="Sentiment" >-0.7666666756</attribute>
+<attribute name="Sentiments" >-0.4;-0.6;-0.8;-0.8;-1;-1</attribute>
 <attribute name="Width" >4</attribute>
 <attribute name="Xpos" >90</attribute>
 <attribute name="Ypos" >0</attribute>
+<text >A total order that is compatible with a given order is called a **topological sorting**.
+
+&gt; Given partial order relations $\preceq$ and $\preceq^{&apos;}$ on a set $A$,
+&gt; $\preceq^{&apos;}$ is a **topological sorting** for $\preceq$
+&gt; if, and only if, $\preceq^{&apos;}$ is a total order that is compatible with $\preceq$.
+
+… based on the fact that any partially ordered set that is finite and nonempty has a minimal element.</text>
+<rtfd >cnRmZAAAAAADAAAAAgAAAAcAAABUWFQucnRmAQAAAC6yAwAAKwAAAAEAAACqAwAAe1xydGYxXGFuc2lcYW5zaWNwZzEyNTJcY29jb2FydGYyODcwClxjb2NvYXRleHRzY2FsaW5nMFxjb2NvYXBsYXRmb3JtMHtcZm9udHRibFxmMFxmbmlsXGZjaGFyc2V0MCBpQVdyaXRlck1vbm9TLVJlZ3VsYXI7fQp7XGNvbG9ydGJsO1xyZWQyNTVcZ3JlZW4yNTVcYmx1ZTI1NTtccmVkMFxncmVlbjBcYmx1ZTA7XHJlZDI0NVxncmVlbjI0NVxibHVlMjQ1O30Ke1wqXGV4cGFuZGVkY29sb3J0Ymw7O1xjc3B0aHJlZVxjMFxjMFxjMDtcY3NwdGhyZWVcYzk2ODYzXGM5Njg2M1xjOTY4NjM7fQpccGFyZFx0eDM2MFx0eDcyMFx0eDEwODBcdHgxNDQwXHNsMjg4XHNsbXVsdDFcc2IxMFxzYTEwXHBhcmRpcm5hdHVyYWxccGFydGlnaHRlbmZhY3RvcjAKClxmMFxmczM2IFxjZjIgXGNiMyBBIHRvdGFsIG9yZGVyIHRoYXQgaXMgY29tcGF0aWJsZSB3aXRoIGEgZ2l2ZW4gb3JkZXIgaXMgY2FsbGVkIGEgClxpIFxjYjMgKioKXGkwXGIgdG9wb2xvZ2ljYWwgc29ydGluZwpcaVxiMCAqKgpcaTAgXGNiMyAuClxpXGZzMjggXGNiMSBcClxjYjMgXAo+IEdpdmVuIHBhcnRpYWwgb3JkZXIgcmVsYXRpb25zICRcXHByZWNlcSQgYW5kICRcXHByZWNlcV5ceydcfSQgb24gYSBzZXQgJEEkLApcaTAgXGNiMSBcCgpcaSBcY2IzID4gJFxccHJlY2VxXlx7J1x9JCBpcyBhICoqdG9wb2xvZ2ljYWwgc29ydGluZyoqIGZvciAkXFxwcmVjZXEkClxpMFxmczM2IFxjYjEgXAoKXGlcZnMyOCBcY2IzID4gaWYsIGFuZCBvbmx5IGlmLCAkXFxwcmVjZXFeXHsnXH0kIGlzIGEgdG90YWwgb3JkZXIgdGhhdCBpcyBjb21wYXRpYmxlIHdpdGggJFxccHJlY2VxJC5cY2IxIFwKXAoKXGkwXGZzMzYgXGNiMyBcJzg1IGJhc2VkIG9uIHRoZSBmYWN0IHRoYXQgYW55IHBhcnRpYWxseSBvcmRlcmVkIHNldCB0aGF0IGlzIGZpbml0ZSBhbmQgbm9uZW1wdHkgaGFzIGEgbWluaW1hbCBlbGVtZW50Ln0BAAAAIwAAAAEAAAAHAAAAVFhULnJ0ZhAAAAAp8dRqtgEAAAAAAAAAAAAA</rtfd>
+<html ><![CDATA[A total order that is compatible with a given order is called a **topological sorting**.
+
+> Given partial order relations $\preceq$ and $\preceq^{'}$ on a set $A$,
+> $\preceq^{'}$ is a **topological sorting** for $\preceq$
+> if, and only if, $\preceq^{'}$ is a total order that is compatible with $\preceq$.
+
+… based on the fact that any partially ordered set that is finite and nonempty has a minimal element.]]></html>
 </item>
 </item>
 </item>
@@ -5946,10 +6427,12 @@ Be familiar with the definitions *Hasse Diagram*, *total order*, *chain*, *maxim
 <attribute name="Xpos" >54</attribute>
 <attribute name="Ypos" >0</attribute>
 <item ID="1790954646" Creator="Robert Hamrick" proto="ModuleAssignment" >
+<attribute name="Checked" >true</attribute>
 <attribute name="Created" >2026-10-02T08:24:05-07:00</attribute>
 <attribute name="Height" >2.48</attribute>
-<attribute name="Modified" >2026-10-02T08:24:05-07:00</attribute>
+<attribute name="Modified" >2026-10-18T16:06:55-07:00</attribute>
 <attribute name="Name" >Module 5-8 Questions and Answers</attribute>
+<attribute name="NameStrike" >true</attribute>
 <attribute name="Sentiment" >0.400000006</attribute>
 <attribute name="Sentiments" >0.4</attribute>
 <attribute name="Width" >4</attribute>
@@ -11450,6 +11933,17 @@ pre:has(&gt; code.language-mermaid) {
 <link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791954208" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791954214" destcreator="Robert Hamrick" color="normal"  />
 <link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1791954227" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792071485" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792071499" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792071506" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792251715" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792290812" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792291345" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792291778" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792292763" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792293436" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792339447" destcreator="Robert Hamrick" color="normal"  />
+<link name="prototype" sourceid="1787668756" sourcecreator="Robert Hamrick" sstart="-1" slen="0" style="512" arrowtype="-1" labelx="0" labely="0" linkWidth="1" destid="1792340653" destcreator="Robert Hamrick" color="normal"  />
 </links>
 <macros >
 </macros>
@@ -11622,13 +12116,14 @@ pre:has(&gt; code.language-mermaid) {
 <windows >
 <window bounds="Rect[ 2 0 1512 949]" ruler="0" toolbar="0" >
 <tabs >
-<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="35.2" ID="1788701122" scrollX="231.5" scrollY="7852.74" mapscrollX="270" mapscrollY="589.904" selection="1791953921 " expanded="1787584191 1790185340 1791289504 1787671918 1789562887 1787671929 1787604277 1788273696 1789566661 1788625887 1787604297 1788911032 1789698741 1788912186 1787604301 1789485995 1789698832 1789698865 1789515156 1790097702 1790954561 1790097718 1790109475 1790099293 1790262914 1790262935 1790263464 1790532142 1790262925 1790263077 1790955625 1790262928 1790263161 1791336275 1791336940 1790262931 1790263228 1790954609 1790954624 1787585436 1787584131 1787584173 1787584178 1787667167 1787584116 1787584134 " textTab="0" splitRatio="0.692053" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.35" aspect="2" hyperbolicScale="1" path="" focus="1786202950" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" dateGranularity="Day" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" omitDefaultValues="1" showFilter="0" filterString="" filterName="" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
+<tab selected="1" name="" subtitle="" viewType="1" usingRoadmap="0" hideBreadcrumbs="0" hideLinkWidgets="0" linkStubs="1" animateLinks="1" scale="35.2" ID="1788701122" scrollX="231.5" scrollY="6786.81" mapscrollX="270" mapscrollY="589.904" selection="1791954208 " expanded="1787584191 1790185340 1787584933 1787671918 1789562887 1787671929 1787604277 1788273696 1789566661 1788625887 1787604297 1788911032 1789698741 1788912186 1787604301 1789485995 1789698832 1789698865 1789515156 1790097702 1790954561 1790097718 1790109475 1790099293 1790262914 1790262935 1790263464 1790532142 1790262925 1790263077 1790955625 1790262928 1790263161 1791336275 1791336940 1790262931 1790263228 1791954116 1790954609 1790954624 1787585436 1787584131 1787584173 1787584178 1787667167 1787584116 1787584134 " textTab="1" splitRatio="0.692053" xattribute="Name" xattribute2="Height" xdisplayattribute="DisplayName" xbarattribute="OutlineOrder" xcontainer="" xquery="" xqueryLabel="" xbins="5" xunlimited="0" xbins2="5" xunlimited2="0" xheatmap="0" xReportStyle="0" spacing="0.5" aspect="2" hyperbolicScale="1" path="" focus="1792071485" crosslinks="1" spread="0.5" treepaths="" crosslinkpaths="" hasBorder="0" isVertical="0" isCentered="1" lineType="0" itemWidth="220" xspace="10" yspace="10" showColumns="0" usingCheckboxes="0" columnString="" oldColumnString="" treemapExpression="" treemapColorExpression="" treemapBorderColorExpression="$Color" treemapColorStart="#fffef9100" treemapColorEnd="#ccd5bf100" treemapDepth="0" attribute="" container="" bins="10" dateGranularity="Day" sortAttribute="" sortDirections="0" summaryAttribute="" summaryMethod="" query="" queryLabel="" action="" actionLabel="" fontSize="16" omitDefaultValues="1" showFilter="0" filterString="" filterName="" tableFontSize="12" force="" gaudiSize="0" gaudiFontSize="16" roundness="10" grout="10" cameraPosition="5 2.5 -5" cameraDirection="0 0 0" focalLength="0"  />
 </tabs>
 </window>
 </windows>
 <utilityWindows >
 </utilityWindows>
 <searches >
+<search>specialization</search>
 <search>prime</search>
 </searches>
 <filters >
