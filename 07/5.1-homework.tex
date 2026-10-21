@@ -88,24 +88,52 @@ Find an alternative explicit formula for an that uses the floor notation.
     a_1 &= 0 \\
     a_2 &= 1 \\
     a_3 &= 1 \\
-    a_4 &= \\
-    a_5 &= 
+    a_4 &= 2 \\
+    a_5 &= 2 \\
   \end{align*}
 
+  \[
+    a_n = \floor{\frac{n}{2}}
+  \]
 \end{solution}
 
 
 \prob{19}
 $\displaystyle \sum_{k=1}^{5}(k+1)$
 
+\begin{solution}
+    \begin{tabular}{rr}
+    \( k \) & \( k + 1 \) \\ \hline
+    1 & 2 \\
+    2 & 3 \\
+    3 & 4 \\
+    4 & 5 \\
+    5 & 6 \\
+  \end{tabular}
+  \( = 20 \)
+\end{solution}
+
 
 \prob{25}
 $\displaystyle \prod_{k=2}^{2}\left(1 - \frac{1}{k}\right)$
+
+\begin{solution}
+  \( \displaystyle \frac{1}{2} \)
+\end{solution}
+
 
 \prob{29}
 Write the summations in 29--32 in expanded form.
 
 $\displaystyle \sum_{i=1}^{n}(-2)^i$
+
+\begin{solution}
+  \begin{align*}
+    \sum_{i=1}^{n}(-2)^i
+    &= (-2)^1 + (-2)^2) + \cdots + (-2)^n \\
+    &= (-2) + 4 + (-8) + \cdots + (-2)^n
+  \end{align*}
+\end{solution}
 
 
 \prob{39}
@@ -113,13 +141,42 @@ Write each of 37--39 as a single summation.
 
 $\displaystyle \sum_{m=0}^{n}(m+1)2^m + (n+2)2^{n+1}$
 
+\begin{solution}
+  \begin{align*}
+    \sum_{m=0}^{n}(m+1)2^m + (n+2)2^{n+1}
+    &= (0 + 1)2^0 + (1 + 1)2^1 + (2 + 1)2^2 + \cdots + (n + 1)2^n + (n+2)2^{n+1} \\
+    &= \sum_{m=0}^{n+1} (m + 1)2^m
+  \end{align*}
+\end{solution}
+
 
 \prob{50}
 $\displaystyle \frac{1}{2!} + \frac{2}{3!} + \frac{3}{4!} + \cdots \frac{n}{(n+1)!}$
 
+\begin{solution}
+  \( \displaystyle \sum_{i=1}^n \frac{i}{(i + 1)!} \)
+\end{solution}
+
 
 \prob{53}
+Transform each of 53 and 54 by making the change of variable \( i = k + 1 \)
 $\displaystyle \sum_{k=0}^{5}k(k-1)$
+
+\begin{solution}
+  Bounds:
+  \begin{itemize}
+  \item \( k = 0, i = 0 + 1 = 1 \)
+  \item \( k = 5, i = 5 + 1 = 6 \)
+  \end{itemize}
+  Formula:
+  \[
+    k(k - 1) = (i - 1)(i - 1 - 1) = (i - 1)(i - 2)
+  \]
+  Summation:
+  \[
+    \sum_{k=0}^5 k(k - 1) = \sum_{i=1}^6 (i - 1)(i - 2)
+  \]
+\end{solution}
 
 
 \prob{59}
@@ -127,12 +184,21 @@ Write each of 59--61 as a single summation or product.
 
 $\displaystyle 3\sum_{k=1}^{n}(2k-3) + \sum_{k=1}^{n}(4-5k)$
 
+\begin{solution}
+  \begin{align*}
+    & 3\sum_{k=1}^{n} (2k-3) + \sum_{k=1}^{n} (4-5k) \\
+    &= \sum_{k=1}^{n} 3(2k-3) + \sum_{k=1}^{n} (4-5k) \\
+    &= \sum_{k=1}^{n} 3(2k-3) + (4-5k) = \sum_{k=1}^{n} k - 5
+  \end{align*}
+\end{solution}
 
 
 \prob{65}
 $\displaystyle \frac{n!}{(n-1)!}$
 
-
+\begin{solution}
+  \( \displaystyle = \frac{(n-1)!}{(n-1)!} \cdot n = n \)
+\end{solution}
 
 \end{problems}
 \end{document}
