@@ -1,11 +1,27 @@
 PROJECT_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
-SRCS := 01/01-homework.tex 02/02-homework.tex 03/03-homework.tex 04/04-homework.tex 05/4.4-homework.tex 05/4.5-homework.tex 05/4.6-homework.tex 06/4.7-homework.tex 06/4.8-homework.tex
+SRCS := 01/01-homework.tex \
+	02/02-homework.tex \
+	03/03-homework.tex \
+	04/04-homework.tex \
+	05/4.4-homework.tex \
+	05/4.5-homework.tex \
+	05/4.6-homework.tex \
+	06/4.7-homework.tex \
+	06/4.8-homework.tex \
+	07/4.10-homework.tex \
+	07/5.1-homework.tex \
+	07/5.2-homework.tex \
+	07/5.3-homework.tex \
+	08/8.2-homework.tex \
+	08/8.5-homework.tex
 TARGETS := $(patsubst %.tex, %.pdf, $(SRCS))
 INCLUDES := .git/gitHeadInfo.gin include/preamble.tex
 
 .PHONY: help
 help: ## Display available commands
 	@grep -E '^[^:^\t^#]+:.*? ## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-20s\033[0m %s\n", $$1, $$2}'
+	@echo "TARGETS"
+	@printf "%s\n" $(TARGETS)
 
 .PHONY: all
 all: $(TARGETS)  ## Make all targets
