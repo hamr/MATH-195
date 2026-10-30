@@ -1,0 +1,447 @@
+\input{../include/preamble.tex}
+
+\hwsetup{9}{9.3}{October 27, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{2}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  How many strings of hexadecimal digits consist of from one through three digits? (Recall that hexadecimal numbers are
+constructed using the 16 digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F.)
+
+\begin{solution}
+    By the multiplication rule, there are \(16^k\) strings of length \(k\).
+    So splitting the strings into disjoint subsets and using the addition rule:
+    \[ 16 + 16^2 + 16^3 = 16 + 256 + 4096 = 4368 \]
+\end{solution}
+
+\item
+  How many strings of hexadecimal digits consist of from two through five digits?
+
+  \begin{solution}
+    \[ 16^2 + 16^3 + 16^4 + 16^5 = 256 + 4096 + 65536 + 1048576 = 1118464 \]
+  \end{solution}
+\end{enumerate}
+
+
+\prob{3}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  How many integers from 1 through 999 do not have any repeated digits?
+
+  \begin{solution}
+    Consider the integers as three disjoint subsets: 1--9, 10--99, and 100--999.
+
+    Integers 1--9 have no repeated digits.
+
+    For integers 10--99:
+    \begin{enumerate}[label=(\arabic*)]
+    \item Choose first digit from 1--9.
+    \item Choose second digit from 0--9, excluding the one chosen in step 1.
+    \end{enumerate}
+    There are 9 possibilities for the first digit and 9 for the second,
+    so there are \( 9 \cdot 9 = 81 \) with no repeated digits.
+
+    For integers 100--999:
+    \begin{enumerate}[label=(\arabic*)]
+    \item Choose first digit from 1--9.
+    \item Choose second digit from 0--9, excluding the one chosen in step 1.
+    \item Choose third digit from 0--9, excluding the ones chosen in steps 1 and 2.
+    \end{enumerate}
+    There are 9 possibilities for the first digit, 9 for the second, and 8 for third,
+    so there are \( 9 \cdot 9 \cdot 8 = 648 \) with no repeated digits.
+
+    Together there are total of \( 9 + 81 + 648 = 738 \) integers from 1--999
+    that do not have any repeated digits.
+  \end{solution}
+
+\item
+  How many integers from 1 through 999 have at least one repeated digit?
+
+  \begin{solution}
+    By the difference rule, there are \( 999 - 738 = 261 \) integers with at least one repeated digit.
+  \end{solution}
+
+\item
+  What is the probability that an integer chosen at random from 1 through 999 has at least one repeated digit?
+
+  \begin{solution}
+    \( \displaystyle \frac{261}{999} = \frac{29}{111} \)
+  \end{solution}
+\end{enumerate}
+
+
+\prob{6}
+In a certain state, all license plates consist of from four to six symbols chosen from the 26 uppercase letters of the
+Roman alphabet together with the ten digits 0–9.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  How many license plates are possible if repetition of symbols is allowed?
+
+  \begin{solution}
+    Dividing the plates into disjoint subsets:
+    there are \( 36^4 \) plates with 4 symbols,
+    \( 36^5 \) plates with 5 symbols,
+    and \( 36^6 \) plates with 6 symbols.
+
+    By the multiplication and addition rules there are:
+    \( 36^4 + 36^5 + 36^6 = 1679616 + 60466176 + 2176782336 = 2238928128 \)
+  \end{solution}
+
+\item
+  How many license plates do not contain any repeated symbols?
+
+  \begin{solution}
+    With 4 symbols: \( 36 \cdot 35 \cdot 34 \cdot 33 = 1413720 \)
+
+    With 5 symbols: \( 36 \cdot 35 \cdot 34 \cdot 33 \cdot 32 = 45239040 \)
+
+    With 6 symbols: \( 36 \cdot 35 \cdot 34 \cdot 33 \cdot 32 \cdot 31 = 1402410240 \).
+
+    Total: \( 1413720 + 45239040 + 1402410240 = 1449063000 \).
+
+  \end{solution}
+
+\item
+  How many license plates have at least one repeated symbol?
+
+  \begin{solution}
+    By the difference rule:  \( 2238928128 - 1449063000 = 789865128 \)
+  \end{solution}
+
+\item
+  What is the probability that a license plate chosen at random has at least one repeated symbol?
+
+  \begin{solution}
+    \( \displaystyle \frac{789865128}{2238928128} \)
+  \end{solution}
+\end{enumerate}
+
+
+\prob{11}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  How many ways can the letters of the word QUICK be arranged in a row?
+
+  \begin{solution}
+    \( 5! = 120 \)
+  \end{solution}
+
+\item
+  How many ways can the letters of the word QUICK be arranged in a row if the Q and the U must remain next to each other in the order QU?
+
+  \begin{solution}
+    \( 4! = 24 \)
+  \end{solution}
+
+\item
+  How many ways can the letters of the word QUICK be arranged in a row if the letters QU must remain together but may be in either the order QU or the order UQ?
+
+  \begin{solution}
+    \( 4! + 4! = 48 \)
+  \end{solution}
+\end{enumerate}
+
+
+\prob{19}
+A combination lock requires three selections of numbers, each from 1 through 39.
+Suppose the lock is constructed in such a way that no number may be used twice in a row but the same number may occur both first and third.
+For example, 20 13 20 would be acceptable, but 20 20 13 would not.
+How many different combinations are possible?
+
+\begin{solution}
+  \begin{enumerate}[label=(\arabic*)]
+  \item Choose first number from 1--39.
+  \item Choose second number from 1--39, excluding the one chosen in step 1.
+  \item Choose third number from 1--39, excluding the one chosen in step 2.
+  \end{enumerate}
+  There are 39 possibilities for the first number and 38 possibilities for the second and third numbers,
+  so there are \( 39 \cdot 38 \cdot 38 = 56316 \) combinations.
+
+  % \medskip
+  % \textbf{Check.} Let \(S\) be the set of all sequences of three numbers from
+  % 1--39 with no restrictions. By the multiplication rule,
+  % \( N(S) = 39^3 = 59{,}319 \).
+
+  % Let \(A\) be the set of sequences in which the first and second numbers are
+  % the same, and let \(B\) be the set of sequences in which the second and third
+  % numbers are the same. A sequence is not allowed exactly when it is in
+  % \( A \cup B \).
+
+  % For \(A\), choose the repeated number and then the third number, so
+  % \( N(A) = 39 \cdot 39 = 1{,}521 \). Similarly, \( N(B) = 39 \cdot 39 = 1{,}521 \).
+  % A sequence in \( A \cap B \) has all three numbers the same, so
+  % \( N(A \cap B) = 39 \).
+
+  % By the inclusion/exclusion rule,
+  % \[
+  %   N(A \cup B) = N(A) + N(B) - N(A \cap B) = 1{,}521 + 1{,}521 - 39 = 3{,}003.
+  % \]
+  % By the difference rule, the number of allowed combinations is
+  % \[
+  %   N(S) - N(A \cup B) = 59{,}319 - 3{,}003 = 56{,}316,
+  % \]
+  % which agrees with the answer above.
+\end{solution}
+
+
+\prob{24}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  How many integers from 1 through 1,000 are multiples of 2 or multiples of 9?
+
+  \begin{solution}
+    % Multiples of 2:  \( 2k \) for \( k \) in 1--500.
+
+    % Multiples of 9:  \( 9k \) for \( k \) in 1--111.
+
+    % Multiples of 2 and 9:  \( 18k \) for \( k \) in 1--55.
+
+    % By the inclusion/exclusion rule,
+    % there are \( 500 + 111 - 55 = 556 \) integers from 1 through 1000
+    % that are multiples of 2 or multiples of 9.
+
+    Let \( A \) be the set of multiples of 2
+    and \( B \) be the set of multiples of 9 from 1 through 1,000.
+
+    The multiples of 2 are \( 2k \) for \( k = 1, \ldots, 500 \),
+    so \( N(A) = 500 \).
+
+    The multiples of 9 are \( 9k \) for \( k = 1, \ldots, 111 \),
+    so \( N(B) = 111 \).
+
+    We have \( \lcm(2, 9) = 18 \) and multiples of 18 are \( 18k \) for \( k = 1, \ldots, 55 \),
+    so \( N(A \cap B) = 55 \).
+
+    By the inclusion/exclusion rule,
+    \[
+      N(A \cup B) = N(A) + N(B) - N(A \cap B) = 500 + 111 - 55 = 556.
+    \]
+  \end{solution}
+
+\item
+  Suppose an integer from 1 through 1,000 is chosen at random.
+  Use the result of part (a) to find the probability that the integer is a multiple of 2 or a multiple of 9.
+
+  \begin{solution}
+    \[
+      P(A \cup B)
+      = \frac{N(A \cup B)}{1000}
+      = \frac{556}{1000}
+      = \frac{139}{250}.
+    \]
+  \end{solution}
+
+\item
+  How many integers from 1 through 1,000 are neither multiples of 2 nor multiples of 9?
+
+  \begin{solution}
+    \( 1000 - 556 = 444 \)
+    By the difference rule, there are
+    \[
+      1000 - N(A \cup B) = 1000 - 556 = 444
+    \]
+    integers that are neither multiples of 2 or multiples of 9 (not in \( A \cup B \)).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{31}
+Assume that birthdays are equally likely to occur in any one of the 12 months of the year.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  Given a group of four people, A, B, C, and D,
+  what is the total number of ways
+  in which birth months could be associated with A, B, C, and D?
+  (For instance, A and B might have been born in May, C in September, and D in February.
+  As another example, A might have been born in January, B in June, C in March, and D in October.)
+
+  \begin{solution}
+    \( 12^4 = 20736 \)
+  \end{solution}
+
+\item
+  How many ways could birth months be associated with A, B, C, and D
+  so that no two people would share the same birth month?
+
+\begin{solution}
+  \( 12 \cdot 11 \cdot 10 \cdot 9 = 11880 \)
+\end{solution}
+
+\item
+  How many ways could birth months be associated with A, B, C, and D
+  so that at least two people would share the same birth month?
+
+\begin{solution}
+  By the difference rule, \( 20736 - 11880 = 8856 \).
+\end{solution}
+
+\item
+  What is the probability that at least two people out of A, B, C, and D share the same birth month?
+
+  \begin{solution}
+    \( \displaystyle \frac{8856}{20736} = \frac{41}{96} \approx 0.427083 \)
+  \end{solution}
+
+\item
+  How large must $n$ be
+  so that in any group of $n$ people,
+  the probability that two or more share the same birth month
+  is at least 50\%?
+
+  \begin{solution}
+    Part (d) shows that \( n = 4 \) has a probability of about 42\%.
+
+    Let \( n = 5 \).
+    The probability that two or more share the same birth month is greater than 50\%.
+    \[
+      \frac{12^5 - 12 \cdot 11 \cdot 10 \cdot 9 \cdot 8}{12^5} = \frac{248832 - 95040}{248832} = \frac{153792}{248832} \approx 0.62
+    \]
+  \end{solution}
+\end{enumerate}
+
+
+\prob{32}
+Assuming that all years have 365 days and all birthdays occur with equal probability,
+how large must $n$ be
+so that in any randomly chosen group of $n$ people,
+the probability that two or more have the same birthday is at least 1/2?
+(This is called the birthday problem. Many people find the answer surprising.)
+
+% \begin{solution}
+%   Let \( n = 23 \).
+%   Then there are \( m = 365 \cdot 364 \cdots 343 \) birthdays that are not repeated,
+%   so there are \( 365^{23} - 365 \cdot 364 \cdots 343 \)  repeated birthdays,
+%   which gives a probability of \[
+%     \frac{365^{23} - 365 \cdot 364 \cdots 343}{365^{23}}
+%     = 1 - \frac{365 \cdot 364 \cdots 343}{365^{23}}
+%     = 1 - \frac{364 \cdots 343}{365^{22}} \approx 0.507297
+%   \]
+% \end{solution}
+
+  % \begin{tabular}{lllll}
+  %   \( n \) & possible & without repeats & repeats & repeat probability \\ \hline
+  %   2 & \( 365^2 = 133225 \) & \( 365 \cdot 364 = 132860 \) & 365 & 365/133225 \\
+  % \end{tabular}
+
+% (let* ((n 23)
+%        (possible (expt 365 n))
+%        (product 1)
+%        (wo-repeats  ;;(* 365 (- 365 1))
+%         (cl-reduce #'* (cl-loop for i from 0 to (1- n) collect (- 365 i))))
+%        (repeats (- possible wo-repeats))
+%        (prob (/ repeats (float possible))))
+%   prob
+%   )
+
+\begin{solution}
+  The answer is \( n = 23 \).
+
+  For a group of \(n\) people,
+  there are \(365^n\) equally likely ways to assign birthdays.
+
+  By the multiplication rule,
+  there are \( 365 \cdot 364 \cdots (365 - n + 1) \) assignments
+  in which no two people share a birthday.
+  Let \(q_n\) be the probability of no shared birthday:
+  \[
+    q_n = \frac{365 \cdot 364 \cdots (365 - n + 1)}{365^n}.
+  \]
+  By the difference rule,
+  the probability that two or more people share a birthday is \( p_n = 1 - q_n \).
+
+  Note that \( q_n = q_{n-1} \cdot \frac{365 - (n-1)}{365} \),
+  and each new factor is less than 1,
+  so \(q_n\) decreases and \(p_n\) increases as \(n\) increases.
+  Computing the product one factor at a time:
+
+  \begin{tabular}{rccc}
+    \(n\) & new factor & \(q_n\) & \(p_n = 1 - q_n\) \\ \hline
+    1 & \(365/365\) & 1.000000 & 0.000000 \\
+    2 & \(364/365\) & 0.997260 & 0.002740 \\
+    3 & \(363/365\) & 0.991796 & 0.008204 \\
+    4 & \(362/365\) & 0.983644 & 0.016356 \\
+    5 & \(361/365\) & 0.972864 & 0.027136 \\
+    6 & \(360/365\) & 0.959538 & 0.040462 \\
+    7 & \(359/365\) & 0.943764 & 0.056236 \\
+    8 & \(358/365\) & 0.925665 & 0.074335 \\
+    9 & \(357/365\) & 0.905376 & 0.094624 \\
+    10 & \(356/365\) & 0.883052 & 0.116948 \\
+    11 & \(355/365\) & 0.858859 & 0.141141 \\
+    12 & \(354/365\) & 0.832975 & 0.167025 \\
+    13 & \(353/365\) & 0.805590 & 0.194410 \\
+    14 & \(352/365\) & 0.776897 & 0.223103 \\
+    15 & \(351/365\) & 0.747099 & 0.252901 \\
+    16 & \(350/365\) & 0.716396 & 0.283604 \\
+    17 & \(349/365\) & 0.684992 & 0.315008 \\
+    18 & \(348/365\) & 0.653089 & 0.346911 \\
+    19 & \(347/365\) & 0.620881 & 0.379119 \\
+    20 & \(346/365\) & 0.588562 & 0.411438 \\
+    21 & \(345/365\) & 0.556312 & 0.443688 \\
+    22 & \(344/365\) & 0.524305 & 0.475695 \\
+    23 & \(343/365\) & 0.492703 & 0.507297 \\
+  \end{tabular}
+  % Since \( p_{22} < 1/2 \leq p_{23} \) and \(p_n\) is increasing, the
+  % probability is at least \(1/2\) exactly when \( n \geq 23 \).
+\end{solution}
+
+
+\prob{40}
+Use the inclusion/exclusion principle to prove the following:
+If \(n = pq\), where $p$ and $q$ are distinct prime numbers,
+then \(\phi(n) = (p - 1)(q - 1)\).
+
+\textit{Hint:}
+Let $A$ and $B$ be the sets of all positive integers
+less than or equal to $n$
+that are divisible by $p$ and $q$, respectively.
+Then \(\phi(n) = n - N(A \cup B)\).
+
+\begin{solution}
+  \( \phi(n) \) is the number of integers from 1 through \( n \) that are relatively prime to \( n \).
+  Two integers are relatively prime if their greatest common divisor is 1.
+  For example, \( \phi(10) = 4 \) because only 1, 3, 7, and 9 share no factor with 10.
+
+  To get a count of integers from 1 through \( n \) that have a greatest common divisor of 1,
+  we can take the difference between the count of numbers from 1 to \( n \) (which is \( n \))
+  and the count of integers from 1 to \( < n \) that share a factor with \( n \).
+
+  \begin{proof}
+  Suppose that \( n = pq \) where \( p \) and \( q \) are distinct prime numbers.
+  [Show that there are \( (p - 1)(q - 1) \) integers from 1 to \( n \) whose greatest common divisor is 1.]
+
+  [First, find the count of numbers from 1 to \( n \) that share a common divisor with \( n \) other than 1.]
+
+  Since \( p \) and \( q \) are prime numbers,
+  any integer \( k \) shares a prime factor with \( n \) exactly when it is a multiple of \( p \) or \( q \).
+
+  Let \( A \) be the set of positive integers from 1 to \( n \) that are divisible by \( p \)
+  and let \( B \) be the set of positive integers from 1 to \( n \) that are divisible by \( q \).
+
+  The set \( A \) is the set of multiples of \( p \) from \( p \) to \( n \): \( p, 2p, \ldots qp \).
+  So there are \( q \) of them.
+
+  The set \( B \) is the set of multiples of \( q \) from 1 to \( n \): \( q, 2q, \ldots pq \).
+  So there are \( p \) of them.
+
+  The only multiple of \( p \) and \( q \) from 1 to \( n \) is \( pq = n \),
+  so \( N(A \cap B) = 1 \).
+
+  So by the inclusion/exclusion rule,
+  there are \( N(A) + N(B) - N(A \cap B) = q + p - 1 \) multiples of \( p \) or \( q \) from 1 to \( n \).
+
+  The count of integers from 1 to \( n \) whose greatest common divisor with \( n \) is 1 is the complement:
+  \begin{align*}
+    n - \left( N(A) + N(B) - N(A \cap B) \right)
+    &= pq - \left( q + p - 1 \right) \\
+    &= pq - q - p + 1 = (p - 1)(q - 1)
+  \end{align*}
+  \end{proof}
+\end{solution}
+
+\end{problems}
+\end{document}

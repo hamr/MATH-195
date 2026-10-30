@@ -1,0 +1,516 @@
+\input{../include/preamble.tex}
+% for \coloneq
+\usepackage{mathtools}
+
+\hwsetup{9}{9.2}{October 27, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{5}
+In a competition between players $X$ and $Y$,
+the first player to win three games in a row or a total of four games wins.
+How many ways can the competition be played
+if $X$ wins the first game and $Y$ wins the second and third games?
+(Draw a tree.)
+
+\begin{solution}
+  The competition can be played in 7 ways
+  if $X$ wins the first game and $Y$ wins the second and third games.
+
+  \begin{tikzpicture}[
+      grow'=right,
+  level distance=1.5cm,
+  level 1/.style={sibling distance=2.5cm},
+  level 2/.style={sibling distance=2.4cm},
+  level 3/.style={sibling distance=1.2cm},
+  level 4/.style={sibling distance=0.8cm},
+  edge from parent path={(\tikzparentnode.east) -- (\tikzchildnode.west)},
+  leaf/.style={draw, circle, inner sep=1.5pt}
+]
+\node {XYY}
+  child {node[leaf] {Y}}
+  child {node {X}
+    child {node {X}
+      child {node[leaf] {X}}
+      child {node {Y}
+        child {node[leaf] {X}}
+        child {node[leaf] {Y}}
+      }
+    }
+    child {node {Y}
+      child {node[leaf] {Y}}
+      child {node {X}
+        child {node[leaf] {X}}
+        child {node[leaf] {Y}}
+      }
+    }
+  };
+  \end{tikzpicture}
+\end{solution}
+
+
+\prob{6}
+One urn contains two black balls (labeled \(B_1\) and \(B_2\)) and one white ball.
+A second urn contains one black ball and two white balls (labeled \(W_1\) and \(W_2\)).
+Suppose the following experiment is performed:
+One of the two urns is chosen at random.
+Next a ball is randomly chosen from the urn.
+Then a second ball is chosen at random from the same urn without replacing the first ball.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Construct the possibility tree showing all possible outcomes of this experiment.
+
+  \begin{tikzpicture}[
+  grow'=right,
+  level distance=2cm,
+  level 1/.style={sibling distance=4.5cm},
+  level 2/.style={sibling distance=1.5cm},
+  level 3/.style={sibling distance=0.7cm},
+  edge from parent path={(\tikzparentnode.east) -- (\tikzchildnode.west)}
+]
+\node {Start}
+  child {node {Urn 1}
+    child {node {$B_1$} child {node {$B_2$}} child {node {$W_0$}}}
+    child {node {$B_2$} child {node {$B_1$}} child {node {$W_0$}}}
+    child {node {$W_0$} child {node {$B_1$}} child {node {$B_2$}}}
+  }
+  child {node {Urn 2}
+    child {node {$B_0$} child {node {$W_1$}} child {node {$W_2$}}}
+    child {node {$W_1$} child {node {$B_0$}} child {node {$W_2$}}}
+    child {node {$W_2$} child {node {$B_0$}} child {node {$W_1$}}}
+  };
+\end{tikzpicture}
+
+\item What is the total number of outcomes of this experiment?
+
+  \begin{solution}
+    The total number of outcomes for urn 1 is \( 3 \cdot 2 = 6 \) and the number for urn 2 is \( 3 \cdot 2 = 6 \).
+    The total number of outcomes is \( 6 + 6 = 12 \).
+  \end{solution}
+
+\item What is the probability that two black balls are chosen?
+
+  \begin{solution}
+    There are two outcomes with two black balls being chosen:
+    \( (B_1, B_2) \) and \( (B_2, B_1) \) from urn 1.
+    So the probability is \( \displaystyle \frac{2}{12} = \frac{1}{6} \).
+  \end{solution}
+
+\item What is the probability that two balls of opposite color are chosen?
+
+  \begin{solution}
+    There are four outcomes with two balls of opposite color from urn 1:
+    \( (B_1, W_0), (B_2, W_0), (W_0, B_1), (W_0, B_2) \).
+    And therex are four outcomes with two balls of opposite color from urn 2:
+    \( (W_1, B_0), (W_2, B_0), (B_0, W_1), (B_0, W_2) \).
+
+    So for the entire set, the probability is \( \displaystyle \frac{4 + 4}{12} = \frac{2}{3} \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{8}
+A person buying a personal computer system is offered a choice of
+three models of the basic unit,
+two models of keyboard,
+and two models of printer.
+How many distinct systems can be purchased?
+
+\begin{solution}
+  By the Multiplication Rule, the number of distinct systems is \( 3 \cdot 2 \cdot 2 = 12 \).
+\end{solution}
+
+
+\prob{12}
+Hexadecimal numbers are made using the sixteen hexadecimal digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F
+and are denoted using the subscript 16.
+For example, 9A2D\(_{16}\) and BC54\(_{16}\) are hexadecimal numbers.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  How many hexadecimal numbers begin with one of the digits 3 through B,
+  end with one of the digits 5 through F,
+  and are 5 digits long?
+
+  \begin{solution}
+    The number has the form
+    [3-B][0-F][0-F][0-F][5-F]\(_{16}\).
+
+    The first place has \( 11 - 3 + 1 = 9 \) possible values,
+    the last place has \( 15 - 5 + 1 = 11 \) possible values,
+    and the rest have 16 possible values.
+    So there are a total of \( 9 \cdot 16 \cdot 16 \cdot 16 \cdot 11 = 405504 \) possible numbers.
+  \end{solution}
+
+\item
+  How many hexadecimal numbers begin with one of the digits 4 through D,
+  end with one of the digits 2 through E,
+  and are 6 digits long?
+
+  \begin{solution}
+    The number has the form
+    [4-D][0-F][0-F][0-F][0-F][2-E]\(_{16}\).
+
+    The first place has \( 13 - 4 + 1 = 10 \) possible values,
+    the last place has \( 14 - 2 + 1 = 13 \) possible values,
+    and the rest have 16 possible values.
+    So there are a total of \( 10 \cdot 16 \cdot 16 \cdot 16 \cdot 16 \cdot 13 = 8519680\) possible numbers.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{16}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item How many integers are there from 10 through 99?
+
+  \begin{solution}
+    There are \( 99 - 10 + 1 = 90 \) integers from 10 through 99.
+
+    Alternatively, there are 9 possibilities for the first digit (1-9) and 10 possibilities for the second digit (0-9),
+    so there are \( 9 \cdot 10 = 90 \) integers from 10 through 99.
+  \end{solution}
+
+\item How many odd integers are there from 10 through 99?
+  \begin{solution}
+    The first odd integer is \( 11 \) and the last is \( 99 \),
+    so each odd integer is \( 2k + 1 \) for \( k = 5 \) through \( k = 49 \).
+    So there are \( 49 - 5 + 1 = 45 \) odd integers from 10 through 99.
+
+    Alternatively, there are 9 possibilities for the first digit (1-9) and 5 possibilities for the second digit: 1, 3, 5, 7, 9.
+    So there are \( 9 \cdot 5 = 45 \) odd integers from 10 through 99.
+  \end{solution}
+
+\item How many integers from 10 through 99 have distinct digits?
+
+  \begin{solution}
+    There are 9 integers from 10 through 99 that have the same digits: 11, 22, 33, 44, 55, 66, 77, 88, 99.
+
+    So there are \( 90 - 9 = 81 \) integers from 10 through 99 that have distinct digits.
+  \end{solution}
+
+\item How many odd integers from 10 through 99 have distinct digits?
+
+  \begin{solution}
+    There are 5 odd integers from 10 through 99 that have the same digits: 11, 33, 55, 77, 99.
+
+    So there are \( 45 - 5 = 40 \) odd integers from 10 through 99 that have distinct digits.
+  \end{solution}
+
+\item What is the probability that a randomly chosen two-digit integer has distinct digits?
+  has distinct digits and is odd?
+
+  \begin{solution}
+    The probability that a randomly chosen two-digit integer has distinct digits is \( \displaystyle \frac{81}{90} = \frac{9}{10} \).
+
+    The probability that a randomly chosen two-digit integer is odd and has distinct digits is \( \displaystyle \frac{40}{90} = \frac{4}{9} \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{19}
+Three officers - a president, a treasurer, and a secretary - are to be chosen from among four people:
+Ann, Bob, Cyd, and Dan.
+Suppose that Bob is not qualified to be treasurer
+and Cyd’s other commitments make it impossible for her to be secretary.
+How many ways can the officers be chosen?
+Can the multiplication rule be used to solve this problem?
+
+\begin{solution}
+  Ordering steps for selecting the officers as
+  \begin{enumerate*}[label=(\arabic*)]
+  \item treasurer,
+  \item secretary,
+  \item president
+  \end{enumerate*}
+
+  \begin{tikzpicture}[
+    grow'=right,
+    level distance=2cm,
+    level 1/.style={sibling distance=3cm},
+    level 2/.style={sibling distance=1.3cm},
+    level 3/.style={sibling distance=0.6cm},
+    edge from parent path={(\tikzparentnode.east) -- (\tikzchildnode.west)}
+    ]
+    \node {Start}
+    child {node {Ann}
+      child {node {Bob} child {node {Cyd}} child {node {Dan}}}
+      child {node {Dan} child {node {Bob}} child {node {Cyd}}}
+    }
+    child {node {Cyd}
+      child {node {Ann} child {node {Bob}} child {node {Dan}}}
+      child {node {Bob} child {node {Ann}} child {node {Dan}}}
+      child {node {Dan} child {node {Ann}} child {node {Bob}}}
+    }
+    child {node {Dan}
+      child {node {Ann} child {node {Bob}} child {node {Cyd}}}
+      child {node {Bob} child {node {Ann}} child {node {Cyd}}}
+    };
+    \node[font=\small\itshape] at (2,4.6) {Treasurer};
+    \node[font=\small\itshape] at (4,4.6) {Secretary};
+    \node[font=\small\itshape] at (6,4.6) {President};
+  \end{tikzpicture}
+
+  The multiplication rule cannot be used.
+
+  There are 3 choices for secretary if Cyd is treasurer, but only 2 choices otherwise.
+  Reordering the steps does not help:
+  whichever of treasurer and secretary is chosen later,
+  the number of choices for that office depends on
+  whether the disqualified person (Bob or Cyd) has already been chosen
+  for an earlier office.
+\end{solution}
+
+
+\prob{21}
+Suppose $A$ is a set with $m$ elements and $B$ is a set with $n$ elements.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item How many relations are there from $A$ to $B$? Explain.
+
+  \begin{solution}
+    % 1. Describe constructing one object (a relation, a function) as a sequence of steps.
+    % 2. Check that each step has a fixed number of choices, regardless of earlier choices.
+    % 3. Check that every object is produced exactly once.
+    % 4. Multiply the numbers of choices.
+
+    Given the Cartesian product \( A \times B \), which has \( mn \) unique tuples,
+    how many possible relations are there?
+
+    % 1.
+    To construct a relation,
+    iterate through each tuple and make a yes-no decision about whether to include it:
+    ``are you in or are you out?''
+
+    % 2.
+    Each decision thus has two possible outcomes
+    and can be made without reference to previous decisions.
+    because the relations can made up of any subset of \( A \times B \).
+
+    % 3.
+    Furthermore, each sequence of decisions produces a different relation
+    and every possible relation can be produced in this way.
+
+    % 4.
+    Since the operation requires \( mn \) steps,
+    each of which has two possible outcomes,
+    use the multiplication rule to count the number of possible relations from \( A \) to \( B \):
+    \( \underbrace{2 \cdot 2 \cdots 2}_{mn \text{ factors}} = 2^{mn} \)
+
+    % A relation is a subset of the Cartesian product \( A \times B \), which has \( mn \) tuples.
+
+    % Constructing a relation is an \( mn \)-step process of
+    % iterating through each tuple in the Cartesian product
+    % and making a 2-way yes-no decision about whether to include it.
+
+    % To count the number of possible relations from \( A \) to \( B \),
+    % use the multiplication rule with 2:
+    % \( \underbrace{2 \cdot 2 \cdots 2}_{mn \text{ factors}} = 2^{mn} \)
+
+    % \( 2 \cdot 2 \cdots 2_{mn} \) possible relations
+    % that is, there are \( 2^{mn} \) relations from  \( A \) to \( B \).
+
+  \end{solution}
+
+\item How many functions are there from $A$ to $B$? Explain.
+
+  \begin{solution}
+    A function is a relation where each element of \( A \) is assigned to a single element of \( B \).
+
+    % 1.
+    To construct a function,
+    iterate through each element in \( A \)
+    and assign it to a single element of \( B \).
+
+    % 2.
+    Each assignment thus has \( n \) possible outcomes
+    and can be made without reference to previous decisions
+    because each element of \( A \) can be assigned to any one element of \( B \).
+
+    % 3.
+    Furthermore, each sequence of assignments produces a different function
+    and every function is produced by some sequence of assignments
+    because the process iterates through each element in \( A \) exactly once
+    and produces every possible assignment from \( A \) to a single element of \( B \).
+
+    % 4.
+    Since the operation requires \( m \) steps,
+    each of which has \( n \) possible outcomes,
+    use the multiplication rule to count the number of functions from \( A \) to \( B \):
+    \( \underbrace{n \cdot n \cdots n}_{m \text{ factors}} = n^{m} \)
+  \end{solution}
+
+\item What fraction of the relations from $A$ to $B$ are functions?
+
+  \begin{solution}
+    The fraction is \( \displaystyle \frac{n^m}{2^{mn}} \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{24}
+In each of 24--28,
+determine how many times the innermost loop will be iterated when the algorithm segment is implemented and run.
+(Assume that \(m, n, p, a, b, c\), and $d$ are all positive integers.)
+
+\begin{tabbing}
+{\bfseries for} \= \(i \coloneq 1\) {\bfseries to} 30 \\
+          \> {\bfseries for} \= \(j \coloneq 1\) {\bfseries to} 15 \\
+          \>           \> {\it [Statements in body of inner loop.]} \\
+          \>           \> {\it [None contain branching statements that lead outside the loop.]} \\
+          \> {\bfseries next j} \\
+{\bfseries next i}
+\end{tabbing}
+
+\begin{solution}
+  The inner loop will execute \( (30 - 1 + 1) \cdot (15 - 1 + 1) = 30 \cdot 15 = 450 \) times.
+\end{solution}
+
+
+\prob{27}
+\begin{tabbing}
+{\bfseries for} \= \(i \coloneq 5\) {\bfseries to} 50 \\
+          \> {\bfseries for} \= \(j \coloneq 10\) {\bfseries to} 20 \\
+          \>           \> {\it [Statements in body of inner loop.]} \\
+          \>           \> {\it [None contain branching statements that lead outside the loop.]} \\
+          \> {\bfseries next j} \\
+{\bfseries next i}
+\end{tabbing}
+
+\begin{solution}
+  The inner loop will execute \( (50 - 5 + 1) \cdot (20 - 10 + 1) = 46 \cdot 11 = 506 \) times.
+\end{solution}
+
+
+\prob{31}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  If $p$ is a prime number and $a$ is a positive integer,
+  how many distinct positive divisors does $p^a$ have?
+
+  \begin{solution}
+    The integer \( p^a \) is divisible by \( 1, p, p^2, \ldots, p^a \),
+    that is, \( p^k \)
+    for each \( k \) in the sequence \( 0 \) to \( a \).
+
+    Furthermore, by the unique factorization of integers theorem,
+    any positive divisor of \( p^a \) has no prime factors other than \( p \).
+
+    So \( p^a \) has \( a - 0 + 1 = a + 1 \) distinct positive divisors.
+  \end{solution}
+
+\item
+  If $p$ and $q$ are distinct prime numbers
+  and $a$ and $b$ are positive integers,
+  how many distinct positive divisors does $p^a q^b$ have?
+
+  \begin{solution}
+     By the unique factorization of integers theorem,
+     the positive divisors of \( p^a q^b \) are exactly the integers \( p^i q^j \)
+     with \( 0 \le i \le a \) and \( 0 \le j \le b \).
+     Since \( p \) and \( q \) are distinct primes,
+     different pairs \( (i, j) \) give different divisors.
+
+     Produce the divisors in two steps:
+     choose the exponent \( i \) of \( p \)
+     (\( a + 1 \) ways),
+     then choose the exponent \( j \) of \( q \)
+     (\( b + 1 \) ways, regardless of the choice of \( i \)).
+
+     By the multiplication rule, \( p^a q^b \) has
+     \( (a + 1)(b + 1) \) distinct positive divisors.
+  \end{solution}
+
+
+\item If $p, q$, and $r$ are distinct prime numbers
+  and $a, b$, and $c$ are positive integers,
+  how many distinct positive divisors does $p^a q^b r^c$ have?
+
+  \begin{solution}
+    By the unique factorization of integers theorem,
+    the positive divisors of \( p^a q^b r^c \) are exactly the integers \( p^i q^j r^k \)
+    with \( 0 \le i \le a \), \( 0 \le j \le b \), and \( 0 \le k \le c \).
+    Since \( p \), \( q \), and \( r \) are distinct primes,
+    different tuples \( (i, j, k) \) give different divisors.
+
+    Produce the divisors with a three-step operation:
+    choose the exponent \( i \) of \( p \)
+    (\( a + 1 \) ways),
+    then choose the exponent \( j \) of \( q \)
+    (\( b + 1 \) ways regardless of the choice of \( i \)),
+    then choose the exponent \( k \) of \( r \)
+    (\( c + 1 \) ways regardless of the choice of \( i \) and \( j \)).
+
+    By the multiplication rule, \( p^a q^b r^c \) has
+    \( (a + 1)(b + 1)(c + 1) \) distinct positive divisors.
+  \end{solution}
+
+\item
+  If \(p_1, p_2, \ldots, p_m\) are distinct prime numbers
+  and \(a_1, a_2, \ldots, a_m\) are positive integers,
+  how many distinct positive divisors does \(p_1^{a_1} p_2^{a_2} \cdots p_m^{a_m}\) have?
+
+  \begin{solution}
+    By the unique factorization of integers theorem,
+    the positive divisors of \(p_1^{a_1} p_2^{a_2} \cdots p_m^{a_m}\)
+    are exactly the integers \( p_1^{i_1} p_2^{i_2} \cdots p_m^{i_m} \)
+    with \( 0 \le i_1 \le a_1 \), \( 0 \le i_2 \le a_2 \), \( \ldots, 0 \le i_m \le a_m \).
+    Since \( p_1, p_2, \ldots, p_m \) are distinct primes,
+    different tuples \( (i_1, i_2, \ldots, i_m) \) give different divisors.
+
+    Choosing a divisor is an \( m \)-step operation:
+    choose the exponent \( i_1 \) of \( p_1 \)
+    (\( a_1 + 1 \) ways),
+    then choose the exponent \( i_2 \) of \( p_2 \)
+    (\( a_2 + 1 \) ways regardless of the choice of \( i_1 \)),
+    \( \ldots \),
+    then choose the exponent \( i_m \) of \( p_m \)
+    (\( a_m + 1 \) ways regardless of the choice of \( i_1, i_2, \ldots \)).
+
+    By the multiplication rule,
+    \(p_1^{a_1} p_2^{a_2} \cdots p_m^{a_m}\) has
+    \( (a_1 + 1)(a_2 + 1) \cdots (a_m + 1) \) distinct possible divisors.
+
+    This can be represented as \( \displaystyle \prod_{k=1}^{m} (a_k + 1) \).
+  \end{solution}
+
+\item
+  What is the smallest positive integer with exactly 12 divisors?
+
+  \begin{solution}
+    % The smallest positive integer with exactly 12 divisors is \( 2^{11} = 2048 \).
+
+    From part (d):
+    if \( n = p_1^{a_1} p_2^{a_2} \cdots p_m^{a_m} \),
+    then \( n \) has \( (a_1 + 1)(a_2 + 1) \cdots (a_m + 1) \) divisors.
+
+    So write 12 as a product of integers that are each at least 2:
+    \( 12 \), \( 6 \cdot 2 \), \( 4 \cdot 3 \), and \( 3 \cdot 2 \cdot 2 \).
+    These correspond to the exponent lists \( 11 \); \( 5, 1 \); \( 3, 2 \); and \( 2, 1, 1 \).
+    For each exponent list, the smallest \( n \) is obtained by using the smallest primes
+    and assigning the largest exponents to the smallest primes:
+
+    \begin{tabular}{lll}
+      Factorization of 12 & Exponents & Smallest \( n \) \\ \hline
+      \( 12 \)      & \( 11 \)      & \( 2^{11} = 2048 \) \\
+      \( 6 \cdot 2 \)    & \( 5, 1 \)    & \( 2^5 \cdot 3 = 96 \) \\
+      \( 4 \cdot 3 \)    & \( 3, 2 \)    & \( 2^3 \cdot 3^2 = 72 \) \\
+      \( 3 \cdot 2 \cdot 2 \) & \( 2, 1, 1 \) & \( 2^2 \cdot 3 \cdot 5 = 60 \) \\
+    \end{tabular}
+
+    So the smallest positive integer with exactly 12 divisors is \( 60 \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{34}
+Five people are to be seated around a circular table.
+Two seatings are considered the same if one is a rotation of the other.
+How many different seatings are possible?
+
+\begin{solution}
+  There are \( 4! = 24 \) possible seatings.
+\end{solution}
+
+\end{problems}
+\end{document}

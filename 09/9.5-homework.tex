@@ -1,0 +1,375 @@
+\input{../include/preamble.tex}
+
+\hwsetup{9}{9.5}{October 27, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{3}
+Write an equation relating \(P(7,2)\) and \(\binom{7}{2}\).
+
+\begin{solution}
+  \( \displaystyle P(7, 2) = \binom{7}{2} \cdot 2! \)
+\end{solution}
+
+\prob{5}
+Use Theorem 9.5.1 to compute each of the following.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item \(\binom{6}{0}\)
+  \begin{solution}
+    \[
+      \binom{6}{0} = \frac{6!}{0! (6 - 0)!} = \frac{6!}{6!} = 1
+    \]
+  \end{solution}
+
+\item \(\binom{6}{1}\)
+  \begin{solution}
+    \[
+      \binom{6}{1} = \frac{6!}{1! (6 - 1)!} = \frac{6!}{5!} = 6
+    \]
+  \end{solution}
+
+\item \(\binom{6}{2}\)
+  \begin{solution}
+    \[
+      \binom{6}{2} = \frac{6!}{2! (6 - 2)!} = \frac{6!}{2! \cdot 4!} = \frac{6 \cdot 5}{2 \cdot 1} = 3 \cdot 5 = 15
+    \]
+  \end{solution}
+
+\item \(\binom{6}{3}\)
+  \begin{solution}
+    \[
+      \binom{6}{3} = \frac{6!}{3! (6 - 3)!} = \frac{6!}{3! \cdot 3!} = \frac{6 \cdot 5 \cdot 4}{3 \cdot 2 \cdot 1} = 5 \cdot 4 = 20
+    \]
+  \end{solution}
+
+\item \(\binom{6}{4}\)
+  \begin{solution}
+    \[
+      \binom{6}{4} = \frac{6!}{4! (6 - 4)!} = \frac{6!}{4! \cdot 2!} = \frac{6 \cdot 5}{2 \cdot 1} = 3 \cdot 5 = 15
+    \]
+  \end{solution}
+
+\item \(\binom{6}{5}\)
+  \begin{solution}
+    \[
+      \binom{6}{5} = \frac{6!}{5! (6 - 5)!} = \frac{6!}{5!} = 6
+    \]
+  \end{solution}
+
+\item \(\binom{6}{6}\)
+  \begin{solution}
+    \[
+      \binom{6}{6} = \frac{6!}{6! (6 - 6)!} = \frac{6!}{6!} = 1
+    \]
+  \end{solution}
+\end{enumerate}
+
+
+\prob{6}
+A student council consists of 15 students.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item In how many ways can a committee of six be selected from the council?
+  \begin{solution}
+    \begin{align*}
+      \binom{15}{6} &= \frac{15!}{6! (15 - 6)!} \\
+      &= \frac{15!}{6! \cdot 9!} \\
+      &= \frac{15 \cdot 14 \cdot 13 \cdot 12 \cdot 11 \cdot 10}{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1} \\
+      &= \frac{7 \cdot 13 \cdot 11 \cdot 5}{1} = 5005
+    \end{align*}
+  \end{solution}
+
+\item
+  Two council members have the same major and are not permitted to serve together on a committee.
+  How many ways can a committee of six be selected from the membership of the council?
+  \begin{solution}
+    Let \( A \) and \( B \) be the two concil members tht have the same major.
+    Also, let \( a \) be the combinations with \( A \) and without \( B \),
+    \( b \) be the combinations without \( A \) and with \( B \),
+    and \( c \) be the combinations without \( A \) and \( B \).
+    Then calculate the sum \( a + b + c \):
+    \begin{align*}
+      a &= b = \binom{13}{5} \\
+        &= \frac{13!}{5! (13 - 5)!} = \frac{13!}{5! \cdot 8!} \\
+        &= \frac{13 \cdot 12 \cdot 11 \cdot 10 \cdot 9}{5 \cdot 4 \cdot 3 \cdot 2 \cdot 1} \\
+        &= \frac{13 \cdot 11 \cdot 9}{1} = 1287 \\
+      c &= \binom{13}{6} \\
+        &= \frac{13!}{6! (13 - 6)!} = \frac{13!}{6! \cdot 7!} \\
+        &= \frac{13 \cdot 12 \cdot 11 \cdot 10 \cdot 9 \cdot 8}{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1} \\
+        &= \frac{13 \cdot 11 \cdot 3 \cdot 4}{1} = 1716 \\
+      \intertext{The sum is:}
+      a + b + c &= 1287 + 1287 + 1716 = 4290
+    \end{align*}
+  \end{solution}
+
+\item Two council members always insist on serving on committees together.
+  If they can’t serve together,
+  they won’t serve at all.
+  How many ways can a committee of six be selected from the council membership?
+
+  \begin{solution}
+    Let \( a \) be the combinations without the two council members
+    and \( b \) be the combinations with both council members.
+    Then calculate the sum of \( a \) and \( b \).
+
+    \begin{align*}
+      a &= \binom{13}{6} = 1716 && \text{(see above)} \\
+      b &= \binom{13}{4} = \frac{13!}{4! (13 - 4)!} = \frac{13!}{4! \cdot 9!} \\
+        &= \frac{13 \cdot 12 \cdot 11 \cdot 10}{4 \cdot 3 \cdot 2 \cdot 1} = \frac{13 \cdot 11 \cdot 5}{1} = 715 \\
+      \intertext{The sum is:}
+      a + b &= 1716 + 715 = 2431
+    \end{align*}
+  \end{solution}
+
+\item Suppose the council contains eight men and seven women.
+\begin{enumerate}[label=(\roman*)]
+\item How many committees of six contain three men and three women?
+  \begin{solution}
+    First, select 3 of the 8 men.  Let \( a \) be the combination of men \( \binom{8}{3} \).
+    Second, select 3 of the 7 women.  Let \( b \) be the combination of women \( \binom{7}{3} \).
+    The combinations are:
+    \begin{align*}
+      a &= \binom{8}{3} = \frac{8!}{3! (8 - 3)!} = \frac{8!}{3! \cdot 5!} \\
+        &= \frac{8 \cdot 7 \cdot 6}{3 \cdot 2 \cdot 1} = \frac{8 \cdot 7}{1} = 56 \\
+      b &= \binom{7}{3} = \frac{7!}{3! (7 - 3)!} = \frac{7!}{3! \cdot 4!} \\
+        &= \frac{7 \cdot 6 \cdot 5}{3 \cdot 2 \cdot 1} = \frac{7 \cdot 5}{1} = 35 \\
+      \intertext{Multiply}
+      ab &= 56 \cdot 35 = 1960
+    \end{align*}
+  \end{solution}
+
+\item How many committees of six contain at least one woman?
+  \begin{solution}
+    Let \( a \) be the total number of combinations \( \binom{15}{6} \),
+    and \( b \) be the combinations with no women \( \binom{8}{6} \).
+    Then calculate \( a - b \).
+    \begin{align*}
+      a &= \binom{15}{6} = 5005 && \text{(see above)} \\
+      b &= \binom{8}{6}
+          = \frac{8!}{6! (8 - 6)!}
+          = \frac{8!}{6! \cdot 2!}
+          = \frac{8 \cdot 7}{2 \cdot 1}
+          = \frac{4 \cdot 7}{1} = 28 \\
+      \intertext{The difference:}
+      a - b &= 5005 - 28 = 4977
+    \end{align*}
+  \end{solution}
+\end{enumerate}
+
+\item Suppose the council consists of three freshmen, four sophomores, three juniors, and five seniors.
+  How many committees of eight contain two representatives from each class?
+
+  \begin{solution}
+  Let \( a \) be the combinations of two of three freshmen \( \binom{3}{2} \),
+  \( b \) be the combinations of two of four sophomores \( \binom{4}{2} \),
+  \( c \) be the combinations of two of three juniors \( \binom{3}{2} \),
+  and \( d \) be the combinations of two of five seniors \( \binom{5}{2} \).
+  Then calculate the product of \( abcd \).
+    \begin{align*}
+      a = c &= \binom{3}{2}
+          = \frac{3!}{2! (3 - 2)!}
+          = \frac{3!}{2!} = 3 \\
+      b &= \binom{4}{2}
+          = \frac{4!}{2! (4 - 2)!}
+          = \frac{4!}{2! \cdot 2!}
+          = \frac{4 \cdot 3}{2 \cdot 1} = 6 \\
+      d &= \binom{5}{2}
+          = \frac{5!}{2! (5 - 2)!}
+          = \frac{5!}{2! 3!}
+          = \frac{5 \cdot 4}{2 \cdot 1} = 10 \\
+      \intertext{The product:}
+      abcd &= 3 \cdot 6 \cdot 3 \cdot 10 = 540
+    \end{align*}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{9}
+A club is considering changing its bylaws.
+In an initial straw vote on the issue,
+24 of the 40 members of the club favored the change and 16 did not.
+A committee of six is to be chosen from the 40 club members to devote further study to the issue.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  What is the total number of committees of six
+  that can be formed from the club membership?
+
+  \begin{solution}
+    \begin{align*}
+      \binom{40}{6}
+      &= \frac{40!}{6! (40 - 6)!} \frac{40!}{6! \cdot 34!} \\
+      &= \frac{40 \cdot 39 \cdot 38 \cdot 37 \cdot 36 \cdot 35}{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}
+        = \frac{39 \cdot 38 \cdot 37 \cdot 2 \cdot 35}{1} = 3838380
+    \end{align*}
+  \end{solution}
+
+\item
+  How many of the total number of committees
+  will contain at least three club members
+  who, in the preliminary survey, favored the change in the bylaws?
+
+  \begin{solution}
+    Let \( a \) be all combinations,
+    \( b \) be all combinations with 0 who voted in for and 6 who voted against,
+    \( c \) be all combinations with 1 who voted in for and 5 who voted against,
+    \( d \) be all combinations with 2 who voted in for and 4 who voted against.
+    Then subtract \( a - b - c - d \).
+    \begin{align*}
+      a &= \binom{40}{6} = 3838380 && \text{(see above)} \\
+      b &= \binom{24}{0} \binom{16}{6} = 1 \cdot 8008 = 8008 \\
+      c &= \binom{24}{1} \binom{16}{5} = 24 \cdot 4368 = 104832 \\
+      d &= \binom{24}{2} \binom{16}{4} = 276 \cdot 1820 = 502320 \\
+      \intertext{The difference is}
+      a - b - c - d &= 3223220
+    \end{align*}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{13}
+A coin is tossed ten times.
+In each case the outcome H (for heads) or T (for tails) is recorded.
+(One possible outcome of the ten tosses is denoted T H H T T T H T T H.)
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item
+  What is the total number of possible outcomes of the coin-tossing experiment?
+
+  \begin{solution}
+    \( \left( \binom{2}{1} \right)^{10} = 2^{10} 1024 \)
+  \end{solution}
+
+\item
+  In how many of the possible outcomes are exactly five heads obtained?
+  \begin{solution}
+    \(\binom{10}{5}\binom{5}{5} = 252\)
+  \end{solution}
+
+\item
+  In how many of the possible outcomes are at least eight heads obtained?
+  \begin{solution}
+    \( \binom{10}{10} + \binom{10}{9} + \binom{10}{8} = 1 + 10 + 45 = 56 \)
+  \end{solution}
+
+\item
+  In how many of the possible outcomes is at least one head obtained?
+  \begin{solution}
+    \( 1024 - \binom{10}{0} = 1024 - 1 = 1023 \)
+  \end{solution}
+
+\item
+  In how many of the possible outcomes is at most one head obtained?
+  \begin{solution}
+    \( \binom{10}{0} + \binom{10}{1} = 1 + 10 = 11 \)
+  \end{solution}
+\end{enumerate}
+
+
+\prob{16}
+Suppose that three microchips in a production run of forty are defective. A sample of five is to be selected to be checked
+for defects.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item How many different samples can be chosen?
+\begin{solution}
+  \( \binom{40}{5} = 658008 \)
+\end{solution}
+
+\item How many samples will contain at least one defective chip?
+\begin{solution}
+  \( \binom{40}{5} - \binom{37}{5} = 658008 - 435897 = 222111 \)
+\end{solution}
+
+\item What is the probability that a randomly chosen sample of five contains at least one defective chip?
+\begin{solution}
+  \( \frac{222111}{658008} \approx 0.337550607287 \)
+\end{solution}
+\end{enumerate}
+
+
+\prob{22}
+Each symbol in the Braille code is represented by a rectangular arrangement of six dots,
+each of which may be raised or flat against a smooth background.
+For instance, when the word Braille is spelled out, it looks like this:
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[scale=0.5]{../include/9.5.22.png}
+\end{figure}
+
+Given that at least one of the six dots must be raised,
+how many symbols can be represented in the Braille code?
+
+\begin{solution}
+  \( 2^6 - \binom{6}{0} = 64 - 1 = 63 \)
+\end{solution}
+
+
+\prob{24}
+The number 42 has the prime factorization \(2 \cdot 3 \cdot 7\). Thus 42 can be written in four ways as a product of
+two positive integer factors (without regard to the order of the factors): \(1 \cdot 42, 2 \cdot 21, 3 \cdot 14\),
+and \(6 \cdot 7\). Answer a–d below without regard to the order of the factors.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item List the distinct ways the number 210 can be written as a product of two positive integer factors.
+
+\item If \(n = p_1 p_2 p_3 p_4\), where the \(p_i\) are distinct prime numbers, how many ways can \(n\) be written as a
+product of two positive integer factors?
+
+\item
+  If \(n = p_1 p_2 p_3 p_4 p_5\), where the \(p_i\) are distinct prime numbers, how many ways can \(n\) be written
+as a product of two positive integer factors?
+
+
+\item
+  If \(n = p_1p_2 \cdots p_k\), where the \(p_i\) are distinct prime numbers, how many ways can \(n\) be written
+as a product of two positive integer factors?
+\end{enumerate}
+
+
+\prob{27}
+Let \(A\) be a set with eight elements.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item How many relations are there on \(A\)?
+
+\item How many relations on \(A\) are reflexive?
+
+\item How many relations on \(A\) are symmetric?
+
+\item How many relations on \(A\) are both reflexive and symmetric?
+
+\end{enumerate}
+
+
+
+\prob{30}
+Find the error in the following reasoning:
+“Consider forming a poker hand with two pairs as a five-step process.
+
+Step 1: Choose the denomination of one of the pairs.
+
+Step 2: Choose the two cards of that denomination.
+
+Step 3: Choose the denomination of the other of the pairs.
+
+Step 4: Choose the two cards of that second denomination.
+
+Step 5: Choose the fifth card from the remaining denominations.
+
+There are \(\binom{13}{1}\) ways to perform step 1,
+\(\binom{4}{2}\) ways to perform step 2,
+\(\binom{12}{1}\) ways to perform step 3,
+\(\binom{4}{2}\) ways to perform step 4,
+and \(\binom{44}{1}\) ways to perform step 5.
+Therefore, the total number of five-card poker hands with two pairs is \(13 \cdot 6 \cdot 12 \cdot 6 \cdot 44 = 247,104\).”
+
+\end{problems}
+\end{document}
