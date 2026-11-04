@@ -1,0 +1,315 @@
+\input{../include/preamble.tex}
+
+\hwsetup{10}{10.1}{November 3, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+In the graph below,
+determine whether the following walks
+are trails, paths, closed walks, circuits, simple circuits, or just walks.
+
+\includegraphics[scale=0.6]{../include/10.1.1.png}
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item \(v_0e_1v_1e_{10}v_5e_9v_2e_2v_1\)
+
+\begin{solution}
+    Trail.
+    The walk has has no repeated edges and has a repeated vertex, \(v_1\).
+    It is not a circuit because it does not begin and end at the same vertex.
+\end{solution}
+
+\item \(v_4e_7v_2e_9v_5e_{10}v_1e_3v_2e_9v_5\)
+
+  \begin{solution}
+    Walk.
+    The walk has repeated edge, \( e_9 \) (and a repeated vertex, \( v_2 \)).
+    It is not a circuit because it does not begin and end at the same vertex.
+  \end{solution}
+
+\item \(v_2\)
+
+  \begin{solution}
+    Trail.
+    The walk has no repeated edges and no repeated vertices.
+    It is not a circuit because it has no edges.
+  \end{solution}
+
+\item \(v_5v_2v_3v_4v_4v_5\)
+
+  \begin{solution}
+    Circuit.
+    The walk has no repeated edges, has a repeated vertex, (\(v_4\), and begins and ends on the same vertex, \( v_5 \).
+  \end{solution}
+
+\item \(v_2v_3v_4v_5v_2v_4v_3v_2\)
+
+  \begin{solution}
+    Closed walk.
+    The walk repeats an edge, \( \{ v_2, v_3 \} \) and \( \{ v_3 v_4 \} \), and begins and ends at the same vertex.
+  \end{solution}
+
+\item \(e_5e_8e_{10}e_3\)
+  \begin{solution}
+    Path.
+    The walk has no repeated edges or vertices.
+    It is not a circuit because it does not begin and end at the same vertex.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{4}
+Consider the following graph:
+\includegraphics[scale=0.5]{../include/10.1.4.png}
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item
+  How many paths are there from \(v_1\) to \(v_4\)?
+
+  \begin{solution}
+    There are three paths from \(v_1\) to \(v_4\).
+    The following walks do not repeat edges or vertices.
+    \begin{enumerate}[label=(\arabic*)]
+    \item \( v_1 e_1 v_2 e_2 v_3 e_5 v_4 \)
+    \item \( v_1 e_1 v_2 e_3 v_3 e_5 v_4 \)
+    \item \( v_1 e_1 v_2 e_4 v_3 e_5 v_4 \)
+    \end{enumerate}
+  \end{solution}
+
+\item
+  How many trails are there from \(v_1\) to \(v_4\)?
+
+  \begin{solution}
+    There are 9 trails from \(v_1\) to \(v_4\).
+
+    In addition to the three paths, the following walks do not repeat edges:
+    \begin{enumerate}[label=(\arabic*)]
+    \item \( v_1 e_1 v_2 e_2 v_3 e_3 v_2 e_3 v_3 e_5 v_4 \)
+    \item \( v_1 e_1 v_2 e_2 v_3 e_4 v_2 e_3 v_3 e_5 v_4 \)
+    \item \( v_1 e_1 v_2 e_3 v_3 e_2 v_2 e_3 v_3 e_5 v_4 \)
+    \item \( v_1 e_1 v_2 e_3 v_3 e_4 v_2 e_3 v_3 e_5 v_4 \)
+    \item \( v_1 e_1 v_2 e_4 v_3 e_2 v_2 e_3 v_3 e_5 v_4 \)
+    \item \( v_1 e_1 v_2 e_4 v_3 e_3 v_2 e_2 v_3 e_5 v_4 \)
+    \end{enumerate}
+
+    That is, there are \( 3! \) additional possibilities:
+    three choices of edges from \( v_2 \) to \( v_3 \),
+    two choices from \( v_3 \) back to \( v_2 \),
+    and one edge from \( v_2 \) back to \( v_3 \).
+  \end{solution}
+
+\item
+  How many walks are there from \(v_1\) to \(v_4\)?
+
+  \begin{solution}
+    There are infinite walks from \( v_1 \) to \( v_4 \) because a walk can traverse edges and vertices more than once.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{9}
+Each of (a)--(c) describes a graph.
+In each case answer yes, no, or not necessarily to this question:
+Does the graph have an Euler circuit?
+Justify your answers.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  \(G\) is a connected graph with five vertices of degrees 2, 2, 3, 3, and 4.
+
+  \begin{solution}
+    No.
+    The graph has two vertices with degree of 3.
+
+    By the contrapositive of Theorem 10.1.2:
+    if some vertex of a graph has odd degree, then the graph does not have an Euler circuit.
+  \end{solution}
+
+\item
+  \(G\) is a connected graph with five vertices of degrees 2, 2, 4, 4, and 6.
+
+  \begin{solution}
+    Yes.
+    The graph is connected and the degrees of the vertices are positive even integers.
+
+    By Theorem 10.1.3:
+    if a graph \( G \) is connected and the degree of every vertex of \( G \) is a positive even integer, then \( G \) has an Euler circuit.
+  \end{solution}
+
+\item
+  \(G\) is a graph with five vertices of degrees 2, 2, 4, 4, and 6.
+
+  \begin{solution}
+    Not necessarily.
+    The graph may not be connected.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{12}
+Determine which of the graphs in 12--17 have Euler circuits.
+If the graph does not have an Euler circuit, explain why not.
+If it does have an Euler circuit, describe one.
+
+\includegraphics[scale=0.4]{../include/10.1.12.png}
+
+\begin{solution}
+  The following circuit traverses each edge exactly once:
+  \( e_1 e_2 e_7 e_5 e_4 e_3 e_6 e_8\).
+\end{solution}
+
+
+\prob{14}
+\includegraphics[scale=0.4]{../include/10.1.14.png}
+
+\begin{solution}
+  \begin{align*}
+    C &= abcdefia && \\
+    C' &= bhi & C &= abhibcdefia \\
+    C'' &= hcgdfgh & C &= abhcgdfghibcdefia
+  \end{align*}
+\end{solution}
+
+\prob{19}
+For each of the graphs in \(19-21\),
+determine whether there is an Euler trail from \(u\) to \(w\).
+If there is, find such a trail.
+
+\includegraphics[scale=0.4]{../include/10.1.19.png}
+
+\begin{solution}
+  There is an Euler trail because deg(u) is odd, deg(w) is odd, and the degree of the other vertices is even.
+
+  One Euler trail is,
+  \( u v_1 v_0 v_7 u v_2 v_3 v_4 v_2 v_6 v_4 w v_6 v_5 w \).
+\end{solution}
+
+\prob{22}
+The following is a floor plan of a house.
+Is it possible to enter the house in room A,
+travel through every interior doorway of the house exactly once,
+and exit out of room E?
+If so, how can this be done?
+
+\includegraphics[scale=0.4]{../include/10.1.22.png}
+
+\begin{solution}
+  There is an Euler trail because deg(A) is odd, deg(E) is odd, and the degree of the other vertices is even.
+
+  One Euler trail is, \( A H G B C D G F E \).
+\end{solution}
+
+\prob{25}
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item
+  Find the complement of the graph \(K_4\), the complete graph on four vertices.
+
+  \begin{solution}
+    Since the complete graph \( K_4 \) has 4 vertices and edges connecting each distinct pair of vertices,
+    the complement \( K_4' \) has 4 vertices with no edges.
+  \end{solution}
+\item
+  Find the complement of the graph \(K_{3,2}\), the complete bipartite graph on (3, 2) vertices.
+
+  \begin{solution}
+    For complete bipartite graph \( K_{3,2} \),
+    let \( V \) be the subset with 3 vertices and \( W \) be the subset with 2 vertices.
+
+    Since \( K_{3,2} \) has
+    \begin{itemize}
+    \item exactly one edge from each vertex of $V$ to each vertex of $W$
+    \item no edge from any one vertex of $V$ to any other vertex of $V$
+    \item no edge from any one vertex of $W$ to any other vertex of $W$
+    \end{itemize}
+    the complement \( K_{3,2}' \) has
+    \begin{itemize}
+    \item no edges from each vertex of $V$ to each vertex of $W$
+    \item edges from each vertex of $V$ to every other vertex of $V$
+    \item edges from each vertex of $W$ to every other vertex of $W$
+    \end{itemize}
+    In other words, the complement is the disconnected graph composed of \( V_3 \) and \( W_2 \), which are themselves complete graphs.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{27}
+Let \(G\) be a simple graph with \(n\) vertices.
+What is the relation between the number of edges of \(G\) and the number of edges of the complement \(G'\)?
+
+{\it Hint:} Consider the graph obtained by taking the vertices and edges of \(G\) plus all the edges of \(G'\).
+
+\begin{solution}
+  Calculate the number of edges in the complement \(G'\)
+  by taking the number of edges in the complete graph
+  and subtracting the number of vertices in \( G \).
+\end{solution}
+
+
+\prob{29}
+Find Hamiltonian circuits for each of the graphs in 29 and 30.
+
+\includegraphics[scale=0.4]{../include/10.1.29.png}
+
+\begin{solution}
+  One Hamiltonian circuit:
+  \( v_0 v_1 v_2 v_3 v_4 v_5 v_6 v_7 v_0 \)
+\end{solution}
+
+
+\prob{33}
+Show that none of the graphs in 31--33 has a Hamiltonian circuit.
+
+\includegraphics[scale=0.4]{../include/10.1.33.png}
+
+\begin{solution}
+  If the graph \( G \) has a Hamiltonian circuit,
+  by Proposition 10.1.6,
+  it has a subgraph \( H \) that
+  \begin{enumerate*}[label=(\arabic*)]
+  \item contains every vertex of \( G \),
+  \item is connected,
+  \item has the same number of edges as vertices, and
+  \item is such that every vertex has degree 2
+  \end{enumerate*}
+
+  Since \( H \) has 7 vertices and 7 edges such that every vertex has a degree of 2,
+  vertex \( B \) must have 3 edges removed from \( G \) to create \( H \).
+  Removing edge \( \{ B, D \} \) is possible because it leaves vertex \( D \) with a degree of 2.
+  However, it is not possible to remove the other edges:
+  \begin{itemize}
+  \item removing edge \( \{ A, B \} \) would leave vertex \( A \) with a degree of 1;
+  \item removing edge \( \{ B, C \} \) would leave vertex \( C \) with a degree of 1;
+  \item removing edge \( \{ B, F \} \) would leave vertex \( F \) with a degree of 1; and
+  \item removing edge \( \{ B, E \} \) would leave vertex \( E \) with a degree of 1.
+  \end{itemize}
+
+  Therefore, the graph does not have a Hamiltonian circuit.
+\end{solution}
+
+
+\prob{54}
+For what values of \(m\) and \(n\) does the complete bipartite graph on \((m, n)\) vertices
+have (a) an Euler circuit? (b) a Hamiltonian circuit?
+Justify your answers.
+
+\begin{solution}
+  A complete bipartite graph \( K_{m, n} \) has a Euler circuit when \( m \) and \( n \) are even and \( > 0 \).
+
+  A graph has a Euler circuit if, and only if, each vertex has an even degree.
+  When \( m \) or \( n \) is odd, that creates vertices with odd degrees.
+
+  The graph \( K_{m, n} \) has a Hamiltonian circuit when \( m = n \) and \( m = n \ge 2 \).
+  \( m \) and \( n \) are greater than 2 because it is impossible to create a circuit with a single node in either subset.
+
+  The equivalence \( m = n \) is because
+  traversing the graph involves alternating between a vertex in one subset and a vertex in the other.
+  In order to start and end from the same vertex, there must be an equal number.
+\end{solution}
+
+\end{problems}
+\end{document}

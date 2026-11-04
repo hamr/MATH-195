@@ -1,0 +1,127 @@
+\input{../include/preamble.tex}
+
+\hwsetup{10}{10.3}{November 3, 2026}
+
+\begin{document}
+\begin{problems}
+\prob{1}
+For each pair of graphs \(G\) and \(G'\) in 1--5,
+determine whether \(G\) and \(G'\) are isomorphic.
+If they are,
+give functions \(g: V(G) \to V(G')\) and \(h: E(G) \to E(G')\) that define the isomorphism.
+If they are not,
+give an invariant for graph isomorphism that they do not share.
+
+\includegraphics[scale=0.55]{../include/10.3.1.png}
+
+\begin{solution}
+  \begin{tabular}{cccc}
+    \( V(G) \) & \( V(G') \) & \( E(G) \) & \( E(G') \) \\ \hline
+    \( v_1 \) & \( w_4 \) & \( e_1 \) & \( f_4 \) \\
+    \( v_2 \) & \( w_3 \) & \( e_2 \) & \( f_3 \) \\
+    \( v_3 \) & \( w_2 \) & \( e_3 \) & \( f_2 \) \\
+    \( v_4 \) & \( w_1 \) & \( e_4 \) & \( f_1 \) \\
+  \end{tabular}
+\end{solution}
+
+
+\prob{6}
+For each pair of simple graphs \(G\) and \(G'\) in 6--13,
+determine whether \(G\) and \(G'\) are isomorphic.
+If they are,
+give a function \(g: V(G) \to V(G')\) that defines the isomorphism.
+If they are not,
+give an invariant for graph isomorphism that they do not share.
+
+\includegraphics[scale=0.55]{../include/10.3.6.png}
+
+\begin{solution}
+    \begin{tabular}{cc}
+    \( V(G) \) & \( V(G') \) \\ \hline
+    \( v_1 \) & \( w_2 \) \\
+    \( v_2 \) & \( w_1 \) \\
+    \( v_3 \) & \( w_4 \) \\
+    \( v_4 \) & \( w_3 \) \\
+  \end{tabular}
+\end{solution}
+
+
+\prob{8}
+\includegraphics[scale=0.6]{../include/10.3.8.png}
+
+\begin{solution}
+  \begin{tabular}{cc}
+    \( V(G) \) & \( V(G') \) \\ \hline
+    \( a \) & \( z \) \\
+    \( b \) & \( v \) \\
+    \( c \) & \( w \) \\
+    \( d \) & \( x \) \\
+    \( e \) & \( y \) \\
+    \( f \) & \( u \) \\
+  \end{tabular}
+\end{solution}
+
+
+\prob{10}
+\includegraphics[scale=0.5]{../include/10.3.10.png}
+
+\begin{solution}
+  \begin{tabular}{cc}
+    \( V(G) \) & \( V(G') \) \\ \hline
+    \( a \) & \( t \) \\
+    \( c \) & \( u \) \\
+    \( e \) & \( v \) \\
+    \( g \) & \( w \) \\
+    \( b \) & \( x \) \\
+    \( d \) & \( y \) \\
+    \( f \) & \( z \) \\
+  \end{tabular}
+\end{solution}
+
+
+\prob{14}
+Draw all nonisomorphic simple graphs with three vertices.
+
+\begin{solution}
+  Nonisomorphic simple graphs with three vertices, \( \{ v_1, v_2, v_3 \} \).
+  \begin{enumerate}[label=\arabic*.]
+  \item with no edges
+  \item with 1 edge: \( (v_1, v_2) \)
+  \item with 2 edges: \( (v_1, v_2 ), (v_2, v_3) \)
+  \item with 3 edges: \( (v_1, v_2 ), (v_2, v_3), (v_3, v_1) \)
+  \end{enumerate}
+\end{solution}
+
+\prob{18}
+Draw all nonisomorphic graphs with four vertices and three edges.
+
+\begin{solution}
+  There are 20 nonisomorphic graphs with four vertices \( \{ v_1, v_2, v_3, v_4 \} \).
+
+  \begin{enumerate}[label=\arabic*.]
+  \item 3 with no loops, no parallel edges: \( (v_1, v_2), (v_1, v_3), (v_1, v_4) \)
+  \item \( (v_1, v_2), (v_1, v_3), (v_2, v_3) \)
+  \item \( (v_1, v_2), (v_2, v_3), (v_3, v_4) \)
+  \item 3 with no loops, with parallel edges: \( (v_1, v_2), (v_2, v_3), (v_3, v_2) \)
+  \item \( (v_1, v_2), (v_3, v_4), (v_4, v_3) \)
+  \item \( (v_1, v_2), (v_2, v_1), (v_1, v_2) \)
+  \item 6 with one loop: \( (v_1, v_1), (v_1, v_2), (v_2, v_3) \)
+  \item \( (v_1, v_2), (v_2, v_2), (v_2, v_3) \)
+  \item \( (v_1, v_2), (v_2, v_3), (v_4, v_4) \)
+  \item \( (v_1, v_2), (v_2, v_1), (v_2, v_2) \)
+  \item \( (v_1, v_2), (v_2, v_1), (v_3, v_3) \)
+  \item \( (v_1, v_2), (v_3, v_4), (v_1, v_1) \)
+  \item with two loops \( (v_1, v_1), (v_1, v_1), (v_1, v_2) \)
+  \item \( (v_1, v_2), (v_1, v_1), (v_3, v_3) \)
+  \item \( (v_1, v_2), (v_3, v_3), (v_4, v_4) \)
+  \item \( (v_1, v_2), (v_1, v_1), (v_2, v_2) \)
+  \item \( (v_1, v_1), (v_1, v_1), (v_3, v_4) \)
+  \item with three loops \( (v_1, v_1), (v_2, v_2), (v_3, v_3) \)
+  \item \( (v_1, v_1), (v_1, v_1), (v_2, v_2) \)
+  \item \( (v_1, v_1), (v_1, v_1), (v_1, v_1) \)
+  \end{enumerate}
+
+\end{solution}
+
+\end{problems}
+\end{document}

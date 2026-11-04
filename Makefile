@@ -3,17 +3,12 @@ SRCS := 01/01-homework.tex \
 	02/02-homework.tex \
 	03/03-homework.tex \
 	04/04-homework.tex \
-	05/4.4-homework.tex \
-	05/4.5-homework.tex \
-	05/4.6-homework.tex \
-	06/4.7-homework.tex \
-	06/4.8-homework.tex \
-	07/4.10-homework.tex \
-	07/5.1-homework.tex \
-	07/5.2-homework.tex \
-	07/5.3-homework.tex \
-	08/8.2-homework.tex \
-	08/8.5-homework.tex
+	$(wildcard 05/*.tex) \
+	$(wildcard 06/*.tex) \
+	$(wildcard 07/*.tex) \
+	$(wildcard 08/*.tex) \
+	$(wildcard 09/*.tex) \
+	$(wildcard 10/*.tex)
 TARGETS := $(patsubst %.tex, %.pdf, $(SRCS))
 INCLUDES := .git/gitHeadInfo.gin include/preamble.tex
 
@@ -50,5 +45,5 @@ hooks:
 04/04-homework.pdf: 04/04-homework.tex 04/04-homework-3.4.tex 04/04-homework-4.1.tex 04/04-homework-4.2.tex 04/04-homework-4.3.tex $(INCLUDES) ## Module 4 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error
 
-%.pdf: %.tex $(INCLUDES)
+%.pdf: %.tex $(INCLUDES) .git/gitHeadInfo.gin
 	cd $(dir $@) && pdflatex -halt-on-error $(notdir $<)

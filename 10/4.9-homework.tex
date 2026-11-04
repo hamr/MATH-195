@@ -1,0 +1,335 @@
+\input{../include/preamble.tex}
+
+\hwsetup{10}{4.9}{November 3, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{5}
+In each of 5--13 either draw a graph with the specified properties or explain why no such graph exists.
+
+Graph with five vertices of degrees 1, 2, 3, 3, and 5.
+
+\begin{solution}
+  The total degree of the graph is even:  \( 1 + 2 + 3 + 3 + 5 = 14 \).
+  So the Handshake Theorem does not rule out a graph.
+
+  Example graph with vertices \( \{ a, b, c, d, e \} \) with degrees 1, 2, 3, 3, and 5 (in some order):
+  \( (a, a), (a, b), (a, d), (a, e), (b, c), (b, d), (c, d) \).
+
+  \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
+    \node (a) at (0,0)  {$a$};
+    \node (b) at (2,1)  {$b$};
+    \node (c) at (4,0)  {$c$};
+    \node (d) at (2,-1) {$d$};
+    \node (e) at (-2,0) {$e$};
+    \draw (a) edge[loop above] (a)
+    (a) -- (b)  (a) -- (d)  (a) -- (e)
+    (b) -- (c)  (b) -- (d)  (c) -- (d);
+  \end{tikzpicture}
+
+  Note that a vertex in a simple graph with 5 vertices has a maximum degree of 4,
+  so a loop or parallel edge is necessary to get a degree of 5.
+\end{solution}
+
+\prob{6}
+Graph with four vertices of degrees 1, 2, 3, and 3.
+
+\begin{solution}
+  No such graph exists.
+
+  By the Handshake Theorem,
+  the total degree equals twice the number of edges,
+  so the total degree must be even.
+  But we have \( 1 + 2 + 3 + 3 = 9 \), which is odd.
+\end{solution}
+
+\prob{7}
+Graph with four vertices of degrees 1, 1, 1, and 4.
+
+\begin{solution}
+  No such graph exists.
+
+  By the Handshake Theorem, the total degree of any graph must be even,
+  but we have \( 1 + 1 + 1 + 4 = 7 \), which is odd.
+
+  Also, a corollary of the Handshake Theeorem is that every graph has an even number of odd-degree vertices.
+  But the graph would have three vertices of odd degree.
+\end{solution}
+
+
+\prob{8}
+Graph with four vertices of degrees 1, 2, 3, and 4.
+
+\begin{solution}
+  The total degree is \( 1 + 2 + 3 + 4 = 10 \), which is even, so the Handshake Theorem does not rule it out.
+
+  Example graph with vertices \( \{ a, b, c, d \} \), with degrees 4, 1, 3, and 2, respectively:
+  % and edges \( (a, a), (a, c), (a, d), (b, c), (c, d) \).
+  \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
+    \node (a) at (0,0)    {$a$};
+    \node (c) at (2,0)    {$c$};
+    \node (d) at (1,-1.5) {$d$};
+    \node (b) at (4,0)    {$b$};
+    \draw (a) edge[loop above] (a)
+          (a) -- (c)  (a) -- (d)  (c) -- (d)  (b) -- (c);
+  \end{tikzpicture}
+\end{solution}
+
+
+\prob{9}
+Simple graph with four vertices of degrees 1, 2, 3, and 4.
+
+\begin{solution}
+  No such graph exists.
+
+  In a simple graph with 4 vertices,
+  each vertex can be adjacent to 4 other vertices
+  since loops and parallel edges are not allowed.
+  Thus each vertex has at most a degree of 3, and this graph has a vertex with a degree of 4.
+\end{solution}
+
+
+\prob{16}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  In a group of 15 people, is it possible for each person to have exactly 3 friends?
+  Justify your answer.
+  (Assume that friendship is a symmetric relationship:
+  If $x$ is a friend of $y$, then $y$ is a friend of $x$.)
+
+  \begin{solution}
+    No.
+
+    This can be represented as a graph where each person is a vertex and friendship is an edge between vertices.
+
+    Each vertex has a degree of 3, so the total degree of the graph is \( 15 \cdot 3 = 45 \), which is odd.
+    However, by the Handshake Theorem, the total degree of a graph equals twice the number of edges, so the total degree is even.
+
+    This is a contradiction, so no such graph exists.
+
+    % Alternatively, a corollary to the Handshake Theorem is that every graph has an even number of vertices with an odd degree.
+    % Here we have 15 vertices with a degree of 3.
+  \end{solution}
+\item
+  In a group of 4 people, is it possible for each person to have exactly 3 friends?
+  Justify your answer.
+
+  \begin{solution}
+    Yes.  This is a complete graph, \( K_4 \).
+
+    Example graph with vertices \( \{ a, b, c, d \} \), each with a degree of 3:
+
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
+      \node (a) at (0,2) {$a$};
+      \node (b) at (2,2) {$b$};
+      \node (c) at (2,0) {$c$};
+      \node (d) at (0,0) {$d$};
+      \draw (a) -- (b)  (a) -- (c)  (a) -- (d)
+      (b) -- (c)  (b) -- (d)  (c) -- (d);
+    \end{tikzpicture}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{18}
+Is there a simple graph, each of whose vertices has even degree?
+Justify your answer.
+
+\begin{solution}
+  Yes.
+
+  Consider a complete graph \( K_3 \) with vertices \( \{ a, b, c \} \) and edges \( (a, b), (a, c), (b, c) \)
+  The graph has no loops or parallel edges and each vertex has a degree of 2.
+
+  (A graph with 1 vertex and 0 edges also works since the vertex has a degree of 0.)
+\end{solution}
+
+
+\prob{21}  % I'm guessing this is supposed to be 21.
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  In a simple graph, must every vertex have degree that is less than the number of vertices in the graph? Why?
+
+  \begin{solution}
+    Yes.
+
+    In a simple graph of \( n \) vertices,
+    there are no loops or parallel edges,
+    and there are there are at most \( n - 1 \) other vertices for any vertex.
+
+    Each adjacent vertex contributes one degree,
+    so the degree of each vertex is at most \( n - 1 \).
+  \end{solution}
+
+\item
+  Can there be a simple graph that has four vertices all of different degrees? Why?
+
+  \begin{solution}
+    No.
+
+    In a simple graph with four vertices,
+    the degrees would have to be \( 0, 1, 2, 3 \) if each vertex had a different degree,
+    since degrees of \( \ge 4 \) are not possible (part a).
+
+    However, if a vertex has a degree of 3,
+    it is adjacent to every other vertex in the graph.
+    So the vertex with a degree of 0 would have a degree of 1.
+    This is a contradiction, so there is no such graph.
+  \end{solution}
+
+\item
+  For any integer $n \geq 2$, can there be a simple graph that has $n$ vertices all of different degrees? Why?
+
+  \begin{solution}
+    No.
+
+    In a simple graph with \( n \ge 2 \) vertices,
+    the degrees would have to be \( 0, 1, 2, \ldots, n - 1 \) if each vertex had a different degree,
+    since vertices of degrees \( \ge n \) are not possible (part a).
+    However, if a vertex has a degree of \( n - 1 \),
+    it is adjacent to every other vertex in the graph.
+    So the vertex with a degree of 0 would have a degree of 1.
+    This is a contradiction, so there is no such graph.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{22}
+In a group of two or more people, must there always be at least two people who are acquainted with the same number of people within the group? Why?
+
+{\it Hint:} Use the result of exercise 21, part (c).
+
+\begin{solution}
+  Yes.
+
+  The situation can be represented as a simple graph with vertices for people and edges for acquaintance relations.
+  There are no loops because this isn't the place to ponder self-acquaintance and there are no parallel edges because two people are either acquainted or not.
+  The number of edges is the number of people someone is acquainted with.
+
+  Since it is impossible for each vertex in a simple graph to have a different degree (exercise 21c),
+  at least two vertices must have the same degree.
+\end{solution}
+
+
+\prob{23}
+Recall that $K_{m,n}$ denotes a complete bipartite graph on $(m, n)$ vertices.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Draw $K_{4,2}$.
+    \begin{solution}
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
+      \foreach \i in {1,...,4} \node (v\i) at (\i,1.5) {$v_\i$};
+      \foreach \j in {1,2}     \node (w\j) at (\j+1,0) {$w_\j$};
+      \foreach \i in {1,...,4} \foreach \j in {1,2} \draw (v\i) -- (w\j);
+    \end{tikzpicture}
+  \end{solution}
+
+\item Draw $K_{1,3}$.
+  \begin{solution}
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
+      \node (v1) at (2,1.5) {$v_1$};
+      \foreach \j in {1,2,3} \node (w\j) at (\j,0) {$w_\j$};
+      \foreach \j in {1,2,3} \draw (v1) -- (w\j);
+    \end{tikzpicture}
+  \end{solution}
+
+\item Draw $K_{3,4}$.
+  \begin{solution}
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
+      \foreach \i in {1,2,3}   \node (v\i) at (\i+0.5,1.5) {$v_\i$};
+      \foreach \j in {1,...,4} \node (w\j) at (\j,0)       {$w_\j$};
+      \foreach \i in {1,2,3} \foreach \j in {1,...,4} \draw (v\i) -- (w\j);
+    \end{tikzpicture}
+  \end{solution}
+
+\item How many vertices of $K_{m,n}$ have degree $m$? degree $n$?
+
+  \begin{solution}
+    \( K_{m,n} \) has a set \( V \) of \( m \) vertices and a set \( W \) of \( n \) vertices.
+    Each vertex in \( V \) is adjacent to \( n \) vertices of \( W \), so each has degree \( n \).
+    And each vertex in \( W \) is adjacent to \( m \) vertices of \( V \), so each has degree \( m \).
+
+    So \( n \) vertices have degree \( m \), and \( m \) vertices have degree \( n \).
+  \end{solution}
+
+\item What is the total degree of $K_{m,n}$?
+
+  \begin{solution}
+    Since the \( m \) vertices of \( V \) each have degree \( n \),
+    and the \( n \) vertices of \( W \) each have degree \( m \).
+    The total degree is \( mn + nm = 2mn \).
+  \end{solution}
+
+\item Find a formula in terms of $m$ and $n$ for the number of edges of $K_{m,n}$.
+  Justify your answer.
+
+  \begin{solution}
+    By the Handshake Theorem, the total degree is twice the number of edges.
+    Since the total degree is \( 2mn \), the number of edges is \( mn \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{24}
+
+A (general) bipartite graph G is a simple graph
+whose vertex set can be partitioned
+into two disjoint nonempty subsets $V_1$ and $V_2$
+such that vertices in $V_1$ may be connected to vertices in $V_2$,
+but no vertices in $V_1$ are connected to other vertices in $V_1$
+and no vertices in $V_2$ are connected to other vertices in $V_2$.
+For example, the bipartite graph $G$ illustrated in (i) can be redrawn as shown in (ii).
+From the drawing in (ii),
+you can see that $G$ is bipartite
+with mutually disjoint vertex sets $V_1 = \{v_1, v_3, v_5\}$ and $V_2 = \{v_2, v_4, v_6\}$.
+
+\includegraphics[scale=0.5]{../include/4.9.24.1.png}
+
+Find which of the following graphs are bipartite.
+Redraw the bipartite graphs so that their bipartite nature is evident.
+
+\includegraphics[scale=0.5]{../include/4.9.24.2.png}
+
+\begin{solution}
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item
+    The graph is bipartite.
+
+    It has \( V_1 = \{ v_1, v_3 \} \) and \( V_2 = \{ v_2, v_4 \} \).
+  \item
+    The graph is not bipartite.
+
+    The graph is the complete graph \( K_3 \),
+    where each node is connected to every other node.
+    It is not possible to form a sets \( V_1 \) and \( V_2 \),
+    where no vertices in \( V_1 \)  are connected to other vertices in \( V_1 \)
+    and no vertices in \( V_2 \) are connected to other vertices in $V_2$.
+
+  \item
+    The graph is bipartite.
+
+    It has \( V_1 = \{ v_1, v_3, v_5 \} \) and \( V_2 = \{ v_2, v_4, v_6 \} \).
+
+  \item
+    The graph is not bipartite.
+
+    Focusing on the adjacent vertices, \( \{ v_2, v_4, v_5 \} \),
+    it is not possible to assign them to distinct subsets where two are not connected to each other.
+
+  \item
+    The graph is bipartite.
+
+    It has \( V_1 = \{ v_1, v_3 v_4 \} \) and \( V_2 = \{ v_2, v_5 \} \).
+
+  \item
+    The graph is not bipartite.
+
+    It is possible to make two sets \( V_1 = \{ v_1, v_3 \} \) and \( V_2 = \{ v_2, v_5 \} \).
+    However, \( V_1 \) should have \( v_4 \) because it is adjacent to \( v_3 \), while \( V_2 \) should have \( v_4 \) because it is adjacent to \( v_5 \).
+    This is a contradiction, so the graph is not bipartite.
+  \end{enumerate}
+\end{solution}
+
+\end{problems}
+\end{document}
