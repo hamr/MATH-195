@@ -1,0 +1,183 @@
+\input{../include/preamble.tex}
+\usepackage{cancel}
+
+\hwsetup{11}{10.6}{November 10, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+Find all possible spanning trees for each of the graphs in 1 and 2.
+
+\includegraphics[scale=0.5]{../include/10.6.1.png}
+
+\begin{solution}
+  Since the graph has 4 vertices and 4 edges, its spanning trees will have 4 vertices and 3 edges.
+  So you can find the set of possible spanning trees by iterating through each edge, try removing it,
+  and checking that the result is a graph that is connected and circuitless.
+
+  The following are possible.
+  \begin{itemize}
+  \item Remove edge \( \{a, b\} \): \( \{ \{a, d\}, \{b, d\}, \{b, c\} \} \)
+  \item Remove edge \( \{a, d\} \): \( \{ \{a, b\}, \{b, d\}, \{b, c\} \} \)
+  \item Remove edge \( \{b, d\} \): \( \{ \{a, b\}, \{a, d\}, \{b, c\} \} \)
+  \end{itemize}
+\end{solution}
+
+
+\prob{5}
+Use Kruskal’s algorithm to find a minimum spanning tree for each of the graphs in 5 and 6.
+Indicate the order in which edges are added to form each tree.
+
+\includegraphics[scale=0.5]{../include/10.6.5.png}
+
+The graph has 7 vertices.
+\begin{solution}
+  The edges sorted by weight:
+
+  \begin{tabular}{c c}
+    edge & weight \\ \hline
+    \( \{a, b\} \) & 1 \\
+    \( \{e, f\} \) & 2 \\
+    \( \{d, e\} \) & 3 \\
+    \( \{c, d\} \) & 4 \\
+    \( \{d, f\} \) & 5 \\
+    \( \{f, g\} \) & 6 \\
+    \( \{b, c\} \) & 7 \\
+    \( \{b, g\} \) & 8 \\
+    \( \{a, e\} \) & 9 \\
+    \( \{c, g\} \) & 10 \\
+  \end{tabular}
+
+  Tracing the execution:
+
+  \begin{tabular}{c l c l l l}
+    step & edge & weight & decision & trees & edges \\ \hline
+    0 & & & & \( \{a\}, \{b\}, \{c\}, \{d\}, \{e\}, \{f\}, \{g\} \) & 0 \\
+    1 & \( \{a, b\} \) & 1 & accept & \( \{a, b\}, \{c\}, \{d\}, \{e\}, \{f\}, \{g\} \) & 1 \\
+    2 & \( \{e, f\} \) & 2 & accept &  \( \{a, b\}, \{c\}, \{d\}, \{e, f\}, \{g\} \) & 2 \\
+    3 & \( \{d, e\} \) & 3 & accept & \( \{a, b\}, \{c\}, \{d, e, f\}, \{g\} \) & 3 \\
+    4 & \( \{c, d\} \) & 4 & accept & \( \{a, b\}, \{c, d, e, f\}, \{g\} \) & 4 \\
+    5 & \( \{d, f\} \) & 5 & reject & unchanged & 4 \\
+    6 & \( \{f, g\} \) & 6 & accept & \( \{a, b\}, \{c, d, e, f, g\} \) & 5 \\
+    7 & \( \{b, c\} \) & 7 & accept & \( \{a, b, c, d, e, f, g\} \) & 6 \\
+  \end{tabular}
+
+  The minimum spanning tree is \( \{a, b\}, \{b, c\}, \{c, d\}, \{d, e\}, \{e, f\}, \{f, g\} \).
+\end{solution}
+
+\prob{7}
+Use Prim’s algorithm starting with vertex \(a\) or \(v_0\) to find a minimum spanning tree for each of the graphs in 7 and 8.
+Indicate the order in which edges are added to form each tree.
+
+The graph of exercise 5.
+
+\begin{solution}
+  Tracing the execution:
+
+  \begin{tabular}{c l l l}
+    step & vertices in \(T\) & available connecting edges (weights) & chosen edge \\ \hline
+    1 & \( \{ a \} \) & \( \{a, b\} (1), \{a, e\} (10) \) & \( \{a, b\} \) \\
+    2 & \( \{ a, b \} \) & \( \{a, e\} (10), \{b, c\} (7), \{b, g\} (8) \) & \( \{b, c\} \) \\
+    3 & \( \{a, b, c\} \) & \( \{a, e\} (10), \{b, g\} (8) \{c, d\} (4), \{c, g\} (10) \) & \( \{c, d\} \) \\
+    4 & \( \{a, b, c, d\} \) & \( \{a, e\} (10), \{b, g\} (8) \{c, g\} (10), \{d, e\} (3), \{d, f\} (5) \) & \( \{d, e\} \) \\
+    5 & \( \{a, b, c, d, e\} \) & \( \cancel{\{a, e\} (10)}, \{b, g\} (8) \{c, g\} (10), \{d, f\} (5), \{e, f\} (2) \) & \( \{e, f\} \) \\
+    6 & \( \{a, b, c, d, e, f\} \) & \( \cancel{\{a, e\} (10)}, \{b, g\} (8) \{c, g\} (10), \cancel{\{d, f\} (5)}, \{f, g\} (6) \) & \( \{f, g\} \) \\
+    7 & \( \{a, b, c, d, e, f, g\} \) & & \\
+  \end{tabular}
+  The minimum spanning tree is \( \{a, b\}, \{b, c\}, \{c, d\}, \{d, e\}, \{e, f\}, \{f, g\} \).
+\end{solution}
+
+
+\prob{13}
+Use Dijkstra’s algorithm to find the shortest path from \(a\) to \(z\) for each of the graphs in 13--16.
+In each case make tables similar to table 10.6.1 to show the action of the algorithm.
+
+\includegraphics[scale=0.6]{../include/10.6.13.png}
+
+\begin{solution}
+  Trace execution:
+
+  \begin{tabular}{c l l l l l l l l l}
+    step & V(T) & E(T) & F & L(a) & L(b) & L(c) & L(d) & L(e) & L(z) \\ \hline
+    0 & \( \{ a \} \) & \( \{ \} \) & \( \{a\} \)
+                           & 0 & \(\infty\) & \(\infty\) & \(\infty\) & \(\infty\) & \(\infty\) \\
+    1 & \( \{ a \} \) & \( \{ \} \) & \( \{b, d\} \)
+                           & 0 & 2 & \(\infty\) & 1 & \(\infty\) & \(\infty\) \\
+    2 & \( \{ a, d\} \) & \( \{ \{a, d\} \} \) & \( \{b, c, e\} \)
+                           & 0 & 2 & 6 & 1 & 11 & \(\infty\) \\
+    3 & \( \{a, b, d\} \) & \( \{ \{a, b\}, \{a, d\} \} \) & \( \{ c, e \} \)
+                           & 0 & 2 & 5 & 1 & 11 & \(\infty\) \\
+    4 & \( \{a, b, c, d\} \) & \( \{ \{a, b\}, \{a, d\}, \{b, c\} \} \) & \( \{ e, z \} \)
+                           & 0 & 2 & 5 & 1 & 6 & 13 \\
+    6 & \( \{a, b, c, d, e\} \) & \( \{ \{a, b\}, \{a, d\}, \{b, c\}, \{c, d\} \} \) & \( \{ z \} \)
+                           & 0 & 2 & 5 & 1 & 6 & 8 \\
+    7 & \( \{a, b, c, d, e, z\} \) & \( \{ \{a, b\}, \{a, d\}, \{b, c\}, \{c, d\}, \{e, z\} \} \) & \( \{\} \)
+                           & & & & & & \\
+  \end{tabular}
+
+  The shortest path is \( abcez \).
+
+\end{solution}
+
+
+\prob{24}
+Suppose that \(T\) is a minimum spanning tree for a connected, weighted graph \(G\)
+and that \(G\) contains an edge \(e\) (not a loop) that is not in \(T\).
+Let \(v\) and \(w\) be the endpoints of \(e\).
+By exercise 18 there is a unique path in \(T\) from \(v\) to \(w\).
+Let \(e'\) be any edge of this path.
+Prove that \(w(e') \leq w(e)\).
+
+\begin{solution}
+  I don't think I know enough to do this one, since the solution at the back of the textbook cites exercise 20 (not assigned) and Lemma 10.5.3 (not assigned).
+  The following is modified from the back of the textbook.
+
+  \begin{proof}
+    Suppose that \( w(e') > w(e) \).
+    [Show that this leads to a contradiction.]
+
+    Form a new graph \( T' \) by adding \( e \) to \( T \) and removing \( e' \).
+
+    Adding an edge to a spanning tree creates a circuit (exercise 20)
+    and deleting an edge from a circuit does not disconnect the graph (Lemma 10.5.3).
+    So \( T' \) is also spanning tree of \( G \).
+
+    We have
+    \begin{align*}
+      w(T') &= w(T) - w(e') + w(e) \\
+            &= w(T) - (w(e') - w(e)) \\
+    \end{align*}
+    And since \( w(e') > w(e) \), \( w(e') - w(e) > 0 \), so \( w(T') < w(T) \).
+
+    This contradicts the supposition that \( T \) is the minimum spanning tree for \( G \).
+    Therefore, the opposite of \( w(e') > w(e) \) is true:  that is, \( w(e') \leq w(e) \).
+  \end{proof}
+\end{solution}
+
+
+\prob{28}
+Suppose a disconnected graph is input to Kruskal’s algorithm.
+What will be the output?
+
+\begin{solution}
+  Kruskal's algorithm initializes \( T \) to have all the vertices of \( G \) and no edges.
+  Then it adds \( n - 1 \) edges of least weight that do not produce a circuit.
+
+  With a disconnected graph, this will produce a forest of minimum spanning trees.
+\end{solution}
+
+\prob{29}
+Suppose a disconnected graph is input to Prim’s algorithm.
+What will be the output?
+
+\begin{solution}
+  Prim's algorithm initializes \( T \) to include one vertex of the graph and no edges.
+  Then it adds the edge of least weight from the set of vertices that are connected to vertices in \( T \) on the graph.
+
+  With a disconnected graph, this will produce a forest where one set of vertices is connected with a minimum spanning tree
+  and the remaining vertices remain disconnected trivial trees.
+\end{solution}
+
+\end{problems}
+\end{document}

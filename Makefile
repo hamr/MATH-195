@@ -8,7 +8,9 @@ SRCS := 01/01-homework.tex \
 	$(wildcard 07/*.tex) \
 	$(wildcard 08/*.tex) \
 	$(wildcard 09/*.tex) \
-	$(wildcard 10/*.tex)
+	$(wildcard 10/*.tex) \
+	$(wildcard 11/*.tex)
+
 TARGETS := $(patsubst %.tex, %.pdf, $(SRCS))
 INCLUDES := .git/gitHeadInfo.gin include/preamble.tex
 

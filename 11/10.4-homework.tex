@@ -1,0 +1,388 @@
+\input{../include/preamble.tex}
+
+\hwsetup{11}{10.4}{November 10, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{3}
+What is the total degree of a tree with \( n \) vertices? Why?
+
+\begin{solution}
+  A tree with \( n \) vertices has \( n - 1 \) edges (Theorem 10.4.2).
+  Each edge contributes 2 to the graph's total degree (Handshake Theorem),
+  so a tree with \( n \) vertices has a total degree of \( 2(n - 1) \).
+
+  This is true even for a trivial tree, which has \( n = 1 \) vertex and \( n - 1 = 0 \) edges.
+\end{solution}
+
+
+\prob{4}
+Let \( G \) be the graph of a hydrocarbon molecule with the maximum number of hydrogen atoms for the number of its carbon atoms.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  Draw the graph of \( G \)
+  if \( G \) has three carbon atoms and eight hydrogen atoms.
+
+  \begin{solution}
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1pt, minimum size=5mm}]
+      % carbon chain
+      \node (C1) at (0,0)   {C};
+      \node (C2) at (1.5,0) {C};
+      \node (C3) at (3,0)   {C};
+
+      % hydrogens
+      \node (H1) at (-1.5,0) {H};
+      \node (H2) at (0,1.2)  {H};
+      \node (H3) at (0,-1.2) {H};
+      \node (H4) at (1.5,1.2)  {H};
+      \node (H5) at (1.5,-1.2) {H};
+      \node (H6) at (4.5,0)  {H};
+      \node (H7) at (3,1.2)  {H};
+      \node (H8) at (3,-1.2) {H};
+
+      % edges
+      \draw (C1) -- (C2) -- (C3);
+      \draw (C1) -- (H1);
+      \draw (C1) -- (H2);
+      \draw (C1) -- (H3);
+      \draw (C2) -- (H4);
+      \draw (C2) -- (H5);
+      \draw (C3) -- (H6);
+      \draw (C3) -- (H7);
+      \draw (C3) -- (H8);
+    \end{tikzpicture}
+  \end{solution}
+
+\item
+  Draw the graphs of three isomers of \(C_5H_{12}\).
+  \begin{enumerate}[label=(\arabic*)]
+  \item
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1pt, minimum size=5mm}]
+      \foreach \i/\x in {1/0, 2/1.5, 3/3, 4/4.5, 5/6}
+      \node (C\i) at (\x,0) {C};
+      \draw (C1) -- (C2) -- (C3) -- (C4) -- (C5);
+
+      % hydrogens above and below each carbon
+      \foreach \i/\x in {1/0, 2/1.5, 3/3, 4/4.5, 5/6} {
+        \node (Hu\i) at (\x,1.2)  {H}; \draw (C\i) -- (Hu\i);
+        \node (Hd\i) at (\x,-1.2) {H}; \draw (C\i) -- (Hd\i);
+      }
+      % end hydrogens
+      \node (HL) at (-1.5,0) {H}; \draw (C1) -- (HL);
+      \node (HR) at (7.5,0)  {H}; \draw (C5) -- (HR);
+    \end{tikzpicture}
+
+  \item
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1pt, minimum size=5mm}]
+      \node (C1) at (0,0)    {C};
+      \node (C2) at (1.5,0)  {C};
+      \node (C3) at (3,0)    {C};
+      \node (C4) at (4.5,0)  {C};
+      \node (C5) at (1.5,-1.5) {C};
+      \draw (C1) -- (C2) -- (C3) -- (C4);
+      \draw (C2) -- (C5);
+
+      % C1
+      \node (H1) at (-1.5,0) {H}; \draw (C1) -- (H1);
+      \node (H2) at (0,1.2)  {H}; \draw (C1) -- (H2);
+      \node (H3) at (0,-1.2) {H}; \draw (C1) -- (H3);
+      % C2
+      \node (H4) at (1.5,1.2) {H}; \draw (C2) -- (H4);
+      % C3
+      \node (H5) at (3,1.2)  {H}; \draw (C3) -- (H5);
+      \node (H6) at (3,-1.2) {H}; \draw (C3) -- (H6);
+      % C4
+      \node (H7) at (6,0)     {H}; \draw (C4) -- (H7);
+      \node (H8) at (4.5,1.2) {H}; \draw (C4) -- (H8);
+      \node (H9) at (4.5,-1.2) {H}; \draw (C4) -- (H9);
+      % C5
+      \node (H10) at (0.6,-2.6) {H}; \draw (C5) -- (H10);
+      \node (H11) at (1.5,-2.9) {H}; \draw (C5) -- (H11);
+      \node (H12) at (2.4,-2.6) {H}; \draw (C5) -- (H12);
+    \end{tikzpicture}
+
+  \item
+
+    \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1pt, minimum size=5mm}]
+      \node (C0) at (0,0)    {C};
+      \node (CL) at (-1.5,0) {C};
+      \node (CR) at (1.5,0)  {C};
+      \node (CU) at (0,1.5)  {C};
+      \node (CD) at (0,-1.5) {C};
+      \draw (C0) -- (CL);
+      \draw (C0) -- (CR);
+      \draw (C0) -- (CU);
+      \draw (C0) -- (CD);
+
+      % left
+      \node (H1) at (-3,0)    {H}; \draw (CL) -- (H1);
+      \node (H2) at (-2.5,1)  {H}; \draw (CL) -- (H2);
+      \node (H3) at (-2.5,-1) {H}; \draw (CL) -- (H3);
+      % right
+      \node (H4) at (3,0)     {H}; \draw (CR) -- (H4);
+      \node (H5) at (2.5,1)   {H}; \draw (CR) -- (H5);
+      \node (H6) at (2.5,-1)  {H}; \draw (CR) -- (H6);
+      % top
+      \node (H7) at (0,3)     {H}; \draw (CU) -- (H7);
+      \node (H8) at (-1,2.5)  {H}; \draw (CU) -- (H8);
+      \node (H9) at (1,2.5)   {H}; \draw (CU) -- (H9);
+      % bottom
+      \node (H10) at (0,-3)   {H}; \draw (CD) -- (H10);
+      \node (H11) at (-1,-2.5) {H}; \draw (CD) -- (H11);
+      \node (H12) at (1,-2.5) {H}; \draw (CD) -- (H12);
+    \end{tikzpicture}
+  \end{enumerate}
+
+\item
+  Use Example 10.4.4 and exercise 3 to prove that
+  if the vertices of \(G\) consist of \(k\) carbon atoms and \(m\) hydrogen atoms,
+  then \(G\) has a total degree of \(2k + 2m - 2\).
+
+  \begin{solution}
+    Let \( n \) be the total number of vertices of \( G \), so \( n = k + m \).
+
+    From Example 10.4.4, we know that \( G \) is a tree,
+    and from Exercise 3, we know that a tree has a total degree of \( 2n - 1 \).
+    So the total degree is \( 2(V - 1) = 2(k + m - 1) = 2k + 2m - 2 \).
+  \end{solution}
+
+\item
+  Prove that
+  if the vertices of \(G\) consist of \(k\) carbon atoms and \(m\) hydrogen atoms,
+  then \(G\) has a total degree of \(4k + m\).
+
+  \begin{solution}
+    The total degree \( G \) is the sum of the degrees of all its vertices.
+
+    Each carbon atom bonds to 4 other atoms, so each carbon vertex has a degree of 4
+    and \( k \) carbon vertices contribute \( 4k \) to the total degree of \( G \).
+
+    Each hydrogen atom bonds to 1 carbon atom, so each hydrogen vertex has a degree of 1
+    and \( m \) hydrogen vertices contribute \( m \) to the total degree of \( G \).
+
+    Therefore, \( G \) has a total degree of \( 4k + m \).
+  \end{solution}
+
+\item
+  Equate the results of (c) and (d)
+  to prove Cayley’s result that
+  a saturated hydrocarbon molecule with \(k\) carbon atoms
+  and a maximum number of hydrogen atoms
+  has \(2k + 2\) hydrogen atoms.
+
+  \begin{solution}
+    Given that the total degrees is both \( 2k + 2m - 2 \) (part c) and \( 4k + m \) (part d):
+    \begin{align*}
+      2k + 2m - 2 &= 4k + m \\
+      m &= 2k + 2
+    \end{align*}
+    so if a molecule has \( k \) carbon atoms, it has \( 2k + 2 \) hydrogen atoms.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{8}
+In each of 8--21,
+either draw a graph with the given specifications
+or explain why no such graph exists.
+
+Tree, nine vertices, nine edges
+
+\begin{solution}
+  No such tree exists.
+
+  A tree with 9 vertices has 8 edges by Theorem 10.4.2, not 9 edges.
+  (A connected graph with 9 vertices and 9 edges contains a circuit.)
+\end{solution}
+
+
+\prob{9}
+Graph, connected, nine vertices, nine edges
+
+\begin{solution}
+  The graph exists.
+  For example, a circuit on 9 vertices has 9 edges:
+
+  \begin{tikzpicture}[every node/.style={circle, fill, inner sep=1.5pt}]
+    \foreach \i in {0,...,8}
+      \node (v\i) at ({90 + 40*\i}:1.5) {};
+    \foreach \i [evaluate=\i as \j using {int(mod(\i+1,9))}] in {0,...,8}
+      \draw (v\i) -- (v\j);
+  \end{tikzpicture}
+\end{solution}
+
+
+\prob{10}
+Graph, circuit-free, nine vertices, six edges
+
+\begin{solution}
+  The graph exists.
+  For example, a forest with three disconnected sets of three vertices connected by two edges.
+
+  \begin{tikzpicture}[every node/.style={circle, fill, inner sep=1.5pt}]
+    \foreach \t in {0,1,2} {
+      \foreach \i in {0,1,2}
+        \node (v\t\i) at ({3*\t + 0.8*\i}, 0) {};
+      \draw (v\t0) -- (v\t1) -- (v\t2);
+    }
+  \end{tikzpicture}
+\end{solution}
+
+
+\prob{11}
+Tree, six vertices, total degree 14
+
+\begin{solution}
+  No such tree exists.
+
+  A tree with 6 vertices has 5 edges (Theorem 10.4.2) and therefore a total degree of \( 2 \cdot 5 = 10 \) (Handshake Theorem).
+  No tree with 6 vertices can have a total degree of 14.
+\end{solution}
+
+
+\prob{12}
+Tree, five vertices, total degree 8
+
+\begin{solution}
+  The tree exists.
+
+  Any tree with five vertices has 4 edges and therefore a total degree \( 2(5 - 1) = 8 \).
+  For example, the path on five vertices
+  is a tree with four edges and total degree 8.
+
+  \begin{tikzpicture}[every node/.style={circle, fill, inner sep=1.5pt}]
+    \foreach \i in {1,...,5}
+    \node (v\i) at (\i,0) {};
+    \draw (v1) -- (v2) -- (v3) -- (v4) -- (v5);
+  \end{tikzpicture}
+\end{solution}
+
+
+\prob{13}
+Graph, connected, six vertices, five edges, has a circuit
+
+\begin{solution}
+  No such graph exists.
+
+  A connected graph with \( n \) vertices and \( n - 1 \) edges is a tree (Theorem 10.4.4).
+  Since a tree is circuit-free, such a graph cannot have a circuit.
+\end{solution}
+
+
+\prob{14}
+Graph, two vertices, one edge, not a tree
+
+\begin{solution}
+  The graph exists.
+  For example, a graph where one vertex has a loop and the other is disconnected
+  is not a tree, both because it has a circuit and it is disconnected.
+
+  \begin{tikzpicture}[every node/.style={circle, fill, inner sep=1.5pt}]
+    \node[label=below:\( v \)] (v) at (0,0) {};
+    \node[label=below:\( w \)] (w) at (1.5,0) {};
+    \draw (v) edge[loop above, min distance=8mm] (v);
+  \end{tikzpicture}
+\end{solution}
+
+
+\prob{22}
+A connected graph has twelve vertices and eleven edges. Does it have a vertex of degree 1? Why?
+
+\begin{solution}
+  Yes.
+
+  A connected graph that has \( n > 1 \) vertices and \( n - 1 \) edges is a tree (Theorem 10.4.4).
+  Trees with \( n > 1 \) vertices have a vertex of degree 1 (Lemma 10.4.1).
+\end{solution}
+
+
+\prob{25}
+A graph has eight vertices and six edges. Is it connected? Why?
+
+\begin{solution}
+  No,
+  there is no connected graph with 8 vertices and 6 edges.
+
+  \begin{proof}
+    % Suppose that \( G \) is a connected graph with 8 vertices and 6 edges.
+
+    % By Theorem 10.4.?,
+    % either \( G \) is a tree or edges can be eliminated from its circuits to create a tree.
+
+    % In the first case, \( G \) is a tree with 8 vertices and 6 edges.
+    % In the second, \( G \) is a tree with 8 vertices and \( < 6 \) edges.
+
+    % But by Theorem 10.4.2, a tree of \( n \) vertices has \( n - 1 \) edges, so a tree with 8 vertices will have 7 edges.
+    % Thus both cases lead to a contradiction,
+    % so the supposition that a graph with 8 vertices and 6 edges is false.
+
+    Suppose that \( G \) is a connected graph with 8 vertices and 6 edges.
+    [Show that this leads to a contradiction.]
+
+    If \( G \) has a circuit, remove one edge of that circuit.
+    The resulting graph is still connected (Lemma 10.4.3).
+    Repeat this process as long as a circuit remains.
+    Since \( G \) has a finite number of edges, the process eventually stops.
+
+    This produces a connected, circuit-free graph \( T \), that is, a tree.
+    \( T \) has eight vertices and at most six edges.
+
+    But a tree with 8 vertices has exactly 7 edges (Theorem 10.4.2).
+    This contradicts the supposition that \( G \) is a connected graph with 8 vertices and 6 edges.
+
+    So the supposition is false:  \( G \) is not connected.
+  \end{proof}
+\end{solution}
+
+  % Not necessarily.
+  %
+  % An example of a disconnected graph with 8 vertices \( \{ a, b, c, d, e, f, g \} \)
+  % is a graph where vertex \( a \) has six edges that are loops \( (a, a) \)
+  % and there are no edges that connect the vertices to each other.
+  %
+
+
+\prob{30}
+Find all nonisomorphic trees with five vertices.
+
+\begin{solution}
+  Since a tree with \( n \) vertices has \( n - 1 \) edges,
+  any tree with 5 vertices has \( 5 - 1 = 4 \) edges and a total degree of 8.
+
+  Each vertex has a degree of at least 1,
+  so possible sequences are
+  \[
+    (4,1,1,1,1), \quad (3,2,1,1,1), \quad (2,2,2,1,1).
+  \]
+  (In the second sequence, the vertex of degree 3 must be adjacent to the vertex of degree 2.
+  Otherwise, the graph would be disconnected.)
+
+  \begin{tikzpicture}[every node/.style={circle, fill, inner sep=1.5pt}]
+    % star
+    \node (c) at (0,0) {};
+    \foreach \a in {45,135,225,315}
+    \draw (c) -- (\a:1) node {};
+
+    % degree sequence (3,2,1,1,1)
+    \begin{scope}[xshift=3cm]
+      \node (a) at (0,0) {};
+      \node (b) at (1,0) {};
+      \node (d) at (2,0) {};
+      \draw (a) -- (b) -- (d);
+      \draw (a) -- (-0.7,0.7) node {};
+      \draw (a) -- (-0.7,-0.7) node {};
+    \end{scope}
+
+    % path
+    \begin{scope}[xshift=7cm]
+      \foreach \i in {0,...,4}
+      \node (p\i) at (0.8*\i,0) {};
+      \draw (p0) -- (p1) -- (p2) -- (p3) -- (p4);
+    \end{scope}
+  \end{tikzpicture}
+\end{solution}
+
+\end{problems}
+\end{document}
