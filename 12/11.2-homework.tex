@@ -1,0 +1,226 @@
+\input{../include/preamble.tex}
+
+\hwsetup{12}{11.2}{November 17, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+The following is a formal definition for \(\Omega\)-notation,
+written using quantifiers and variables:
+\(f(n)\) is \(\Omega(g(n))\) if, and only if,
+\(\exists\) positive real numbers \(a\) and \(A\) such that \(\forall n \geq a, Ag(n) \leq f(n)\).
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  Write the formal negation for the definition using the symbols \(\forall\) and \(\exists\).
+
+  \begin{solution}
+    Negation:
+    \( f(n) \) is not \( \Omega(g(n)) \) if, and only if,
+    \( \forall \) positive real numbers \( a \) and \( A \),
+    \( \exists \) an integer \( n \ge a \) such that \( Ag(n) > f(n) \).
+  \end{solution}
+
+\item
+  Restate the negation less formally
+  without using the symbols \(\forall\) and \(\exists\)
+  or the words “for any,” “for every,” or “there exists.”
+
+  \begin{solution}
+    Informal negation:
+    \( f(n) \) is not \( \Omega(g(n)) \) if, and only if,
+    you can choose any positive real numbers for \( A \) and \( a \)
+    and find at least one integer \( n \)
+    with \( n \ge a \) and \( Ag(n) > f(n) \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{4}
+In 4--9, express each statement using \(\Omega\)-, \(O\)-, or \(\Theta\)-notation.
+
+\(\displaystyle \frac{1}{2}n \leq n - \floor{\frac{n}{2}} + 1\) for every integer \(n \geq 1\).
+(Use \(\Omega\)-notation).
+
+\begin{solution}
+  Let \( A = \frac{1}{2}, a = 1 \).
+  Then \( An \le n - \floor{\frac{n}{2}} + 1 \) for every integer \( n \ge a \).
+  So \( n - \floor{\frac{n}{2}} + 1 \) is \( \Omega(n) \).
+\end{solution}
+
+
+\prob{7}
+\(\displaystyle \frac{1}{2}n^2 \leq \frac{n(3n-2)}{2}\) for every integer \(n \geq 3\).
+(Use \(\Omega\)-notation).
+
+\begin{solution}
+  Let \( A = \frac{1}{2}, a = 3 \).
+  Then \( An^2 \le \frac{n(3n-2)}{2} \) for every integer \( n \ge a \).
+  So \( \frac{n(3n-2)}{2} \) is \( \Omega(n^2) \).
+\end{solution}
+
+
+\prob{10}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  Show that for any integer \( n \geq 1, 0 \le 2n^2 + 15n + 4 \le 21n^2 \).
+
+  \begin{solution}
+    On the left,
+    \( 0 \le 2n^2 + 15n + 4 \)
+    because all the terms of \( 2n^2 + 15n + 4 \) are positive with any integer \( n \ge 1 \).
+
+    On the right,
+    note that \( 21n^2 = 2n^2 + 15n^2 + 4n^2 \).
+    Furthermore, \( 2n^2 + 15n + 4 \le 2n^2 + 15n^2 + 4n^2 \)
+    because \( 2n^2 = 2n^2 \), \( 15n \le 15n^2 \), and \( 4 \le 4n^2 \).
+    (When \( n \ge 1 \),
+    multiplying \( n \ge 1 \) by \( n \) gives \( n² \ge n \),
+    and squaring gives \( n^2 \ge 1 \)).
+
+    Thus for any integer \( n \geq 1 \), \( 0 \le 2n^2 + 15n + 4 \le 21n^2 \).
+  \end{solution}
+
+\item
+  Show that for any integer \(n \geq 1, 2n^2 \le 2n^2 + 15n + 4\).
+
+  \begin{solution}
+    Since \( n \ge 1 \),
+    note that \( 0 \le 15n + 4 \).
+    Then add \( 2n^2 \) to both sides to get \( 2n^2 \le 2n^2 + 15n + 4 \).
+  \end{solution}
+
+\item
+  Sketch a graph to illustrate the results of parts (a) and (b).
+
+  \begin{solution}
+    \begin{tikzpicture}[x=1.5cm, y=0.02cm]
+      % axes
+      \draw[->] (0,0) -- (4.5,0) node[right] {\( n \)};
+      \draw[->] (0,0) -- (0,360) node[above] {\( y \)};
+
+      % ticks
+      \foreach \x in {1,2,3,4}
+      \draw (\x,0) -- (\x,-5) node[below] {\( \x \)};
+      \foreach \y in {100,200,300}
+      \draw (0,\y) -- (-0.08,\y) node[left] {\( \y \)};
+
+      % curves
+      \draw[thick, domain=1:4, smooth, variable=\x]
+      plot (\x, {21*\x*\x}) node[right] {\( 21n^2 \)};
+      \draw[thick, domain=1:4, smooth, variable=\x]
+      plot (\x, {2*\x*\x + 15*\x + 4}) node[right] {\( 2n^2 + 15n + 4 \)};
+      \draw[thick, domain=1:4, smooth, variable=\x]
+      plot (\x, {2*\x*\x}) node[right] {\( 2n^2 \)};
+
+      % threshold n = 1
+      \draw[dashed] (1,0) -- (1,21);
+    \end{tikzpicture}
+  \end{solution}
+
+\item
+  Use the \(O\)- and \(\Omega\)-notations to express the results of parts (a) and (b).
+
+  \begin{solution}
+    Let \( f(n) = 2n^2 + 15n + 4 \)
+    and let \( B = 21 \) and \( b = 1 \).
+    From part (a), we have \( 0 \le f(n) \le Bn^2 \) for \( n \ge b \), so \( f(n) \) is \( O(n^2) \).
+
+    Furthermore, let \( A = 2 \) and \( a = 1 \).
+    From part (b), we have \( An^2 \le f(n) \) for \( n \ge a \), so \( f(n) \) is \( \Omega(n^2) \).
+  \end{solution}
+
+\item
+  What can you deduce about the order of \(2n^2 + 15n + 4\)?
+
+  \begin{solution}
+    Let \( f(n) = 2n^2 + 15n + 4 \), \( A = 2 \), \( B = 21 \), and \( k = 1 \).
+    Then \( An^2 \le f(n) \le Bn^2 \) for any integer \( n \ge k \),
+    so \( f(n) \) is \( \Theta(n^2) \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{32}
+Prove each of the statements in 32--39.
+Use the theorem on polynomial orders and results from the theorems and exercises in Section 5.2 as appropriate.
+
+\(1^2 + 2^2 + 3^2 + \cdots + n^2\) is \(\Theta(n^3)\)
+
+\begin{solution}
+  The following uses the ``sum of \( n \) squares theorem from 5.2.''
+  \begin{align*}
+    1^2 + 2^2 + 3^2 + \cdots + n^2
+    &= \sum_{i=1}^n i^2 \\
+    &= \frac{n(n + 1)(2n + 1)}{6} && \text{sum of \( n \) squares} \\
+    &= \frac{(n^2 + n)(2n + 1)}{6} \\
+    &= \frac{2n^3 + n^2 + 2n^2 + n}{6} \\
+    &= \frac{2n^3 + 3n^2 + n}{6} \\
+    &= \frac{1}{3}n^3 + \frac{1}{2}n^2 + \frac{1}{6}n
+  \end{align*}
+  This is a polynomial of degree three with leading coefficient \( 1/3 \).
+  By the theorem on polynomial orders, \( \frac{1}{3}n^3 + \frac{1}{2}n^2 + \frac{1}{6}n \) is \( \Theta(n^3) \),
+  so \( 1^2 + 2^2 + 3^2 + \cdots + n^2 \) is \( \Theta(n^3) \).
+\end{solution}
+
+
+\prob{36}
+\(\displaystyle \sum_{i=1}^{n} (4i-9)\) is \(\Theta(n^2)\)
+
+\begin{solution}
+  By the rules for \( \sum \) and the ``sum of first \( n \) integers'' theorem:
+  \begin{align*}
+    \sum_{i=1}^{n} \left( 4i - 9 \right)
+    &= \sum_{i=1}^{n} \left( 4i \right) - \sum_{i=1}^{n} 9 \\
+    &= 4 \sum_{i=1}^{n} i - 9n \\
+    &= 4 \cdot \frac{n(n + 1)}{2} - 9n && \text{sum of first \( n \) integers} \\
+    &= 2n(n+1) - 9n = 2n^2 + 2n - 9n = 2n^2 - 7n
+  \end{align*}
+  The polynomial \( 2n^2 - 7n \) is degree 2 with leading coefficient of 2.
+  By the Theorem on polynomial orders, \( 2n^2 - 7n \) is \( \Theta(n^2) \),
+  so \( \sum_{i=1}^{n} (4i-9) \) is \( \Theta(n^2) \).
+
+  % The sum is negative for small n (for example, −5 when n = 1).
+\end{solution}
+
+
+\prob{41}
+Prove:
+If \(c\) is a positive real number and \(f(n) = c\) for every integer \(n \geq 1\),
+then \(f(n)\) is \(\Theta(1)\).
+
+\begin{solution}
+  \begin{proof}
+    Suppose that \( c \) is a positive real number
+    and that \( f(n) = c \) for every integer \( n \geq 1 \).
+    [Show that \( f(n) \) is \( \Theta(1) \).]
+
+    Let \( A = c \), \( B = c \), and \( k = 1 \).
+    % These are positive real numbers because \( c \) is positive.
+    Then for every integer \( n \ge k \),
+    \( A \cdot 1 = c = f(n) \) and \( f(n) = c = B \cdot 1 \),
+    so \( A \cdot 1 \le f(n) \le B \cdot 1 \).
+
+    By definition of \( \Theta \)-notation, \(f(n)\) is \(\Theta(1)\).
+  \end{proof}
+\end{solution}
+
+
+\prob{42}
+What can you say about a function \(f\) with the property that \(f(n)\) is \(\Theta(1)\)?
+
+\begin{solution}
+  When \( f(n) \) is \( \Theta(1) \),
+  there are positive, real numbers \( A \), \( B \), and \( k \)
+  such that \( A \le f(n) \le B \) for every integer \( n \ge k \).
+  So from some point on, \( f(n) \) is bounded below by the positive constant \( A \) and bounded above by the positive constant \( B \).
+
+  Visually, for \( n \ge k \), \( f(n) \) is a graph in between the horizontal lines \( A \) and \( B \).
+
+  % Note that \( f \) does not need to be constant.
+  % For example, \( f(n) = 3 + (-1)^n \) is \( \Theta(1) \) with \( A = 2 \) and \( B = 4 \).
+\end{solution}
+
+\end{problems}
+\end{document}

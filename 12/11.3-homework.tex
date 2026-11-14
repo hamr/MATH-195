@@ -1,0 +1,364 @@
+\input{../include/preamble.tex}
+
+\hwsetup{12}{11.3}{November 17, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+Suppose a computer takes 1 nanosecond (\(= 10^{-9}\) second) to execute each operation.
+Approximately how long will it take the computer to execute the following numbers of operations?
+Convert your answers into seconds, minutes, hours, days, weeks, or years, as appropriate.
+For example, instead of \(2^{50}\) nanoseconds, write 13 days.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item \( \log_2 200 \)
+  \begin{solution}
+    \begin{align*}
+      \log_2 200 \text{ nanoseconds }
+      &= \log_2 200 \cdot 10^{-9} \text{ seconds } \\
+      &= \frac{\ln 200}{\ln 2} \cdot 10^{-9} \\
+      &\approx 7.64385618977 \cdot 10^{-9} \\
+      &\approx 0.0000000076 \text{ seconds }
+    \end{align*}
+  \end{solution}
+
+\item \( 200 \)
+  \begin{solution}
+    \begin{align*}
+      200 \text{ nanoseconds}
+      &=  200 \cdot 10^{-9} \text{ seconds} \\
+      &= 2 \cdot 10^2 \cdot 10^{-9} = 10^{-7} = 0.0000002 \text{ seconds}
+    \end{align*}
+
+  \end{solution}
+
+\item \( 200 \log_2 200 \)
+  \begin{solution}
+    \begin{align*}
+      200 \log_2 200 \text{ nanoseconds}
+      &= 200 \log_2 200 \cdot 10^{-9} \text{ seconds} \\
+      &= 2 \cdot 10^2 \cdot \frac{\ln 200}{\ln 2} \cdot 10^{-9} \\
+      &= 2 \cdot 10^{-7} \cdot \frac{\ln 200}{\ln 2} \\
+      &\approx 2 \cdot 10^{-7} \cdot 7.64385618977 \\
+      &\approx 0.00000152877123795 \text{ seconds}
+    \end{align*}
+  \end{solution}
+
+\item \( 200^2 \)
+  \begin{solution}
+    \begin{align*}
+      200^2 \text{ nanoseconds}
+      &= 200^2 \cdot 10^{-9} \text{ seconds} \\
+      &= 2^2 \cdot 10^4 \cdot 10^{-9} = 4 \cdot 10^{-5} = 0.00004 \text{ seconds}
+    \end{align*}
+  \end{solution}
+
+\item \( 200^8 \)
+  \begin{solution}
+    There are \( 60 \cdot 60 \cdot 24 = 86400 \) seconds in a day and \(  60 \cdot 60 \cdot 24 \cdot 7 = 604800 \) seconds in week.
+    \begin{align*}
+      200^8 \text{ nanoseconds }
+      &= 200^8 \cdot 10^{-9} \text{ seconds } \\
+      &= 2 \cdot \left( 10^2 \right)^8 \cdot 10^{-9} \\
+      &= 2 \cdot 10^{16} \cdot 10^{-9} = 2 \cdot 10^7 = 20000000 = \text{ seconds } \\
+      &\approx 33 \text{ weeks}
+    \end{align*}
+  \end{solution}
+
+\item \(2^{200}\)
+  \begin{solution}
+    There are approximately \( 86400 \cdot 365.25 = 31557600 \) seconds in a year
+    \begin{align*}
+      & 2^{200} \text{ nanoseconds } \\
+      &= 2^{200} \cdot 10^{-9} \text{ seconds } \\
+      % &= 2^{200} \cdot 2^{-9} \cdot 5^{-9} = 2^{191} \cdot 5^{-9} \\
+      &= 1606938044258990275541962092341162602522202993782792.835301376 \\
+      &\approx 5.07111080255e58 \cdot 10^{58} \text{ years }
+    \end{align*}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{2}
+Suppose an algorithm requires \(cn^2\) operations when performed with an input of size \(n\) (where \(c\) is a constant).
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  How many operations will be required when the input size is increased from \(m\) to \(2m\) (where \(m\) is a positive integer)?
+
+  \begin{solution}
+    An input size of \( 2m \) will require \( c (2m)^2 = 4cm^2 \) operations.
+  \end{solution}
+
+\item
+  By what factor will the number of operations increase when the input size is doubled?
+
+  \begin{solution}
+    When the input size is doubled, the number of operations increases by a factor of \( \frac{4cm^2}{cm^2} = 4 \).
+  \end{solution}
+
+\item
+  By what factor will the number of operations increase when the input size is increased by a factor of ten?
+
+  \begin{solution}
+    When the input size is increased by a factor of 10, the number of operations increases by a factor of \( \frac{c(10m)^2}{cm^2} = \frac{100cm^2}{cm^2} = 100 \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{5}
+Exercises 4--5 explore the fact that for relatively small values of \(n\),
+algorithms with larger orders can be more efficient than algorithms with smaller orders.
+
+Suppose that when run with an input of size \(n\),
+algorithm \(A\) requires \(10^6 n^2\) operations
+and algorithm \(B\) requires \(n^3\) operations.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  What are orders for algorithms \( A \) and \( B \) from among the set of power functions?
+
+  \begin{solution}
+    Algorithm \( A \) has order 2 and algorithm \( B \) has order 3.
+  \end{solution}
+
+\item
+  For what values of \(n\) is algorithm \(A\) more efficient than algorithm \(B\)?
+
+  \begin{solution}
+    Algorithm \( A \) is more efficient than algorithm \( B \) with
+    \begin{align*}
+      10^6 n^2 &< n^3 \\
+      10^6 &< n
+    \end{align*}
+    So algorithm \( A \) is more efficient than algorithm \( B \) when \( n > 1{,}000{,}000 \).
+  \end{solution}
+
+\item
+  For what values of \(n\) is algorithm \(B\) at least 100 times more efficient than algorithm \(A\)?
+
+  \begin{solution}
+    Algorithm \( B \) is at least 100 times more efficient than algorithm \( A \) when
+    \begin{align*}
+      100 n^3 &\le 10^6 n^2 \\
+      n^3 &\le 10^4 n^2 \\
+      n &\le 10^4
+    \end{align*}
+    So algorithm \( B \) is at least 100 times more efficient than algorithm \( A \) when \( n > 10{,}000 \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{8}
+For each of the algorithm segments in 6--19, assume that \(n\) is a positive integer.
+
+\begin{enumerate}[label=(\alph*)]
+
+\item Compute the actual number of elementary operations
+  (additions, subtractions, multiplications, divisions, and comparisons)
+  that are performed when the algorithm segment is executed.
+  For simplicity, however, count only comparisons that occur within if-then statements;
+  ignore those implied by for-next loops.
+
+\item Use the theorem on polynomial orders to find an order for the algorithm segment.
+\end{enumerate}
+
+\begin{tabbing}
+\(a \coloneq 0\) \\
+\textbf{for} \= \(i \coloneq 1\) \textbf{to} \(\floor{n/2}\) \\
+          \> \(a \coloneq a + 3\) \\
+\textbf{next} \(i\)
+\end{tabbing}
+
+\begin{solution}
+  \begin{enumerate}[label=(\alph*)]
+  \item
+    The loop executes \( \floor{n/2} \) iterations
+    and there is one addition operation for each iteration.
+    So there are a total of \( \floor{n/2} \cdot 1 \) operations.
+  \item
+    Since \( \floor{n/2} \) is \( \frac{n}{2} \) if \( n \) is even and \( \frac{n -1}{2} \) if \( n \) is odd,
+    \( \floor{n/2} \) is \( \Theta(n) \) by the theorem on polynomial orders,
+    so the algorithm segment is order \( n \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{11}
+\begin{tabbing}
+\textbf{for} \= \(k \coloneq 1\) \textbf{to} \(n-1\) \\
+          \> \textbf{for} \= \(j \coloneq 1\) \textbf{to} \(k+1\)\\
+          \>           \> \(x \coloneq a[k] + b[j]\) \\
+          \> \textbf{next} \(j\) \\
+\textbf{next} \(k\)
+\end{tabbing}
+
+\begin{solution}
+  \begin{enumerate}[label=(\alph*)]
+  \item
+    The outer loop executes \( (n - 1) - 1 + 1 = n - 1 \) iterations.
+    For each iteration of the outer loop,
+    the inner loop executes 2, then 3, then 4, and so on, up to \( n \) iterations.
+
+    There is one addition operation per iteration of the inner loop,
+    so the sum of operations can be
+    obtained using the ``sum of the first \( n \) integers'' theorem to calcuate the number of iterations
+    and multiplying by 1 operation per iteration as follows:
+    \begin{align*}
+      \left( 2 + 3 + 4 + \cdots + n \right) \cdot 1
+      &= (1 + 2 + 3 + \cdots + n) - 1 \\
+      &= \frac{n(n + 1)}{2} - 1
+        = \frac{1}{2}n^2 + \frac{1}{2}n - 1
+    \end{align*}
+
+  \item
+    By the theorem on polynomial orders, \( \frac{1}{2}n^2 + \frac{1}{2}n - 1 \) is \( \Theta(n^2) \),
+    so this algorithm segment is order \( n^2 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{13}
+\begin{tabbing}
+\textbf{for} \= \(i \coloneqq 1\) \textbf{to} \(n-1\) \\
+          \> \textbf{for} \= \(j \coloneqq i\) \textbf{to} \(n\)\\
+          \>           \> \textbf{if} \= \(a[j] > a[i]\) \textbf{then do} \\
+          \>           \>          \>\(temp \coloneq a[i]\)\\
+          \>           \>          \>\(a[i] \coloneq a[j]\)\\
+          \>           \>          \>\(a[j] \coloneq temp\)\\
+          \>           \> \textbf{end do} \\
+          \> \textbf{next} \(j\) \\
+\textbf{next} \(i\)
+\end{tabbing}
+
+\begin{solution}
+
+  \begin{enumerate}[label=(\alph*)]
+  \item
+    The outer loop executes \( n - 1 \) iterations.
+    For each iteration of the outer loop,
+    the inner loop executes \( n \), then \( n - 1 \), then \( n - 2 \), and so on, down to 2 times.
+    Each iteration of the inner loop makes one comparison operation.
+
+    The sum of operations can be obtained by multiplying the number of iterations using the ``sum of the first \( n \) integers'' theorem
+    by the number of operations, 1.
+    \begin{align*}
+      & \left( n + (n - 1) + (n - 2) + \cdots + 2 \right) \cdot 1 \\
+      &= 2 + \cdots + (n - 2) + (n - 1) + n \\
+      &= \left( 1 + \cdots + (n - 2) + (n - 1) + n \right) - 1 \\
+      &= \frac{n(n + 1)}{2} - 1
+        = \frac{1}{2}n^2 + \frac{1}{2}n - 1
+    \end{align*}
+
+  \item
+    By the theorem on polynomial orders, \( \frac{1}{2}n^2 + \frac{1}{2}n - 1 \) is \( \Theta(n^2) \),
+    so this algorithm segment is order \( n^2 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{16}
+\begin{tabbing}
+\textbf{for} \= \(i \coloneqq 1\) \textbf{to} \(n\) \\
+          \> \(s \coloneqq 0\) \\
+          \> \textbf{for} \= \(j \coloneqq 1\) \textbf{to} \(i-1\)\\
+          \>           \> \(s \coloneqq s + j\cdot (i-j+1)\)\\
+          \> \textbf{next} \(j\) \\
+          \> \(r \coloneqq s^2\) \\
+\textbf{next} \(i\)
+\end{tabbing}
+
+\begin{solution}
+  \begin{enumerate}[label=(\alph*)]
+  \item
+    The outer loop executes \( n \) iterations.
+    For each iteration of the outer loop,
+    the inner loop executes 1, 2, and so on up to \( n - 1 \) times.
+    There is 1 exponential operation in each iteration of the outer loop
+    and a total of 4 operations (addition, subtraction, and multiplication) in each iteration of the outer loop.
+
+    The sum of operations can be obtained as follows.
+    \begin{align*}
+      & \left( n \cdot 1 \right) + \left( 1 + 2 + 3 + \cdots + (n - 1) \right) \cdot 4 \\
+      &= n + \big( \left( 1 + 2 + 3 + \cdots + (n - 1) + n \right) - n \big) \cdot 4 \\
+      &= n + \left( \frac{n(n+1)}{2} - n \right) \cdot 4 \\
+      &= n + 2 n (n + 1) = n + 2n^2 + n = 2n^2 + 2n
+    \end{align*}
+  \item
+    By the theorem on polynomial orders,
+    \( 2n^2 + 2n \) is \( \Theta(n^2) \),
+    so this algorithm segment is order \( n^2 \).
+  \end{enumerate}
+\end{solution}
+
+
+\prob{20}
+Construct a table showing the result of each step
+when insertion sort is applied to the array
+\(a[1] = 6\), \(a[2] = 2, a[3] = 1, a[4] = 8\), and \(a[5] = 4\).
+
+\begin{solution}
+  The insertion sort algorithm:
+
+  \begin{tabbing}
+    \textbf{for} \= \(k \coloneq 2\) \textbf{to} \(n\) \\
+    \> \( x \coloneq a[k] \) \\
+    \> \( j \coloneq k - 1 \) \\
+    \> \textbf{while} \= \( (j \ne 0) \) \\
+    \>    \> \textbf{if} \= \( x < a[j] \) \textbf{then} \\
+    \>    \>    \> \( a[j + 1] \coloneq a[j] \) \\
+    \>    \>    \> \( a[j] \coloneq x \) \\
+    \>    \>    \> \( j \coloneq j - 1 \) \\
+    \>    \>    \> \textbf{else} \(j \coloneq 0\) \\
+    \>    \> \textbf{end if} \\
+    \> \textbf{end while} \\
+    \textbf{next} \( k \)
+  \end{tabbing}
+
+  Results of each insertion step:
+
+  \begin{tabular}{l|ccccc}
+            & a[1] & a[2] & a[3] & a[4] & a[5] \\ \hline
+    Initial & 6    & 2    & 1    & 8    & 4 \\
+    Step 1  & 2    & 6    & 1    & 8    & 4 \\
+    % Step    & 2    & 1    & 6    & 8    & 4 \\
+    Step 2  & 1    & 2    & 6    & 8    & 4 \\
+    Step 3  & 1    & 2    & 6    & 8    & 4 \\
+    % Step    & 1    & 2    & 6    & 4    & 8 \\
+    Final   & 1    & 2    & 4    & 6    & 8 \\
+  \end{tabular}
+\end{solution}
+
+
+\prob{22}
+Construct a trace table showing the action of insertion sort on the array of exercise 20.
+
+\begin{solution}
+  Trace table:
+
+  \begin{tabular}{cccccccccccc}
+    n    & 5 &   &   &   &   &   &   &   &   &   &   \\ \hline
+    a[1] & 6 & 2 &   &   & 1 &   &   &   &   &   &   \\
+    a[2] & 2 & 6 &   & 1 & 2 &   &   &   &   &   &   \\
+    a[3] & 1 &   &   & 6 &   &   &   &   &   & 4 &   \\
+    a[4] & 8 &   &   &   &   &   &   &   & 4 & 6 &   \\
+    a[5] & 4 &   &   &   &   &   &   &   & 8 &   &   \\
+    k    & 2 &   & 3 &   &   & 4 &   & 5 &   &   &   \\
+    x    & 2 &   & 1 &   &   & 8 &   & 4 &   &   &   \\
+    j    & 1 & 0 & 2 & 1 & 0 & 3 & 0 & 4 & 3 & 2 & 0 \\
+  \end{tabular}
+\end{solution}
+
+\prob{24}
+How many comparisons between values of \(a[j]\) and \(x\) actually occur
+when insertion sort is applied to the array of exercise 20?
+
+\begin{solution}
+  There are 7 comparisons:
+  1 when \( k = 2 \); 2 when \( k = 3 \); 1 when \( k = 4 \); and 3 when \( k = 5 \).
+\end{solution}
+
+\end{problems}
+\end{document}
