@@ -27,7 +27,7 @@ all: $(TARGETS)  ## Make all targets
 # OBJ = $(patsubst src/%.c, obj/%.o, $(SRC))
 .PHONY: clean
 clean:  ## Remove generated files
-	@echo rm -v $(TARGETS) $(patsubst %.tex, %.aux, $(SRCS)) $(patsubst %.tex, %.log, $(SRCS))
+	rm -v $(TARGETS) $(patsubst %.tex, %.aux, $(SRCS)) $(patsubst %.tex, %.log, $(SRCS))
 
 # Use phony target 'hooks' to run scripts/make-gitHeadInfo.gin every time.
 .PHONY: hooks
