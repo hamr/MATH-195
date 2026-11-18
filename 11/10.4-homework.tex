@@ -144,8 +144,8 @@ Let \( G \) be the graph of a hydrocarbon molecule with the maximum number of hy
     Let \( n \) be the total number of vertices of \( G \), so \( n = k + m \).
 
     From Example 10.4.4, we know that \( G \) is a tree,
-    and from Exercise 3, we know that a tree has a total degree of \( 2n - 1 \).
-    So the total degree is \( 2(V - 1) = 2(k + m - 1) = 2k + 2m - 2 \).
+    and from Exercise 3, we know that the tree has a total degree of \( 2n - 1 \).
+    So the total degree is \( 2(n - 1) = 2(k + m - 1) = 2k + 2m - 2 \).
   \end{solution}
 
 \item
@@ -326,8 +326,8 @@ A graph has eight vertices and six edges. Is it connected? Why?
     Repeat this process as long as a circuit remains.
     Since \( G \) has a finite number of edges, the process eventually stops.
 
-    This produces a connected, circuit-free graph \( T \), that is, a tree.
-    \( T \) has eight vertices and at most six edges.
+    This produces a tree (a connected, circuit-free graph \( T \))
+    that has eight vertices and at most six edges.
 
     But a tree with 8 vertices has exactly 7 edges (Theorem 10.4.2).
     This contradicts the supposition that \( G \) is a connected graph with 8 vertices and 6 edges.

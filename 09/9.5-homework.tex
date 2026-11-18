@@ -312,24 +312,75 @@ how many symbols can be represented in the Braille code?
 
 
 \prob{24}
-The number 42 has the prime factorization \(2 \cdot 3 \cdot 7\). Thus 42 can be written in four ways as a product of
-two positive integer factors (without regard to the order of the factors): \(1 \cdot 42, 2 \cdot 21, 3 \cdot 14\),
-and \(6 \cdot 7\). Answer a–d below without regard to the order of the factors.
+The number 42 has the prime factorization \(2 \cdot 3 \cdot 7\).
+Thus 42 can be written in four ways
+as a product of two positive integer factors
+(without regard to the order of the factors):
+\(1 \cdot 42, 2 \cdot 21, 3 \cdot 14\), and \(6 \cdot 7\).
+Answer a–d below without regard to the order of the factors.
 
 \begin{enumerate}[label={\bfseries \alph*.}]
 \item List the distinct ways the number 210 can be written as a product of two positive integer factors.
 
-\item If \(n = p_1 p_2 p_3 p_4\), where the \(p_i\) are distinct prime numbers, how many ways can \(n\) be written as a
-product of two positive integer factors?
+  \begin{solution}
+    The number 210 has the prime factorization \( 2 \cdot 3 \cdot 5 \cdot 7 \).
+    It can be written as the product of two positive integer factors:
+    \( 1 \cdot 210 \),
+    \( 2 \cdot 105 \),
+    \( 3 \cdot 70 \),
+    \( 5 \cdot 42 \),
+    \( 6 \cdot 35 \),
+    \( 7 \cdot 30 \),
+    \( 10 \cdot 21 \),
+    and \( 14 \cdot 15 \).
+\end{solution}
+
+\item If \(n = p_1 p_2 p_3 p_4\), where the \(p_i\) are distinct prime numbers,
+  how many ways can \(n\) be written as a product of two positive integer factors?
+
+  \begin{solution}
+    Each factorization of \( n \) involves
+    a subset \( S \) of \( \{p_1, p_2, p_3, p_4\} \):
+    the first factor is the product of the primes in \( S \),
+    and the second factor is the product of the primes not in \( S \).
+    \( \{p_1, p_2, p_3, p_4\} \) are distinct primes,
+    so different subsets give different first factors.
+
+    Choosing \( S \) is a 4-step operation with 2 choices at each step,
+    which makes \( 2^4 = 16 \) subsets.
+    Thus \( n \) has 16 ordered factorizations.
+
+    Choosing the complement of \( S \) gives the same factorization with the factors in reverse order.
+    No subset is its own complement,
+    so the 16 ordered factorizations pair off into \( 16/2 = 8 \) unordered ones.
+
+    So \( n \) can be written as a product of two positive integer factors in 8 ways.
+    This is true of 210 in part (a), which has 4 prime factors.
+  \end{solution}
 
 \item
-  If \(n = p_1 p_2 p_3 p_4 p_5\), where the \(p_i\) are distinct prime numbers, how many ways can \(n\) be written
-as a product of two positive integer factors?
+  If \(n = p_1 p_2 p_3 p_4 p_5\), where the \(p_i\) are distinct prime numbers,
+  how many ways can \(n\) be written as a product of two positive integer factors?
 
+  \begin{solution}
+    As in part (b), let \( S \) be a subset of \( \{ p_1, p_2, p_3, p_4, p_5 \} \).
+    Then choosing \( S \) is a 5-step operation with 2 choices at each step,
+    which gives \( 2^5 = 32 \) ordered factorizations.
+    Pairing each subset with its complement results in \( 32/2 = 16 \) unordered factorizations.
+  \end{solution}
 
 \item
-  If \(n = p_1p_2 \cdots p_k\), where the \(p_i\) are distinct prime numbers, how many ways can \(n\) be written
-as a product of two positive integer factors?
+  If \(n = p_1p_2 \cdots p_k\), where the \(p_i\) are distinct prime numbers,
+  how many ways can \(n\) be written as a product of two positive integer factors?
+
+  \begin{solution}
+    As in parts (b) and (c), let \( S \) be a subset of \( p_1, p_2, \ldots, p_k\).
+    Choosing \( S \) is a \( k \)-step operation with 2 choices at each step,
+    which gives \( 2^k \) ordered factorizations.
+    Since each subset can be paired with its complement,
+    the result is \( 2^k / 2 = 2^{k - 1}\) unordered factorizations.
+    (Limit to \( k \ge 1 \), since \( k = 0 \) would result in \( 1/2 \) factorizations.)
+  \end{solution}
 \end{enumerate}
 
 
@@ -340,12 +391,62 @@ Let \(A\) be a set with eight elements.
 
 \item How many relations are there on \(A\)?
 
+  \begin{solution}
+    A relation on \( A \) is any subset of \( A \times A \).
+
+    Since \( A \) has 8 elements, \( A \times A \) has 64 elements.
+    Constructing the set of relations on \( A \) is a 64-step process of deciding to include or exclude a particular ordered pair.
+    So there are \( 2^{64} \) relations on \( A \).
+  \end{solution}
+
 \item How many relations on \(A\) are reflexive?
+
+  \begin{solution}
+    A reflexive relation on \( A \) is any subset of \( A \times A \)
+    that includes all pairs of the form \( (x, x) \) for every \( x \in A \).
+
+    Since \( A \) has 8 elements,
+    there are 8 pairs of the form \( (a, a) \) in \( A \times A \)
+    and \( 64 - 8 = 56 \) pairs of the form \( (a, b) \) with \( a \ne b \).
+    So constructing a reflexive relation on \( A \) is a 56-step process of deciding to include or exclude a particular ordered pair,
+    which results in \( 2^{56} \) possible reflexive relations on \( A \).
+  \end{solution}
 
 \item How many relations on \(A\) are symmetric?
 
+  \begin{solution}
+    A symmetric relation on \( A \) is any subset of \( A \times A \)
+    where, for all \( x, y \in A \),
+    whenever the subset includes \( (x, y) \), then it includes \( (y, x) \).
+
+    First, consider pairs of the form \( (a, a) \) in \( A \times A \).
+    Symmetric relations may include pairs of this form and,
+    since \( A \) has 8 elements, that introduces \( 2^8 \) ways to choose which to include.
+
+    Second, consider pairs of the form \( (a, b) \) with \( a \ne b \).
+    Symmetric relations may include pairs of the form, but only when pairs \( (b, a) \) are also included.
+    Since \( A \times A \) has 64 pairs and 8 are of the form \( (a, a) \), there are 56 pairs of the form \( (a, b) \) with \( a \ne b \),
+    which makes 28 groups of the form \( \{ (a, b), (b, a) \} \).
+    Since both pairs or neither maybe included for each group,
+    there are \( 2^{28} \) ways to choose which non-diagonal pairs to include.
+
+    Finally, combining the two with the multiplication rule gives \( 2^8 \cdot 2^{28} = 2^{36} \) symmetric relations on \( A \).
+  \end{solution}
+
 \item How many relations on \(A\) are both reflexive and symmetric?
 
+  \begin{solution}
+    There are \( 2^{28} \) relations on \( A \) that are both reflexive and symmetric.
+
+    First, since a reflexive relation must include all 8 pairs of the form \( (a, a) \),
+    there is only one way to choose the diagonal part.
+
+    Second, constructing a relation that is both reflexive and symmetric is a matter of
+    deciding whether to include or exclude the 28 groups of the form \( \{ (a, b), (b, a) \} \) with \( a \ne b \),
+    as discussed in (c).
+
+    Finally, combining the two with the multiplication rule gives \( 1 \cdot 2^{28} = 2^{28} \) possible relations.
+  \end{solution}
 \end{enumerate}
 
 
@@ -369,7 +470,30 @@ There are \(\binom{13}{1}\) ways to perform step 1,
 \(\binom{12}{1}\) ways to perform step 3,
 \(\binom{4}{2}\) ways to perform step 4,
 and \(\binom{44}{1}\) ways to perform step 5.
-Therefore, the total number of five-card poker hands with two pairs is \(13 \cdot 6 \cdot 12 \cdot 6 \cdot 44 = 247,104\).”
+Therefore, the total number of five-card poker hands with two pairs is \(13 \cdot 6 \cdot 12 \cdot 6 \cdot 44 = 247{,}104\).”
+
+\begin{solution}
+  The error is that steps 1 and 3 distinguish a ``first'' pair from a ``second'' pair,
+  but a poker hand is an unordered set of cards.
+
+  For example, if steps 1-2 result in 2 kings and steps 3-4 result in 2 8s,
+  that is counted differently than if steps 1-2 result in two 8s and steps 3-4 result in two kings.
+  But the hand is the same in both cases.
+  And in fact, the solution counts each combination twice,
+  once for each order in which the denominations are chosen.
+
+  To fix this, one can divide the count by 2:  \( 247104 / 2 = 123552 \).
+
+  Alternatively, one can combine steps 1 and 3 as follows.
+  \begin{enumerate}[label=(\arabic*)]
+  \item Choose two denominations, \( \binom{13}{2} = \frac{13!}{2! (13 - 2)!} = \frac{13 \cdot 12}{2} = 13 \cdot 6 = 78 \).
+  \item Choose two cards of one denomination, \( \binom{4}{2} \).
+  \item Choose two cards of the other denomination, \( \binom{4}{2} \).
+  \item Choose the fifth card from the remaining denominations, \( \binom{44}{1} \).
+    [Remove the 4 cards from the denominations already chosen, since choosing one of those would result in a full house.]
+  \end{enumerate}
+  This gives a total of \( 78 \cdot 6 \cdot 6 \cdot 44 = 123552 \).
+\end{solution}
 
 \end{problems}
 \end{document}

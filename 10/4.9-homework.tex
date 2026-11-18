@@ -15,7 +15,7 @@ Graph with five vertices of degrees 1, 2, 3, 3, and 5.
   So the Handshake Theorem does not rule out a graph.
 
   Example graph with vertices \( \{ a, b, c, d, e \} \) with degrees 1, 2, 3, 3, and 5 (in some order):
-  \( (a, a), (a, b), (a, d), (a, e), (b, c), (b, d), (c, d) \).
+  \( \{ \{a, a\}, \{a, b\}, \{a, d\}, \{a, e\}, \{b, c\}, \{b, d\}, \{c, d\} \} \).
 
   \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
     \node (a) at (0,0)  {$a$};
@@ -65,7 +65,7 @@ Graph with four vertices of degrees 1, 2, 3, and 4.
   The total degree is \( 1 + 2 + 3 + 4 = 10 \), which is even, so the Handshake Theorem does not rule it out.
 
   Example graph with vertices \( \{ a, b, c, d \} \), with degrees 4, 1, 3, and 2, respectively:
-  % and edges \( (a, a), (a, c), (a, d), (b, c), (c, d) \).
+  and edges \( \{a, a\}, \{a, c\}, \{a, d\}, \{b, c\}, \{c, d\} \).
   \begin{tikzpicture}[every node/.style={circle, draw, inner sep=1.5pt}]
     \node (a) at (0,0)    {$a$};
     \node (c) at (2,0)    {$c$};
@@ -84,7 +84,7 @@ Simple graph with four vertices of degrees 1, 2, 3, and 4.
   No such graph exists.
 
   In a simple graph with 4 vertices,
-  each vertex can be adjacent to 4 other vertices
+  each vertex can be adjacent to 3 other vertices
   since loops and parallel edges are not allowed.
   Thus each vertex has at most a degree of 3, and this graph has a vertex with a degree of 4.
 \end{solution}
@@ -204,7 +204,8 @@ In a group of two or more people, must there always be at least two people who a
   Yes.
 
   The situation can be represented as a simple graph with vertices for people and edges for acquaintance relations.
-  There are no loops because this isn't the place to ponder self-acquaintance and there are no parallel edges because two people are either acquainted or not.
+  There are no loops (this isn't the place to ponder self-acquaintance)
+  and no parallel edges because two people are either acquainted or not.
   The number of edges is the number of people someone is acquainted with.
 
   Since it is impossible for each vertex in a simple graph to have a different degree (exercise 21c),
@@ -250,7 +251,7 @@ Recall that $K_{m,n}$ denotes a complete bipartite graph on $(m, n)$ vertices.
     Each vertex in \( V \) is adjacent to \( n \) vertices of \( W \), so each has degree \( n \).
     And each vertex in \( W \) is adjacent to \( m \) vertices of \( V \), so each has degree \( m \).
 
-    So \( n \) vertices have degree \( m \), and \( m \) vertices have degree \( n \).
+    That is, \( n \) vertices have degree \( m \), and \( m \) vertices have degree \( n \).
   \end{solution}
 
 \item What is the total degree of $K_{m,n}$?

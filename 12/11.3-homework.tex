@@ -29,9 +29,8 @@ For example, instead of \(2^{50}\) nanoseconds, write 13 days.
     \begin{align*}
       200 \text{ nanoseconds}
       &=  200 \cdot 10^{-9} \text{ seconds} \\
-      &= 2 \cdot 10^2 \cdot 10^{-9} = 10^{-7} = 0.0000002 \text{ seconds}
+      &= 2 \cdot 10^2 \cdot 10^{-9} = 2 \cdot 10^{-7} = 0.0000002 \text{ seconds}
     \end{align*}
-
   \end{solution}
 
 \item \( 200 \log_2 200 \)
@@ -61,21 +60,23 @@ For example, instead of \(2^{50}\) nanoseconds, write 13 days.
     \begin{align*}
       200^8 \text{ nanoseconds }
       &= 200^8 \cdot 10^{-9} \text{ seconds } \\
-      &= 2 \cdot \left( 10^2 \right)^8 \cdot 10^{-9} \\
-      &= 2 \cdot 10^{16} \cdot 10^{-9} = 2 \cdot 10^7 = 20000000 = \text{ seconds } \\
-      &\approx 33 \text{ weeks}
+      &= 2^8 \cdot \left( 10^2 \right)^8 \cdot 10^{-9} \\
+      &= 256 \cdot 10^{16} \cdot 10^{-9} = 256 \cdot 10^7 = = 2.56 \cdot 10^9 = 2560000000 \text{ seconds } \\
+      &= 2560000000 / 31557600 &\approx 81 \text{ years}
     \end{align*}
   \end{solution}
 
 \item \(2^{200}\)
   \begin{solution}
-    There are approximately \( 86400 \cdot 365.25 = 31557600 \) seconds in a year
+    There are approximately \( 86400 \cdot 365.25 = 31557600 \) seconds in a year.
     \begin{align*}
       & 2^{200} \text{ nanoseconds } \\
       &= 2^{200} \cdot 10^{-9} \text{ seconds } \\
-      % &= 2^{200} \cdot 2^{-9} \cdot 5^{-9} = 2^{191} \cdot 5^{-9} \\
-      &= 1606938044258990275541962092341162602522202993782792.835301376 \\
-      &\approx 5.07111080255e58 \cdot 10^{58} \text{ years }
+      &= 1606938044258990275541962092341162602522202993782792835301376 \cdot 10^{-9}
+      &= \frac{1606938044258990275541962092341162602522202993782792835301376}{31557600 \cdot 10^9} \text{ years} \\
+      &= \frac{1606938044258990275541962092341162602522202993782792835301376}{31557600 \cdot 10^9} \\
+      &= \frac{1606938044258990275541962092341162602522202993782792835301376}{31557600000000000} \\
+      &= 5.09207938582 \cdot 10^{43} \text{ years}
     \end{align*}
   \end{solution}
 \end{enumerate}
@@ -104,6 +105,8 @@ Suppose an algorithm requires \(cn^2\) operations when performed with an input o
 
   \begin{solution}
     When the input size is increased by a factor of 10, the number of operations increases by a factor of \( \frac{c(10m)^2}{cm^2} = \frac{100cm^2}{cm^2} = 100 \).
+
+    Generally, increasing the input size by a factor of \( k \) multiplies the number of operations by \( \frac{c(km)^2}{cm^2} = k^2 \).
   \end{solution}
 \end{enumerate}
 
@@ -121,7 +124,7 @@ and algorithm \(B\) requires \(n^3\) operations.
   What are orders for algorithms \( A \) and \( B \) from among the set of power functions?
 
   \begin{solution}
-    Algorithm \( A \) has order 2 and algorithm \( B \) has order 3.
+    Algorithm \( A \) has order \( n^2 \) and algorithm \( B \) has order \( n^3 \).
   \end{solution}
 
 \item
@@ -146,7 +149,7 @@ and algorithm \(B\) requires \(n^3\) operations.
       n^3 &\le 10^4 n^2 \\
       n &\le 10^4
     \end{align*}
-    So algorithm \( B \) is at least 100 times more efficient than algorithm \( A \) when \( n > 10{,}000 \).
+    So algorithm \( B \) is at least 100 times more efficient than algorithm \( A \) when \( 1 \le n \le 10{,}000 \).
   \end{solution}
 \end{enumerate}
 
@@ -177,11 +180,38 @@ For each of the algorithm segments in 6--19, assume that \(n\) is a positive int
   \item
     The loop executes \( \floor{n/2} \) iterations
     and there is one addition operation for each iteration.
-    So there are a total of \( \floor{n/2} \cdot 1 \) operations.
+    So there are a total of \( \floor{n/2} \) operations.
   \item
-    Since \( \floor{n/2} \) is \( \frac{n}{2} \) if \( n \) is even and \( \frac{n -1}{2} \) if \( n \) is odd,
-    \( \floor{n/2} \) is \( \Theta(n) \) by the theorem on polynomial orders,
-    so the algorithm segment is order \( n \).
+
+
+    % Since \( \floor{n/2} \) is \( \frac{n}{2} \) if \( n \) is even and \( \frac{n -1}{2} \) if \( n \) is odd,
+    % \( \floor{n/2} \) is \( \Theta(n) \) by the theorem on polynomial orders,
+    % so the algorithm segment is order \( n \).
+    By definition of floor,
+    for every integer \( n \),
+    \( \floor{n/2} = \frac{n}{2} \) if \( n \) is even
+    and \( \floor{n/2} = \frac{n-1}{2} \) if \( n \) is odd.
+    Both \( \frac{n}{2} = \frac{1}{2}n \) and \( \frac{n - 1}{2} = \frac{1}{2} n - \frac{1}{2} \) are order \( n \) by the theorem on polynomial orders.
+
+    % To argue directly from the definition of \Theta-notation instead of using the theorem on polynomial orders:
+    %
+    % We have
+    % \[
+    %   \frac{n - 1}{2} \le \floor{n/2} \le \frac{n}{2}
+    % \]
+    % To get an expression in the form of \( An \) on the left,
+    % work backwards to get \( n/4 \):
+    % \begin{align*}
+    %   \frac{n}{4} &\le \frac{n - 1}{2} \\
+    %   n &\le 2n - 2 \\
+    %   2 &\le n
+    % \end{align*}
+    % So for \( n \ge 2 \),
+    % we have \( \frac{n}{4} \le \floor{n/2} \le \frac{n}{2} \) for all integers \( n \ge 2 \).
+    %
+    % Taking \( A = \frac{1}{4} \), \( B = \frac{1}{2} \), and \( k = 2 \)
+    % in the definition of \( \Theta \)-notation, \( \floor{n/2} \) is \( \Theta(n) \).
+    % So the algorithm segment has order \( n \).
   \end{enumerate}
 \end{solution}
 
@@ -204,7 +234,7 @@ For each of the algorithm segments in 6--19, assume that \(n\) is a positive int
 
     There is one addition operation per iteration of the inner loop,
     so the sum of operations can be
-    obtained using the ``sum of the first \( n \) integers'' theorem to calcuate the number of iterations
+    obtained using the ``sum of the first \( n \) integers'' theorem to calculate the number of iterations
     and multiplying by 1 operation per iteration as follows:
     \begin{align*}
       \left( 2 + 3 + 4 + \cdots + n \right) \cdot 1
@@ -277,18 +307,21 @@ For each of the algorithm segments in 6--19, assume that \(n\) is a positive int
     For each iteration of the outer loop,
     the inner loop executes 1, 2, and so on up to \( n - 1 \) times.
     There is 1 exponential operation in each iteration of the outer loop
-    and a total of 4 operations (addition, subtraction, and multiplication) in each iteration of the outer loop.
+    and a total of 4 operations (addition, subtraction, and multiplication) in each iteration of the inner loop.
 
     The sum of operations can be obtained as follows.
     \begin{align*}
       & \left( n \cdot 1 \right) + \left( 1 + 2 + 3 + \cdots + (n - 1) \right) \cdot 4 \\
-      &= n + \big( \left( 1 + 2 + 3 + \cdots + (n - 1) + n \right) - n \big) \cdot 4 \\
-      &= n + \left( \frac{n(n+1)}{2} - n \right) \cdot 4 \\
-      &= n + 2 n (n + 1) = n + 2n^2 + n = 2n^2 + 2n
+      &= n + 4 \frac{(n - 1)n}{2}
+      &= n + 2n^2 - 2n = 2n^2 - n
+      % &= n + \big( \left( 1 + 2 + 3 + \cdots + (n - 1) + n \right) - n \big) \cdot 4 \\
+      % &= n + \left( \frac{n(n+1)}{2} - n \right) \cdot 4 \\
+      % &= n + 2 n (n + 1) - 4n \\
+      % &= n + 2n^2 + 2n - 4n = 2n^2 - n
     \end{align*}
   \item
     By the theorem on polynomial orders,
-    \( 2n^2 + 2n \) is \( \Theta(n^2) \),
+    \( 2n^2 - n \) is \( \Theta(n^2) \),
     so this algorithm segment is order \( n^2 \).
   \end{enumerate}
 \end{solution}
@@ -317,6 +350,22 @@ when insertion sort is applied to the array
     \textbf{next} \( k \)
   \end{tabbing}
 
+  % \begin{tabbing}
+  %   \textbf{for} \= \(k \coloneq 2\) \textbf{to} \(n\) \\
+  %   \> \( x \coloneq a[k] \) \\
+  %   \> \( j \coloneq k - 1 \) \\
+  %   \> \textbf{while} \= \( (j \ne 0) \) \\
+  %   \>    \> \textbf{if} \= \( x < a[j] \) \textbf{then} \\
+  %   \>    \>    \> \( a[j + 1] \coloneq a[j] \) \\
+  %   \>    \>    \> \( a[j] \coloneq x \) \\
+  %   \>    \>    \> \( j \coloneq j - 1 \) \\
+  %   \>    \> \textbf{else} \\
+  %   \>    \>    \> \( j \coloneq 0 \) \\
+  %   \>    \> \textbf{end if} \\
+  %   \> \textbf{end while} \\
+  %   \textbf{next} \( k \)
+  % \end{tabbing}
+
   Results of each insertion step:
 
   \begin{tabular}{l|ccccc}
@@ -327,7 +376,7 @@ when insertion sort is applied to the array
     Step 2  & 1    & 2    & 6    & 8    & 4 \\
     Step 3  & 1    & 2    & 6    & 8    & 4 \\
     % Step    & 1    & 2    & 6    & 4    & 8 \\
-    Final   & 1    & 2    & 4    & 6    & 8 \\
+    Step 4  & 1    & 2    & 4    & 6    & 8 \\
   \end{tabular}
 \end{solution}
 
