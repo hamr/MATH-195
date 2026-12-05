@@ -1,0 +1,674 @@
+\input{../include/preamble.tex}
+
+\hwsetup{15}{12.2}{December 8, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{2}
+In 2--7, a finite-state automaton is given by a transition diagram.
+For each automaton:
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item Find its states.
+\item Find its input symbols.
+\item Find its initial state.
+\item Find its accepting states.
+\item Write its annotated next-state table.
+\end{enumerate}
+
+\includegraphics[scale=0.5]{../include/12.2.2.png}
+
+\begin{solution}
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item States:  \( s_0, s_1, s_2 \).
+  \item Input symbols:  \( 0, 1 \).
+  \item Initial state:  \( s_0 \).
+  \item Accepting state:  \( s_2 \).
+  \item Annotated next-state table:
+
+    \begin{tabular}{rc|cc}
+              &           & 0         & 1 \\ \hline
+      \( \rightarrow \) & \( s_0 \) & \( s_1 \) & \( s_0 \) \\
+              & \( s_1 \) & \( s_1 \) & \( s_2 \) \\
+      \( \circledcirc \) & \( s_2 \) & \( s_2 \) & \( s_2 \) \\
+    \end{tabular}
+  \end{enumerate}
+
+  \begin{studynote}
+    The automaton accepts exactly the strings that contain 01 somewhere.
+    \( s_0 \) means ``haven't seen a 0 yet,''
+    \( s_1 \) means ``have seen a 0 but no 01 yet,''
+    and \( s_2 \) means "have seen 01."
+    Once it reaches \( s_2 \), it never leaves.
+  \end{studynote}
+\end{solution}
+
+
+\prob{5}
+
+\includegraphics[scale=0.5]{../include/12.2.5.png}
+
+\begin{solution}
+  \begin{enumerate}[label={\bfseries \alph*.}]
+  \item States:  A, B, C, D, E, F
+  \item Input symbols:  x, y
+  \item Initial state:  A
+  \item Accepting state:  D, E
+  \item Annotated next-state table:
+
+    \begin{tabular}{rc|cc}
+              &   & x & y \\ \hline
+      \( \rightarrow \) & A & C  & B \\
+              & B & F & D \\
+              & C & E & F \\
+      \( \circledcirc \) & D & F & D \\
+      \( \circledcirc \) & E & E & F \\
+              & F & F & F \\
+    \end{tabular}
+  \end{enumerate}
+\end{solution}
+
+
+\prob{12}
+Consider again the finite-state automaton of exercise 2.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item
+  To what state does the automaton go when the symbols of the following strings are input to it in sequence, starting from the initial state?
+  \begin{enumerate*}[label=(\roman*)]
+  \item 1110001
+  \item 0001000
+  \item 11110000
+  \end{enumerate*}
+
+  \begin{solution}
+    \begin{enumerate}[label=(\roman*)]
+    \item \( s_2 \).
+      Beginning at \( s_0 \), input 1110001 goes through the following states:
+      \( s_0, s_0, s_0, s_1, s_1, s_1, s_2 \).
+
+    \item \( s_2 \).
+      Beginning at \( s_0 \), input 0001000 goes through the following states:
+      \( s_1, s_1, s_1, s_2, s_2, s_2, s_2 \).
+
+    \item \( s_1 \).
+      Beginning at \( s_0 \), input 11110000 goes through the following states:
+      \( s_0, s_0, s_0, s_0, s_1, s_1, s_1, s_1  \)
+    \end{enumerate}
+  \end{solution}
+
+\item
+  Which of the strings in part (a) send the automaton to an accepting state?
+
+  \begin{solution}
+    Strings (i) 1110001 and (ii) 0001000 send the automaton to the accepting state \( s_2 \),
+    but not (iii) 11110000.
+  \end{solution}
+
+\item
+  What is the language accepted by the automaton?
+
+  \begin{solution}
+    The language accepted by the automaton
+    is the set of all strings of 0s and 1s
+    that begin with any number of 1s,
+    followed by at least one 0,
+    followed by a 1,
+    followed by any number of 0s and 1s.
+
+    Or shorter:  the set of all strings of 0s and 1s that contain 01 as a substring.
+  \end{solution}
+
+\item
+  Find a regular expression that defines the language.
+
+  \begin{solution}
+    Regular expression: \( 1^*00^*1(0 \mid 1)^* \)
+
+    Or \( (0 | 1)^*01(0 | 1)^* \).
+
+    Or \( 1^*0^*01(0 | 1)^* \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{15}
+In each of 14--19,
+\begin{enumerate*}[label=(\alph*)]
+\item find the language accepted by the automaton in the referenced exercise, and
+\item find a regular expression that defines the same language.
+\end{enumerate*}
+
+Exercise 5
+
+\begin{solution}
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item
+  The language accepted by the automaton:
+  the set of strings of length at least two that contain only \( x \)s or only \( y \)s.
+
+\item
+  The regular expression that defines the language:
+  \( xxx^* \mid yyy^* \).
+
+\end{enumerate}
+\end{solution}
+
+
+\prob{23}
+In each of 20--28,
+\begin{enumerate*}[label=(\alph*)]
+\item design an automaton with the given input alphabet that accepts the given set of strings, and
+\item find a regular expression that defines the language accepted by the automaton.
+\end{enumerate*}
+
+Input alphabet \(= \{0, 1\}\); Accepts the set of all strings that start with 01 or 10.
+
+\begin{solution}
+  \begin{enumerate}[label={\bfseries \alph*.}]
+
+  \item
+    Next-state table:
+
+    \begin{tabular}{rc|cc}
+              &           & 0         & 1 \\ \hline
+      \( \rightarrow \) & \( s_0 \) & \( s_1 \) & \( s_2 \) \\
+              & \( s_1 \) & \( s_4 \) & \( s_3 \) \\
+              & \( s_2 \) & \( s_3 \) & \( s_4 \) \\
+      \( \circledcirc \) & \( s_3 \) & \( s_3 \) & \( s_3 \) \\
+              & \( s_4 \) & \( s_4 \) & \( s_4 \) \\
+    \end{tabular}
+
+    State-transition diagram:
+
+    \begin{tikzpicture}[>=Stealth, shorten >=1pt, auto,
+      initial text={}, every state/.style={minimum size=2.5em}]
+      \node[state, initial]   (s0) at (0, 0)    {$s_0$};
+      \node[state]            (s1) at (2.5, 2)  {$s_1$};
+      \node[state]            (s4) at (2.5, 0)  {$s_4$};
+      \node[state]            (s2) at (2.5, -2) {$s_2$};
+      \node[state, accepting] (s3) at (5, 0)    {$s_3$};
+
+      \path[->]
+      (s0) edge              node        {0}      (s1)
+      (s0) edge              node[swap]  {1}      (s2)
+      (s1) edge              node        {1}      (s3)
+      (s1) edge              node[swap]  {0}      (s4)
+      (s2) edge              node[swap]  {0}      (s3)
+      (s2) edge              node        {1}      (s4)
+      (s3) edge [loop right] node        {0, 1}   ()
+      (s4) edge [loop left]  node        {0, 1}   ();
+    \end{tikzpicture}
+
+
+  \item
+    Regular expression:
+    \( (01 \mid 10) (0 \mid 1)^* \)
+
+  \end{enumerate}
+
+  \begin{studynote}
+    The next-state function must be defined for every state and every input symbol, so \( s_4 \) is added as the ``dead state.''
+  \end{studynote}
+\end{solution}
+
+
+\prob{29}
+In 29--47, design a finite-state automaton to accept the language defined by the regular expression in the referenced exercise from Section 12.1.
+
+Exercise 16: \(0^*1(0^*1^*)^*\)
+
+\begin{solution}
+  Next-state table:
+
+  \begin{tabular}{rc|cc}
+            &           & 0         & 1 \\ \hline
+    \( \rightarrow \) & \( s_0 \) & \( s_0 \) & \( s_1 \) \\
+    \( \circledcirc \) & \( s_1 \) & \( s_1 \) & \( s_1 \) \\
+  \end{tabular}
+
+  State-transition diagram:
+
+  \begin{tikzpicture}[>=Stealth, shorten >=1pt, auto, initial text={}, every state/.style={minimum size=2.5em}]
+    \node[state, initial]   (s0) at (0, 0)   {$s_0$};
+    \node[state, accepting] (s1) at (2.5, 0) {$s_1$};
+
+  \path[->]
+    (s0) edge              node {1}    (s1)
+    (s0) edge [loop above] node {0}    ()
+    (s1) edge [loop above] node {0, 1} ();
+\end{tikzpicture}
+
+  \begin{studynote}
+    The end of the regular expression, \( (0^*1^*)^* \), is any combination of \( 1 \)s and \( 0 \)s.
+    So it is the same as \( (0 \mid 1)^* \), which is simpler.
+  \end{studynote}
+\end{solution}
+
+
+\prob{37}
+Exercise 26: \((a|b)^*b(aa|ab|ba|bb)\)
+
+\begin{solution}
+  Next-state table:
+
+  \begin{tabular}{lcc|cc}
+            &           & last 3 & a         & b \\ \hline
+    \( \rightarrow \) & \( s_0 \) & aaa & \( s_0 \) & \( s_1 \) \\
+            & \( s_1 \) & aab & \( s_2 \) & \( s_3 \) \\
+            & \( s_2 \) & aba & \( s_4 \) & \( s_5 \) \\
+            & \( s_3 \) & abb & \( s_6 \) & \( s_7 \) \\
+    \( \circledcirc \) & \( s_4 \) & baa & \( s_0 \) & \( s_1 \) \\
+    \( \circledcirc \) & \( s_5 \) & bab & \( s_2 \) & \( s_3 \) \\
+    \( \circledcirc \) & \( s_6 \) & bba & \( s_4 \) & \( s_5 \) \\
+    \( \circledcirc \) & \( s_7 \) & bbb & \( s_6 \) & \( s_7 \) \\
+  \end{tabular}
+
+  The first item in the ``last 3'' column is \( aaa \)
+  because no position holds a b
+  before three symbols have been read,
+  which is the same situation as state aaa.
+
+  State-transition diagram:
+
+  % \begin{tikzpicture}[>=Stealth, shorten >=1pt, auto, initial text={}, every state/.style={minimum size=2.5em}]
+  %   \node[state, initial]   (s0) at (0, 0)    {$s_0$};
+  %   \node[state]            (s1) at (2, 2)    {$s_1$};
+  %   \node[state]            (s4) at (2, -2)   [accepting] {$s_4$};
+  %   \node[state]            (s2) at (4, 0.8)  {$s_2$};
+  %   \node[state, accepting] (s5) at (4, -0.8) {$s_5$};
+  %   \node[state]            (s3) at (6, 2)    {$s_3$};
+  %   \node[state, accepting] (s6) at (6, -2)   {$s_6$};
+  %   \node[state, accepting] (s7) at (8, 0)    {$s_7$};
+
+  %   \path[->]
+  %   (s0) edge [loop above] node {a}       ()
+  %   (s0) edge              node {b}       (s1)
+  %   (s1) edge              node {b}       (s3)
+  %   (s1) edge              node {a}       (s2)
+  %   (s2) edge              node {a}       (s4)
+  %   (s2) edge [bend left]  node {b}       (s5)
+  %   (s5) edge [bend left]  node {a}       (s2)
+  %   (s5) edge              node[swap] {b} (s3)
+  %   (s3) edge              node {b}       (s7)
+  %   (s3) edge              node {a}       (s6)
+  %   (s4) edge              node {a}       (s0)
+  %   (s4) edge              node {b}       (s1)
+  %   (s6) edge              node {a}       (s4)
+  %   (s6) edge              node[swap] {b} (s5)
+  %   (s7) edge              node {a}       (s6)
+  %   (s7) edge [loop right] node {b}       ();
+  % \end{tikzpicture}
+
+  \begin{tikzpicture}[>=Stealth, shorten >=1pt, auto,
+    initial text={}, every state/.style={minimum size=2.5em}]
+    % column 0
+    \node[state, initial]   (s0) at (0, 0)   {$s_0$};
+    % column 1
+    \node[state]            (s1) at (2.5, 0) {$s_1$};
+    % column 2
+    \node[state]            (s3) at (5, 2)   {$s_3$};
+    \node[state]            (s2) at (5, -2)  {$s_2$};
+    % column 3 (accepting)
+    \node[state, accepting] (s7) at (8, 3)   {$s_7$};
+    \node[state, accepting] (s6) at (8, 1)   {$s_6$};
+    \node[state, accepting] (s5) at (8, -1)  {$s_5$};
+    \node[state, accepting] (s4) at (8, -3)  {$s_4$};
+
+    \path[->]
+    % tree edges (straight)
+    (s0) edge             node {b}       (s1)
+    (s1) edge             node {b}       (s3)
+    (s1) edge             node[swap] {a} (s2)
+    (s3) edge             node {b}       (s7)
+    (s3) edge             node[swap] {a} (s6)
+    (s2) edge             node[swap] {b} (s5)
+    (s2) edge             node[swap] {a} (s4)
+    % back edges (curved)
+    (s0) edge [loop above]                      node {a}       ()
+    (s7) edge [loop right]                      node {b}       ()
+    (s7) edge [bend left=25]                    node {a}       (s6)
+    (s6) edge [bend right=25]                   node[swap] {b} (s5)
+    (s6) edge [bend left=60]                    node {a}       (s4)
+    (s5) edge [bend left=25]                    node {b}       (s3)
+    (s5) edge [bend right=30]                   node[swap] {a} (s2)
+    (s4) edge [out=-150, in=-90]                node {b}       (s1)
+    (s4) edge [out=-120, in=-90, looseness=1.2] node {a}       (s0);
+  \end{tikzpicture}
+
+
+  \begin{studynote}
+    Notice that the state machine tracks the last three characters
+    and that each transition ``pushes'' a new character from the right, dropping the oldest, left-most character.
+
+    Also, the expression at the end \( (aa \mid ab \mid ba \mid bb) \) is the same as \( (a \mid b)(a \mid b) \).
+
+    To understand the pattern more easily,
+    it is useful to look at the simpler state machines.
+    For \( (a \mid b)^* b \):
+
+    \begin{tabular}{lcc|cc}
+              &           & last 1 & a         & b \\ \hline
+      \( \rightarrow \) & \( s_0 \) & a     & \( s_0 \) & \( s_1 \) \\
+     \( \circledcirc \) & \( s_1 \) & b     & \( s_0 \) & \( s_1 \) \\
+    \end{tabular}
+
+    \begin{tikzpicture}[>=Stealth, shorten >=1pt, auto, initial text={}, every state/.style={minimum size=2.5em}, back/.style={dashed}]
+      \node[state, initial]   (s0) at (0, 0) {$s_0$};
+      \node[state, accepting] (s1) at (3, 0) {$s_1$};
+      \path[->]
+      % tree edge
+      (s0) edge                    node {b} (s1)
+      % back edges
+      (s0) edge [loop above] node {a} ()
+      (s1) edge [bend left]  node {a} (s0)
+      (s1) edge [loop above] node {b} ();
+    \end{tikzpicture}
+
+    And for \( (a \mid b)^* b (a \mid b) \):
+
+    \begin{tabular}{lcc|cc}
+              &           & last 2 & a         & b \\ \hline
+      \( \rightarrow \) & \( s_0 \) & aa    & \( s_0 \) & \( s_1 \) \\
+              & \( s_1 \) & ab    & \( s_2 \) & \( s_3 \) \\
+      \( \circledcirc \) & \( s_2 \) & ba   & \( s_0 \) & \( s_1 \) \\
+      \( \circledcirc \) & \( s_3 \) & bb   & \( s_2 \) & \( s_3 \) \\
+    \end{tabular}
+
+    % \begin{tikzpicture}[>=Stealth, shorten >=1pt, auto, initial text={}, every state/.style={minimum size=2.5em}]
+    %   \node[state, initial]   (s0) at (0, 0)      {$s_0$};
+    %   \node[state]            (s1) at (2.5, 1.5)  {$s_1$};
+    %   \node[state, accepting] (s2) at (2.5, -1.5) {$s_2$};
+    %   \node[state, accepting] (s3) at (5, 0)      {$s_3$};
+
+    %   \path[->]
+    %   (s0) edge [loop above] node {a} ()
+    %   (s0) edge              node {b} (s1)
+    %   (s1) edge              node {b} (s3)
+    %   (s1) edge [bend left]  node {a} (s2)
+    %   (s2) edge [bend left]  node {b} (s1)
+    %   (s2) edge              node {a} (s0)
+    %   (s3) edge              node {a} (s2)
+    %   (s3) edge [loop right] node {b} ();
+    % \end{tikzpicture}
+
+    \begin{tikzpicture}[>=Stealth, shorten >=1pt, auto, initial text={}, every state/.style={minimum size=2.5em}, back/.style={dashed}]
+      \node[state, initial]   (s0) at (0, 0)      {$s_0$};
+      \node[state]            (s1) at (2.5, 0)    {$s_1$};
+      \node[state, accepting] (s3) at (5, 1.5)    {$s_3$};
+      \node[state, accepting] (s2) at (5, -1.5)   {$s_2$};
+
+      \path[->]
+      % tree edges
+      (s0) edge                       node {b} (s1)
+      (s1) edge                       node {b} (s3)
+      (s1) edge                       node {a} (s2)
+      % back edges
+      (s0) edge [loop above]    node {a} ()
+      (s2) edge [bend left=45]  node {a} (s0)
+      (s2) edge [bend left=20]  node {b} (s1)
+      (s3) edge [bend left]     node {a} (s2)
+      (s3) edge [loop above]    node {b} ();
+    \end{tikzpicture}
+  \end{studynote}
+\end{solution}
+
+
+\prob{51}
+Let \(L\) be the language consisting of all strings of the form \(a^mb^n\),
+where \(m\) and \(n\) are positive integers and \(m \geq n\).
+Show that there is no finite-state automaton that accepts \(L\).
+
+\begin{solution}
+  This solution follows Example 12.2.8 closely.
+
+  As defined here,
+  \( L \) consists of strings of \( a \)s followed by \( b \)s,
+  where the number of \( a \)s is greater than or equal to the number of \( b \)s.
+  To prove by contradiction that \( L \) is not regular,
+  suppose that there is an FSA \( A \) that accepts \( L \).
+  Next, show that this leads to a contradiction
+  where \( A \) must accept a string \( a^mb^n \) with \( m < n \).
+
+  % 1. consider the \( k + 1 \) input strings \( a, a^2, a^3, \ldots, a^{k+1} \)
+  % 2. there are \( m, n \) with \( 1 \le m < n \le k + 1 \) such that a^m and a^n put A in the same state \( s \)
+  % 3. \( a^n b^n \) is in \( L \)
+  % 4. \( a^m b^n \) is in \( L \) because \( a^n \) and \( a^m \) put \( A \) in the same state \( s \)
+  % 5. \( m < n \) and \( m \ge n \), a contradiction
+
+  \begin{proof}
+    [Prove by contradiction.]
+    Suppose not.
+    Suppose that there is a finite-state automaton \( A \) that accepts \( L \).
+
+    % 1.
+    Let \( A \) have \( k \) states where \( k \) is a positive integer:
+    $s_1, s_2, s_3, …, s_k$.
+    And consider \( k + 1 \) input strings with
+    \( a, a^2, a^3, \ldots, a^{k+1} \).
+    % 2.
+    By the Pigeonhole Principle,
+    at least two of these strings send \( A \) to the same state.
+    That is,
+    there are integers \( m \) and \( n \) with \( 1 \le m < n \le k + 1 \)
+    such that \( a^m \) and \( a^n \) lead to some state \( s \).
+
+    % 3.
+    Consider the string \( a^n b^n \).
+    The string is in \( L \)
+    because \( n \) is a positive integer and \( m \ge n \).
+    Since \( A \) accepts \( L \),
+    \( a^n \) puts \( A \) into state \( s \)
+    and then \( b^n \) puts \( A \) into an acceptance state.
+    % 4.
+    It follows that \( a^m b^n \) must be in \( L \)
+    because \( a^m \) also puts \( A \) into state \( s \)
+    and then \( b^n \) puts \( A \) into the acceptance state.
+
+    % 5.
+    However, \( m < n \),
+    which means \( a^m b^n \) has fewer \( a \)s than \( b \)s.
+    So \( a^m a^n \notin L \) by definition of \( L \).
+    Thus we have \( a^mb^p \in L \) and \( a^mb^p \notin L \), which is a contradiction.
+
+    % Conclusion
+    It follows that the supposition is false,
+    and so there is no finite-state automaton that accepts \( L \).
+
+    % Introduce state transitions for \( a^mb^n \)
+    % $A$ has a finite number of states,
+    % which can be denoted $s_1, s_2, s_3, …, s_k$,
+    % where $k$ is a positive integer.
+    % Since \( A \) accepts \( L \),
+    % we can say that \( A \) will be in state \( s_b \)
+    % after input string \( a^m \).
+    % Then \( A \) will be in accepting state \( s_a \) after input string \( b^n \).
+
+    % On the one hand,
+    % language \( L \) has infinitely many strings of the form \( a^mb^n \),
+    % and on the other,
+    % automaton \( A \) has only a finite number of states.
+
+    % Focusing on input strings of \( b \)s,
+    % since input \( b^n \) transitions \( A \) from state \( s_b \) to \( s_a \),
+    % by the Pigeonhole Principle,
+    % there must be a string \( b^p \)
+    % such that \( b^p \) also transitions \( A \) from state \( s_b \) to \( s_a \).
+    % Furthermore,
+    % given a set of \( b \) strings that is sufficiently large,
+    % a \( b^p \) can be found that transitions \( A \) from state \( s_b \) to \( s_a \) with \( p > m \).
+    % Thus \( a^mb^p \) with \( m < p \) is accepted by \( A \).
+
+    % That doesn't quite to it.  It needs another step.  I'd have to determine c
+    % = j - i for a^i and a^j.  And then add cs to b^{p + c + c + \ldots} until p >
+    % m.
+
+    % % Contradiction: \( a^mb^p \in L \) and \( a^mb^p \notin L \).
+    % By supposition,
+    % \( L \) is the language accepted by \( A \).
+    % Since \( a^mb^p \) is accepted by \( A \), \( a^mb^p \in L \).
+    % But by definition of \( L \),
+    % \( L \) consists only of strings
+    % where the number of \( a \)s is greater or equal to the number of \( b \)s (\( m \ge n \)).
+    % Since \( m < p \), \( a^mb^p \notin L \).
+    % Thus we have \( a^mb^p \in L \) and \( a^mb^p \notin L \), which is a contradiction.
+
+    % % Conclusion
+    % It follows that the supposition is false,
+    % and so there is no finite-state automaton that accepts \( L \).
+  \end{proof}
+\end{solution}
+
+
+\prob{54}
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item
+  Let \(A\) be a finite-state automaton with input alphabet \(\Sigma\),
+  and suppose \(L(A)\) is the language accepted by \(A\).
+  The complement of \(L(A)\) is the set of all strings over \(\Sigma\) that are not in \(L(A)\).
+  Show that the complement of a regular language is regular by proving the following:
+  If \(L(A)\) is the language accepted by a finite-state automaton \(A\),
+  then there is a finite-state automaton \(A'\) that accepts the complement of \(L(A)\).
+
+  \begin{solution}
+    Note that I had no idea how to approach this.
+
+    Construct a new automaton \( A' \)
+    where the accepting states of \( A \) become non-accepting in \( A' \),
+    and the non-accepting states of \( A \) become accepting in \( A' \).
+
+    \begin{itemize}
+    \item Let \( A \) have set of states \( S \),
+      input alphabet \( \Sigma \),
+      initial state \( s_0 \),
+      set of accepting states \( F \),
+      and next-state function \( N \).
+    \item
+      Define \( A' \) to have the same states \( S \),
+      the same input alphabet \( \Sigma \),
+      the same initial state \( s_0 \),
+      and the same next-state function \( N \),
+      but with set of accepting states \( S - F \).
+    \end{itemize}
+
+    Since \( A \) and \( A' \) have the same initial state and next-state function,
+    they also have the same eventual-state function \( N^* \).
+    So for any string \( w \) over \( \Sigma \),
+    both automata end in the same state \( N^*(s_0, w) \).
+    Then
+    \begin{align*}
+      w \in L(A')
+      &\iff N^*(s_0, w) \in S - F \\
+      &\iff N^*(s_0, w) \notin F \\
+      &\iff w \notin L(A).
+    \end{align*}
+    Therefore \( L(A') \) is the complement of \( L(A) \).
+
+    To conclude that the complement of a regular language is regular:
+    \begin{itemize}
+    \item
+      By Kleene's theorem (2),
+      since \( L \) is regular,
+      there is a finite-state automaton \( A \) with \( L(A) = L \).
+    \item
+      By Kleene's theorem (1),
+      since the complement of \( L \) is accepted by the automaton \( A' \),
+      the complement of \( L \) is regular.
+    \end{itemize}
+
+%     To construct the complement of \( A \),
+%     construct a new automaton \( A' \)
+%     so that, at any state, if an input would be rejected by \(A\),
+%     send that input to a new accepting state in \(A'\).
+
+%     Let \(s_0, \ldots, s_n\) be the states of \(A\).
+
+%     Initial state:
+%     \(A'\) starts with \( s_0 \), the same initial state as \(A\).
+
+%     Accepting states:
+%     convert all accepting states of \(A\) to non-accepting states in \(A'\)
+%     % and convert all non-accepting states of \( A \) to accepting states in \( A' \).
+
+
+% Now each state in \(A\) has transitions with input characters in \(\Sigma\). For example, say \(s_0\) has transitions to
+% other states with inputs \(c_0^1, c_0^2, \ldots, c_0^{k_0}\). In \(A'\), add a transition from \(s_0\) to the accepting
+% state \(z\) with an arrow for \(\Sigma - \{c_1, \ldots, c_{k_0}\}\). This means that every input that is rejected
+% after the initial state by \(A\) is accepted by \(A'\).
+
+
+
+%     Transitions:  make every input that is rejected after the initial state by \(A\) be accepted by \(A'\)
+%     and make every input that was accepted by \( A \) be rejected by \( A' \).
+%     It has only one accepting state, say \(z\), that is different than each \(s_0, \ldots, s_n\).
+
+%     Each state in \( A \) has transitions with input characters in \(\Sigma\).
+
+%     For example, say \(s_0\) has transitions to other states with inputs \(c_0^1, c_0^2, \ldots, c_0^{k_0}\).
+%     In \(A'\), add a transition from \(s_0\) to the accepting state \(z\) with an arrow for \(\Sigma - \{c_1, \ldots, c_{k_0}\}\).
+%     This means that every input that is rejected after the initial state by \(A\) is accepted by \(A'\).
+
+%     Continue in this manner for the rest of the states \(s_1, \ldots, s_n\),
+%     adding a transition from each \(s_i\) to \(z\)
+%     for all inputs in the complement set \(\Sigma - \{c_i^1, \ldots, c_i^{k_i}\}\)
+%     where \(c_i^1, \ldots, c_i^{k_i}\) are inputs
+%     that transition from \(s_i\) to another state in \(A\).
+
+
+%     Then by construction, \(A'\) accepts exactly the set of inputs that are rejected by \(A\), in other words the complement of the set of inputs accepted by \(A\).
+  \end{solution}
+
+  \begin{studynote}
+    This construction depends on \( N \) being defined for every state and input symbol.
+    Every string then ends in exactly one state,
+    so swapping accepting and non-accepting states swaps acceptance and rejection.
+    A dead state of \( A \) becomes an accepting trap state of \( A' \).
+  \end{studynote}
+
+\item
+  Show that the intersection of any two regular languages is regular as follows:
+  First prove that if \(L(A_1)\) and \(L(A_2)\) are languages accepted by automata \(A_1\) and \(A_2\), respectively,
+  then there is an automaton \(A\) that accepts \((L(A_1))^c \cup (L(A_2))^c\).
+  Then use one of De Morgan’s laws for sets,
+  the double complement law for sets,
+  and the result of part (a)
+  to prove that there is an automaton that accepts \(L(A_1) \cap L(A_2)\).
+
+  \begin{solution}
+    Note that I had no idea how to approach this.
+
+    First, show that there is an automaton for \( (L(A_1))^c \cup (L(A_2))^c  \):
+    \begin{enumerate}
+    \item
+      There are automata \( A_1' \) and \( A_2' \) that accept \( (L(A_1))^c \) and \( (L(A_2))^c \) (part a).
+    \item
+      Both languages are defined by regular expressions \( r_1 \) and \( r_2 \) (Kleene's Theorem).
+    \item
+      The expression \( r_1 \mid r_2 \) is a regular expression for the union of the two languages.
+    \item
+      Some automaton \( A \) accepts \( r_1 \mid r_2 \) (Kleene's Theorem).
+    \end{enumerate}
+
+    Show that \( (L(A_1))^c \cup (L(A_2))^c = L(A_1) \cap L(A_2) \):
+    \begin{align*}
+      & (L(A_1))^c \cup (L(A_2))^c \\
+      &= ((L(A_1))^c)^c \cap ((L(A_2))^c)^c && \text{double complement law} \\
+      &= L(A_1) \cap L(A_2) && \text{De Morgan's law}
+    \end{align*}
+  \end{solution}
+
+  \begin{studynote}
+    Union is easy with regular expressions because of operator \( \mid \),
+    but there is no operator for union.
+    Complement is easy with automata (part a).
+    De Morgan's law combines the two to produce intersection.
+  \end{studynote}
+\end{enumerate}
+
+\end{problems}
+\end{document}

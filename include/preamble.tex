@@ -28,7 +28,7 @@
 % \usepackage{centernot}  % for negating relations
 \usepackage[table]{xcolor} % Required for table coloring
 \usepackage{tikz}
-\usetikzlibrary{positioning, calc}
+\usetikzlibrary{arrows.meta, automata, positioning, calc}
 
 %%%% My customizations
 \newtheorem*{solution}{Solution}
@@ -78,3 +78,7 @@
 
 % lcm with same spacing as \gcd
 \DeclareMathOperator{\lcm}{lcm}
+
+\newenvironment{studynote}
+  {\par\medskip\noindent\textit{Notes.}\ }
+  {\par\medskip}

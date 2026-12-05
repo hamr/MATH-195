@@ -1,0 +1,261 @@
+\input{../include/preamble.tex}
+
+\hwsetup{13}{11.5}{November 24, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+Use the facts that \(\log_2 10 \approx 3.32\)
+and that for each real number \(a\), \(\log_2(10^a) = a \log_2 10\)
+to find \(\log_2(1,000), \log_2(1,000,000)\), and \(\log_2(1,000,000,000,000)\).
+
+\begin{solution}
+  \begin{enumerate}[label=(\arabic*)]
+  \item
+    \[
+      \log_2(1{,}000) = \log_2 (10^{3}) = 3 \log_2 10 \approx 3 \cdot 3.32 = 9.96
+    \]
+
+  \item
+    \[
+      \log_2(1{,}000{,}000) = \log_2 (10^{6}) = 6 \log_2 10 \approx 6 \cdot 3.32 = 19.92
+    \]
+
+  \item
+    \[
+      \log_2(1,000,000,000,000) = \log_2 (10^{12}) = 12 \log_2 10 \approx 12 \cdot 3.32 = 39.84
+    \]
+  \end{enumerate}
+\end{solution}
+
+
+\prob{3}
+For what values of \(n\) is an algorithm
+that requires \(n\) operations
+more efficient than an algorithm
+that requires \(\floor{50 \log_2 n}\) operations?
+
+\begin{solution}
+  For what values of \( n \) is the following inequality true?
+  \[
+    n < \floor{50 \log_2 n}
+  \]
+
+  First, find approximate values with \( n = 2^x \), where \( x \) is any postive integer.
+
+  \begin{tabular}{rll}
+    \( n \) & \( \log_2 n \) & \( \floor{50 \log_2 n} \) \\ \hline
+    1 & 0 & 0 \\
+    2 & 1 & \( 50 \cdot 1 = 50 \) \\
+    8 & 3 & \( 50 \cdot 3 = 150 \) \\
+    256 & 8 & \( 50 \cdot 8 = 400 \) \\
+    512 & 9 & \( 50 \cdot 9 = 450 \) \\
+    1024 & 10 & \( 50 \cdot 10 = 500 \) \\
+  \end{tabular}
+
+  The inequality \( n < \floor{50 \log_2 n} \) is true when \( n \) is greater than 1 and less than some value between 256 and 512.
+
+  Next, bisect \( 256 \le n \le 512 \).
+
+  \begin{tabular}{rll}
+    \( n \) & \( \log_2 n \) & \( \floor{50 \log_2 n} \) \\ \hline
+    256 & 8 & \( 50 \cdot 8 = 400 \) \\
+    512 & 9 & \( 50 \cdot 9 = 450 \) \\
+    384 & \( \approx 8.58 \) & \( \approx 50 \cdot 8.58 = 429.25 \) \\
+    448 & \( \approx 8.81 \) & \( \approx 50 \cdot 8.81 = 440.37 \) \\
+    416 & \( \approx 8.7 \)  & \( \approx 50 \cdot 8.7 = 435.02 \) \\
+    432 & \( \approx 8.75 \) & \( \approx 50 \cdot 8.75 = 437.74 \) \\
+    440 & \( \approx 8.78 \) & \( \approx 50 \cdot 8.78 = 439.02 \) \\
+    436 & \( \approx 8.77 \) & \( \approx 50 \cdot 8.77 = 438.41 \) \\
+    438 & \( \approx 8.78 \) & \( \approx 50 \cdot 8.78 = 438.81 \) \\
+  \end{tabular}
+
+  Thus \( n < \floor{50 \log_2 n} \) is true for \( 1 < n \le 438 \).
+\end{solution}
+
+
+\prob{5}
+In 5 and 6, trace the action of the binary search algorithm (Algorithm 11.5.1)
+on the variables \(index, bot, top, mid\),
+and the given values of \(x\) for the input array
+\(a[1]\) = Chia, \(a[2]\) = Doug, \(a[3]\) = Jan, \(a[4]\) = Jim, \(a[5]\) = Jose, \(a[6]\) = Mary, \(a[7]\) = Rob, \(a[8]\) = Roy, \(a[9]\) = Sue, \(a[10]\) = Usha,
+where alphabetical ordering is used to compare elements of the array.
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item \(x\) = Chia
+
+  \begin{solution}
+    Trace table:
+
+    \begin{tabular}{ccccc}
+      index & 0    &   &   & 1 \\
+      bot   & 1    &   &   &   \\
+      top   & 10   & 4 & 1 &   \\
+      mid   &      & 5 & 2 & 0 \\
+      x     & Chia &   &   &   \\
+    \end{tabular}
+  \end{solution}
+
+\item \(x\) = Max
+
+  \begin{solution}
+    Trace table:
+
+    \begin{tabular}{ccccc}
+      index & 0   &   &   \\
+      bot   & 1   & 6 &   \\
+      top   & 10  &   & 7 \\
+      mid   &     & 5 & 8 \\
+      x     & Max &   &   \\
+    \end{tabular}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{8}
+Exercises 8--11 refer to the following algorithm segment.
+For each positive integer \(n\),
+let \(a_n\) be the number of iterations of the while loop.
+\begin{center}
+\textbf{while} \((n > 0)\) \\
+\hspace{2cm} \(n \coloneq n \bdiv 2\) \\
+\textbf{end while}
+\end{center}
+
+Trace the action of this algorithm segment on \(n\) when the initial value of \(n\) is 27.
+
+\begin{solution}
+  For each positive integer \( n \), \( n \bdiv 2 = \floor{n/2} \).
+
+  Trace table:
+
+  \begin{tabular}{rrl}
+    iteration & \( n \) & \( n \bdiv 2 \) \\ \hline
+    1 & 27 & 13 \\
+    2 & 13 & 7 \\
+    3 & 7 & 3 \\
+    4 & 1 & 0 \\
+    5 & 0 & \\
+  \end{tabular}
+
+  Note that \( a_n = 1 + \floor{ \log_2 n } \) for integers \( n \ge 1 \),
+  which is the worst-case for the binary search algorithm.
+\end{solution}
+
+
+\prob{21}
+In 20 and 21, draw a diagram like Figure 11.5.4
+to show how to merge the given subarrays into a single array in ascending order.
+
+3, 5, 6, 9, 12 and 2, 4, 7, 9, 11
+
+\begin{solution}
+  The merge process is as follows.
+
+  \begin{tabular}{rlll}
+    step & left           & right          & sorted array \\ \hline
+         & 3, 5, 6, 9, 12 & 2, 4, 7, 9, 11 & \\
+    1    & 3, 5, 6, 9, 12 & 4, 7, 9, 11    & 2 \\
+    2    & 5, 6, 9, 12    & 4, 7, 9, 11    & 2, 3 \\
+    4    & 5, 6, 9, 12    & 7, 9, 11       & 2, 3, 4 \\
+    5    & 6, 9, 12       & 7, 9, 11       & 2, 3, 4, \\
+    6    & 9, 12          & 7, 9, 11       & 2, 3, 4, 6 \\
+    7    & 9, 12          & 9, 11          & 2, 3, 4, 6, 7 \\
+    8    & 12             & 9, 11          & 2, 3, 4, 6, 7, 9 \\
+    9    & 12             & 11             & 2, 3, 4, 6, 7, 9, 9 \\
+    10   & 12             &                & 2, 3, 4, 6, 7, 9, 9, 11 \\
+    11   &                &                & 2, 3, 4, 6, 7, 9, 9, 11, 12 \\
+  \end{tabular}
+
+  Note that the algorithm does comparisons in steps 1--9, but there is no comparison in step 10.
+  For an array of length \( k \), the algorithm makes \( k - 1 \) comparisons.
+\end{solution}
+
+
+\prob{26}
+It might seem that \(n - 1\) multiplications
+are needed to compute \(x^n = \underbrace{x \cdot \cdots \cdot x}_{n - 1 \text{ multiplications}}\).
+But observe that, for instance, since \(6 = 4 + 2\), \(x^6 = x^4x^2 = (x^2)^2x^2\).
+Thus \(x^6\) can be computed using three multiplications:
+one to compute \(x^2\),
+one to compute \((x^2)^2\),
+and one to multiply \((x^2)^2\) times \(x^2\).
+Similarly, since \(11 = 8 + 2 + 1\), \(x^{11} = x^8 x^2 x^1 = ((x^2)^2)^2x^2x\)
+and so \(x^{11}\) can be computed using five multiplications:
+one to compute \(x^2\),
+one to compute \((x^2)^2\),
+one to compute \(((x^2)^2)^2\),
+one to multiply \(((x^2)^2)^2\) times \(x^2\),
+and one to multiply that product by \(x\).
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+
+\item Write an algorithm to take a real number \(x\) and a positive integer \(n\) and compute \(x^n\) by
+
+  \begin{enumerate}[label=(\roman*)]
+  \item calling Algorithm 5.1.1 to find the binary representation of \(n\):
+    \((r[k] r[k - 1] \cdots r[0])_2\),
+    where each \(r[i]\) is 0 or 1;
+
+  \item
+    computing \(x^{2^1}, x^{2^2}, x^{2^3}, \ldots, x^{2^k}\) by squaring, then squaring again, and so forth;
+
+  \item
+    computing \(x^n\) using the fact that
+    \[
+      x^n = x^{r[k]2^k + \cdots + r[1]2^1 + r[0]2^0} = x^{r[k]2^k} \cdot \ldots \cdot x^{r[1]2^1} \cdot x^{r[0]2^0}
+    \]
+  \end{enumerate}
+
+  \begin{solution}
+    Algorithm 5.1.1 makes a binary representation of \( n \) in the form of an array of 1s and 0s.
+
+    We can write an algorithm that computes \( x^n \)
+    by iterating through each element of the array,
+    and multiplying the appropriate power for the array elements that = 1.
+
+    For example,
+    for \( n = 3 \),
+    the binary array is \( (1, 1) \),
+    so the algorithm will multiply \( x^1 \cdot x^2 \).
+
+    \vspace{2em}
+    Algorithm: Computing a positive integer power of a real number
+
+    Input: \(x\), a real number; and \(n\), a positive integer.
+
+    Execution:
+    \begin{tabbing}
+      \( r[0], r[1], \cdots, r[k] \coloneq n \) [Call Algorithm 5.1.1 with input \( n \).] \\
+      % [Initialize power, result, i.] \\
+      power \( \coloneq x \) \\
+      result \( \coloneq 1 \) \\
+      i \( \coloneq 0 \) \\
+      % [Iterate through the binary representation.  For each '1', set multiply result by power.  On each iteration multiply power by itself.] \\
+      \textbf{while } \= \( (i \leq k) \) \\
+      \> \textbf{if} \( r[i] = 1 \) \textbf{then} \( result \coloneq result \cdot power \) \textbf{end if}\\
+      \> \(power \coloneq power \cdot power\) [get next power] \\
+      \> \(i \coloneq i + 1\) \\
+      \textbf{end while} \\
+    \end{tabbing}
+    Output: result, a real number, which equals \( x^n \).
+  \end{solution}
+
+\item
+  Show that the number of multiplications performed by the algorithm of part (a)
+  is less than or equal to \(2\floor{\log_2 n}\).
+
+  \begin{solution}
+    The number of steps in the while loop is \(k+1\) which is \(\floor{\log_2(n)}\).
+    In each step there are at most 2 multiplications:
+    one to recompute \( power \) and the other to recompute \( result \).
+    So the number of multiplications is \(\leq 2 \floor{\log_2 n}\).
+  \end{solution}
+
+
+\end{enumerate}
+
+\end{problems}
+\end{document}
+

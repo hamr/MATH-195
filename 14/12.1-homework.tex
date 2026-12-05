@@ -1,0 +1,376 @@
+\input{../include/preamble.tex}
+
+\hwsetup{14}{12.1}{December 1, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{3}
+
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  If the expression \(ab + cd + \cdot\) in postfix notation is converted to infix notation,
+  what is the result?
+
+  \begin{solution}
+    \( (a + b) \cdot (c + d) \)
+  \end{solution}
+
+\item
+  Let \(\Sigma = \{1, 2, *, /\}\)
+  and let \(L\) be the set of all strings over \(\Sigma\)
+  obtained by writing first a number (1 or 2),
+  then a second number (1 or 2),
+  which can be the same as the first one,
+  and finally an operation
+  (denoted * or /, where * indicates multiplication and / indicates division).
+  Then \(L\) is a set of postfix, or reverse Polish, expressions.
+  List all the elements of \(L\) between braces,
+  and evaluate the resulting expressions.
+
+  \begin{solution}
+    Elements of \( L \) and results:
+
+    \begin{tabular}{cccc}
+      1st & 2nd & op & result\\ \hline
+      1 & 1 & * & 1 \\
+      2 & 1 & * & 2 \\
+      1 & 2 & * & 2 \\
+      2 & 2 & * & 4 \\
+      1 & 1 & / & 1 \\
+      2 & 1 & / & 2 \\
+      1 & 2 & / & 1/2 \\
+      2 & 2 & / & 1 \\
+    \end{tabular}
+
+    Thus \( L = \{11*, 12*, 21*, 22*, 11/, 12/, 21/, 22/\} \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{4}
+In 4--6,
+describe \(L_1L_2\), \(L_1 \cup L_2\), and \((L_1 \cup L_2)^*\)
+for the given languages \(L_1\) and \(L_2\).
+
+\(L_1\) is the set of all strings of \(a\)’s and \(b\)’s
+that start with an \(a\) and contain only that one \(a\);
+\(L_2\) is the set of all strings of \(a\)’s and \(b\)’s that contain an even number of \(a\)’s.
+
+\begin{solution}
+  \( L_1 = \{ a, ab, abb, abbb, \ldots \} \).
+
+  \( L_2 = \{ \lambda, b, aa, bb, aab, aba, baa, bbb \ldots \} \).
+
+  \begin{enumerate}
+  \item \( L_1L_2 \)
+    is the set of strings that start with \( a \),
+    and contain an odd number of \( a \)s.
+    and any number of \( b \)s in any position after the first.
+
+  \item \(L_1 \cup L_2\)
+    is the set of strings that either begin with \( a \) and contain only that one \( a \)
+    or have an even number of \( a \)s.
+    (The set includes \( \lambda \) and \( b \).)
+
+  \item \((L_1 \cup L_2)^*\)
+    is the set of all strings of \( a \)s and \( b \)s.
+    That is, \( (L_1 \cup L_2)^* = \Sigma^* \).
+
+    Since \( a \) and \( b \) are in \( (L_1 \cup L_2) \),
+    the set includes every string with \( a \) and \( b \).
+    Equivalently, \( \Sigma = \{ a, b \} \), so \( \Sigma^* = \{a, b\}^* \).
+
+    \begin{studynote}
+      Every string in \((L_1 \cup L_2)^*\) is a string of \(a\)s and \(b\)s,
+      so \((L_1 \cup L_2)^* \subseteq \Sigma^*\).
+      Conversely, \(a \in L_1\) and \(b \in L_2\)
+      (zero \(a\)s is an even number),
+      so \(\Sigma = \{a, b\} \subseteq L_1 \cup L_2\),
+      and therefore \(\Sigma^* \subseteq (L_1 \cup L_2)^*\).
+    \end{studynote}
+  \end{enumerate}
+
+  % \begin{studynote}
+  %   \( L_2 has an even number of \( a \) so it includes the empty string \( \lambda \).
+  % \end{studynote}
+\end{solution}
+
+
+\prob{15}
+In 13--15, use set notation to derive the language defined by the given regular expression.
+Assume \( \Sigma = \{a, b, c\} \).
+
+\((a | b)c\)
+
+\begin{solution}
+  \begin{align*}
+    L((a \mid b)c)
+    &= L(a \mid b), L(c) \\
+    &= \left( L(a) \cup L(b) \right), L(c) \\
+    &= \left( \{a\} \cup \{b\} \right) \{c\} \\
+    &= \{a, b\} \{c\} \\
+    % &= \{ x | x \in \{ a \} \text{ or } x \in \{ b \} \{ c \} \\
+    &= \{ ac, bc \}
+  \end{align*}
+\end{solution}
+
+
+\prob{16}
+In 16--18, write five strings that belong to the language defined by the given regular expression.
+
+\(0^*1(0^*1^*)^*\)
+
+\begin{solution}
+  Five strings: \( 1, 01, 10, 11, 010 \).
+
+  \begin{studynote}
+    The expression \( (0^*1^*)^* \) simplifies to \( (0 \mid 1)^* \).
+  \end{studynote}
+\end{solution}
+
+
+\prob{17}
+\(b^* \mid b^*ab^*\)
+
+\begin{solution}
+  Five strings: \( \lambda, a, b, ab, ba \).
+
+  \begin{studynote}
+    The left side is strings with no \( a \)s.
+    The right side is strings with exactly one \( a \).
+    Taken together, \( L = \) all strings over \( \{ a, b \} \) with at most 1 \( a \).
+  \end{studynote}
+\end{solution}
+
+
+\prob{18}
+\(x^*(yxxy \mid x)^*\)
+
+\begin{solution}
+  Five strings:  \( \lambda, x, yxxy, xx, xyxxy \).
+
+  \begin{studynote}
+    The leading \( x^* \) is redundant, since any \( x \)s can come from the right side of the \( (yxxy \mid x)^* \).
+    So \( L = \) strings built by concatenating blocks of \( yxxy \) and \( x \).
+  \end{studynote}
+\end{solution}
+
+
+\prob{19}
+In \(19-21\), use words to describe the language defined by the given regular expression.
+
+\(b^*ab^*ab^*a\)
+
+\begin{solution}
+  \( L(b^*ab^*ab^*a) \) is the set of all strings of \( a \)s and \( b \)s that contain exactly 3 \( a \)s and end with \( a \).
+\end{solution}
+
+
+\prob{20}
+\(1(0 | 1)^* 00\)
+
+\begin{solution}
+  \( L(1(0 | 1)^* 00) \) is the set of all strings of \( 0 \)s and \( 1 \)s of length at least 3 that begin with \( 1 \) and end with \( 00 \).
+\end{solution}
+
+
+\prob{22}
+In 22--24, indicate whether the given strings belong to the language defined by the given regular expression.
+Briefly justify your answers.
+
+Expression: \((b \mid \lambda)a(a \mid b)^* a(b \mid \lambda)\), strings: \(aaaba, baabb\)
+
+\begin{solution}
+  \( aaaba \in L \).
+  It splits as follows:
+
+  \begin{tabular}{cc}
+    expression & match \\ \hline
+    \( b \mid \lambda \) & \( \lambda \) \\
+    \( a \) & \( a \) \\
+    \( (a \mid b)* \) & \( aab \) \\
+    \( a \) & \( a \) \\
+    \( b \mid \lambda \) & \( \lambda \)
+  \end{tabular}
+
+  \( baabb \notin L \).
+  Every string in \( L \) ends with  \( a \) or \( ab \)
+  because the expression ends with \( a(b \mid \lambda) \).
+  However, the string ends with \( bb \), so it is not in \( L \).
+\end{solution}
+
+
+\prob{23}
+Expression: \((x^*y | zy^*)^*\), strings: \(zyyxz, zyyzy\)
+
+\begin{solution}
+  \( zyyxz \notin L \).
+  Every string in \( L \) that has an \( x \) must be followed immediately with a \( y \)
+  because \( x^*y \) is the only part of the expression that contains an \( x \).
+  However, the string ends with \( xz \), so it is not in \( L \).
+
+  \( zyyzy \in L \).
+  The string splits into 2 blocks: \( zyy \) and \( zy \).
+  Both are matched with \( zy^* \) in two passes.
+\end{solution}
+
+
+\prob{26}
+In 25--27, find a regular expression that defines the given language.
+
+The language consisting of all strings of \(a\)’s and \(b\)’s in which the third character from the end is a \(b\).
+
+\begin{solution}
+  \( (a \mid b)^* b (a \mid b) (a \mid b) \)
+
+  \begin{studynote}
+    Check ``from both ends'' of language \( L \) and described language \( D \):
+    \( L(r) \subseteq D \) and \( D \subseteq L(r) \).
+
+    \( L(r) \subseteq D \): every string in \(L \left( (a \mid b)^* b (a \mid b)(a \mid b) \right) \)
+    ends in \(b\) followed by exactly two characters,
+    so its third character from the end is \(b\).
+
+    \( D \subseteq L(r) \): if the third character from the end of \(w\) is \(b\),
+    then \(w = u\,b\,c_1c_2\) with \(u \in \{a,b\}^*\) and \(c_1, c_2 \in \{a, b\}\),
+    so \(w\) matches the expression.
+  \end{studynote}
+\end{solution}
+
+
+\prob{27}
+The language consisting of strings of \(x\)’s and \(y\)’s
+in which the elements in every pair of \(x\)’s
+are separated by at least one \(y\).
+
+\begin{solution}
+  \( y^* (x yy^*)^* \mid  y^* (x yy^*)^* x \)
+
+  The left side handles the empty string and strings that end with \( y \),
+  such as \( \lambda, y, xy, xyy, yxy, xyxy, xyxyy \).
+  The right side handles strings that end with \( x \),
+  such as \( x, yx, xyx, xyyx \).
+
+  The shrare prefix can be factored out to give \( y^*(xyy^*)^*(x \mid \lambda) \).
+
+  \begin{studynote}
+    Check ``from both ends'' of language \( L \) and described language \( D \).
+
+    \( L(r) \subseteq D \):
+    every x except possibly the last is immediately followed by y.
+    The last x, if present, comes after a y or at the start.
+    So no two x's are adjacent.
+
+    \( D \subseteq L(r) \):
+    take a string with no adjacent x's.
+    Its leading ys match y*.
+    Every x that isn't the final character is followed by at least one y,
+    so each x together with the run of y's after it matches xyy*.
+    If the string ends in x, that x matches the final (\(x \mid \lambda\)).
+  \end{studynote}
+\end{solution}
+
+
+\prob{28}
+Let \(r\), \(s\), and \(t\) be regular expressions over \(\Sigma = \{a, b\}\).
+In 28--30, determine whether the two regular expressions define the same language.
+If they do, describe the language.
+If they do not, give an example of a string that is in one of the languages but not the other.
+
+\((r | s)t\) and \(rt | st\)
+
+\begin{solution}
+  The expressions describe the same language.
+
+  \begin{align*}
+    L((r \mid s)t)
+    &= L(r \mid s) L(t) \\
+    &= (L(r) \cup L(s)) L(t) \\
+    &= \{ xy \mid ( x \in L{r} \text{ or } x \in L(s) ) \text{ and } y \in L(t) \} \\
+    &= \{ xy \mid ( x \in L{r} \text{ and } y \in L(t) ) \text{ or } ( x \in L(s) \text{ and } y \in L(t) ) \} && \text{distributive law} \\
+    &= \{ xy \mid x \in L(r), y \in L{t} \cup xy \mid x \in L(s), y \in L(t) \} \\
+    &= L(r)L(t) \cup L(s)L(t) \\
+    &= L(rt) \cup L(st) \\
+    &= L(rt | st)
+  \end{align*}
+
+  The language can be described as
+  the set of all strings consisting of a string from \(L(r)\) or \(L(s)\)
+  followed by a string from \(L(t)\):
+  \( \{ xy \mid x \in L(r) \cup L(s) \text{ and } y \in L(t) \} \).
+\end{solution}
+
+
+\prob{29}
+\((rs)^*\) and \(r^*s^*\)
+
+\begin{solution}
+  The expressions do not describe the same language.
+
+  The string \( rr \),
+  is in the language with \(r^*s^*\),
+  but not in the language with \((rs)^*\).
+  The latter requires \( r \) to be followed by \( s \).
+
+  Let \( r = a \) and \( s = b \).
+  Then \( aa \in L(a^*b^* \), since \( aa \) matches \( a^* \) and \( \lambda \) matches \( b^* \).
+  However, every string in \( L((ab)^*) \) is either \( \lambda \) or begins with \( ab \).
+  So \( aa \notin L((ab)^*) \).
+\end{solution}
+
+
+\prob{30}
+\((rs)^*\) and \(((rs)^*)^*\)
+
+\begin{solution}
+  The expressions describe the same language:
+  zero or more concatenations of \( rs \).
+
+  \begin{align*}
+    L(((rs)^*)^*)
+    &= (L((rs)^*))^* \\
+    &= ((L(rs)))^{**} \\
+    &= (L(rs))^{*} \\
+    &= L((rs)^*) \\
+    &= (rs)^*
+  \end{align*}
+\end{solution}
+
+
+\prob{34}
+In 31--39, write a regular expression to define the given set of strings.
+Use the shorthand notations given in the subsection whenever convenient.
+In most cases, your expression will describe other strings in addition to the given ones,
+but try to make your answer fit the given strings as closely as possible within reasonable space limitations.
+
+All words that are written in lowercase letters and contain at least one of the vowels a, e, i, o, or u.
+
+\begin{solution}
+  \( [a-z]* [aeiou]? [a-z]* \)
+
+  The expression \( [aeiou]? \) guarantees that there will at least one vowel.
+  And the expressions \( [a-z]* \) allows any number of lowercase letters in any position.
+\end{solution}
+
+
+\prob{38}
+All telephone numbers that have three digits,
+then a hyphen,
+then three more digits,
+then a hyphen,
+and then four digits,
+where the first three digits are either 800 or 888
+and the last four digits start and end with a 2.
+
+\begin{solution}
+  \( 8[08][08]-[0-9]{3}-2[0-9]{2}2 \)
+
+  The expression \( 8 (08 \mid 88) \) matches 800 and 888.
+  The expression \( [0-9]{3} \) matches any string of 3 digits.
+  Finally, the expression \( 2[0-9]{2}2 \) matches any string of 2 followed by two digits followed by another 2.
+\end{solution}
+
+\end{problems}
+\end{document}
+

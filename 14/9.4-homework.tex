@@ -1,0 +1,481 @@
+\input{../include/preamble.tex}
+
+\hwsetup{14}{9.4}{December 1, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{1}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  If 4 cards are selected from a standard 52-card deck,
+  must at least 2 be of the same suit? Why?
+
+  \begin{solution}
+    No.
+
+    It is possible to select 4 cards of different suits:
+    for example, 2 of hearts, 3 of clubs, 4 of diamonds, 5 of spades.
+  \end{solution}
+
+\item
+  If 5 cards are selected from a standard 52-card deck,
+  must at least 2 be of the same suit? Why?
+
+  \begin{solution}
+    Yes.
+
+    There are five cards and four suits,
+    so at least two cards of one suit must be selected.
+
+    Let \( X \) be the set of \( n = 5 \) selected cards,
+    let \( Y \) be the set of \( m = 4 \) suits,
+    and let \( f \colon X \to Y \) map each card to its suit.
+
+    Since \( n = 5 > 4 = m \),
+    by the Pigeonhole Principle,
+    \( f \) is not one-to-one.
+    So at least two selected cards are of the same suit.
+  \end{solution}
+\end{enumerate}
+
+
+\prob{4}
+In a group of 700 people,
+must there be 2 who have the same first and last initials? Why?
+
+\begin{solution}
+  Yes.
+
+  Let \( X \) be the set of \( n = 700 \) people,
+  let \( Y \) be the set of \( m = 26^2 = 676 \) ordered pairs of first and last initials,
+  and let \( f \colon X \to Y \) map people to their initials.
+
+  Since \( n = 700 > 676 = m \),
+  by the Pigeonhole Principle,
+  \( f \) is not one-to-one,
+  so 2 people have the same first and last initials.
+\end{solution}
+
+
+\prob{9}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  If seven integers are chosen from between 1 and 12 inclusive,
+  must at least one of them be odd? Why?
+
+  \begin{solution}
+    Yes.
+
+    There are 6 even integers from 1 to 12, \( \{2, 4, 6, 8, 10, 12\} \).
+    So any 7 distinct integers from 1 to 12 cannot all be even:
+    at least one must be odd.
+
+    \begin{studynote}
+      The Pigeonhole Principle applies:
+
+      Let \( X \) be the set of \( n = 7 \) chosen integers from 1 to 12,
+      let \( Y \) be the set of \( m = 6 \) odd-even pairs \( \{ \{1, 2\}, \{3, 4\}, \{5, 6\}, \{7, 8\}, \{9, 10\}, \{11, 12\} \} \),
+      and let \( f \colon X \to Y \) map an integer to its odd-even pair.
+
+      Since \( n = 7 > 6 = m \),
+      by the Pigeonhole Principle,
+      \( f \) is not one-to-one,
+      so at least two chosen integers belong to the same pair.
+      Each pair has exactly two elements, one odd and one even,
+      so when two integers belong to the same pair, one of the two must be odd.
+    \end{studynote}
+  \end{solution}
+
+\item
+  If ten integers are chosen from between 1 and 20 inclusive,
+  must at least one of them be even? Why?
+
+  \begin{solution}
+    No.
+
+    Ten odd integers can be selected from 1 to 20, \( \{1, 3, 5, 7, 9, 11, 13, 15, 17, 19 \} \).
+  \end{solution}
+\end{enumerate}
+
+
+\prob{13}
+Suppose six pairs of similar-looking boots are thrown together in a pile.
+How many individual boots must you pick to be sure of getting a matched pair? Why?
+
+\begin{solution}
+  7 boots.
+
+  6 boots are not enough since you can pick 1 boot from 6 different pairs without a match.
+
+  7 boots are enough.
+  Let \( X \) be the set of \( n \) picked boots,
+  \( Y \) be the set of \( m = 6 \) pairs,
+  and let \( f \colon X \to Y \) be the function that maps a boot to its pair.
+
+  When \( n = 7 \), we have \( n = 7 > 6 = m \),
+  so by the Pigeonhole Principle,
+  \( f \) is not one-to-one
+  and there must be at least two elements in \( X \) that have the same image in \( Y \).
+  Since each pair has exactly two boots, the two boots are a matched pair.
+\end{solution}
+
+
+\prob{14}
+How many integers from 0 through 60 must you pick
+in order to be sure of getting at least one that is odd?
+at least one that is even?
+
+\begin{solution}
+  There are 31 even integers from 0 to 60:  \( 2 \cdot 0, 2 \cdot 1, \ldots, 2 \cdot 30 \).
+  There are 30 odd integers from 0 to 60:  \( 2 \cdot 0 + 1, 2 \cdot 1 + 1, \ldots, 2 \cdot 29 + 1 \).
+
+  To ensure getting at least one odd integer,
+  you must pick 32.
+  Picking 31 integers is not enough because you could pick all 31 even integers.
+  Picking 32 is enough because there are only 31 odd integers,
+  so 32 distinct integers from 0 to 60 cannot all be even.
+
+  To ensure getting at least one even integer,
+  you must pick 31.
+  Picking 30 is not enough because you could pick all 30 odd integers.
+  Picking 31 is enough because there are only 30 odd integers,
+  so 31 distinct integers from 0 to 60 cannot all be odd.
+
+  \begin{studynote}
+    To use the Pigeonhole Principle,
+    you would use a proof by contradiction:
+
+    \begin{quote}
+      Suppose all 32 picked integers were even.
+      Let \( X \) be the set of \( n = 32 \) picked integers,
+      let \( Y \) be the set of \( m = 31 \) even integers from 0 to 60,
+      and let \( f \colon X \to Y \) be \( f(x) = x \).
+      Since \( n = 32 > 31 = m \),
+      the pigeonhole principle says \( f \) is not one-to-one.
+      But \( f \) is one-to-one, since distinct integers have distinct images.
+      This contradiction shows at least one picked integer is odd.
+    \end{quote}
+  \end{studynote}
+\end{solution}
+
+
+\prob{20}
+\begin{enumerate}[label={\bfseries \alph*.}]
+\item
+  If repeated divisions by 20,483 are performed,
+  how many distinct remainders can be obtained?
+
+  \begin{solution}
+    20483.
+
+    By the quotient-remainder theorem,
+    dividing by \( d \) gives a remainder \( r \) with \( 0 \le r < d \),
+    so dividing by 20483 gives a remainder \( r \) with \( 0 \le r < 20483 \).
+  \end{solution}
+
+\item
+  When 5/20483 is written as a decimal,
+  what is the maximum length of the repeating subsection of the representation?
+
+  \begin{solution}
+    20482.
+
+    The first step of long division of \( 5 \) by \( 20483 \) produces a remainder of 5
+    and subsequent steps repeatedly bring down zeros and divide again by 20483.
+    Either the process stops when the remainder is 0
+    or continues when the remainder is non-zero.
+    (Each step depends only on the current remainder.)
+
+    Since there are 20482 possible non-zero remainders when dividing by 20483,
+    a non-zero remainder will repeat itself in the process of successive divisions
+    after a maximum of 20482 divisions.
+    At that point, the process is operating on elements that it has previously divided
+    and will obtain the same results, which produces a repeated sequence of remainders.
+
+    \begin{studynote}
+      Note the application of the Pigeonhole Principle.
+
+      Let \( X = \{0, 1, \ldots, 20482\}\) be the set of \( n = 20483 \) steps of long division,
+      let \( Y = \{1, 2, \ldots, 20482\} \) be the set of \( m = 20482 \) possible non-zero remainders from the quotient remainder theorem,
+      and let \( f \colon X \to Y \) be \( f(i) = r_i \), the remainder at step \( i \).
+      The first step of long division is \( f(0) = r_0 = 5 \), followed by \( r_1, r_2, \ldots \).
+
+      [The number of steps is chosen to be one more than the number of
+      possible non-zero remainders, just as in problem 13 the number of
+      boots picked was one more than the number of pairs.
+
+      \( Y \) is the set of possible values, not the remainders actually produced.
+      The actual remainders are the outputs of \( f \) and may repeat.]
+
+      Since \( n > m \),
+      by the Pigeonhole Principle,
+      \( f \) is not one-to-one,
+      so there are at least two steps in \( X \) that have the same remainder in \( Y \).
+      Call the earlier step \( i \) and the later step \( k \),
+      so \( 0 \le i < j \le 20482 \) and \( r_i = r_j \).
+
+      Because each step depends only on the current remainder,
+      the remainders and digits after \( r_j \) repeat those after \( r_i \).
+      So the repeating section has length \( j - i \le 20482 \).
+
+      Compare the answer in the textbook:
+
+      \begin{quote}
+        The length of the repeating section
+        of the decimal representation of 5/20483
+        is less than or equal to 20,482.
+        The reason is that 20,482 is the number of nonzero remainders
+        that can be obtained when a number is divided by 20,483.
+        Thus, in the long-division process of dividing 5 by 20,483,
+        either some remainder is 0 and the decimal expansion terminates,
+        or only nonzero remainders are obtained
+        and at some point within the first 20,482 successive divisions,
+        a nonzero remainder is repeated.
+        At that point the digits in the developing decimal expansion begin to repeat
+        because the sequence of successive remainders repeats those previously obtained.
+      \end{quote}
+
+      The book's answer uses the pigeonhole principle without naming it.
+      The pigeons are the remainders, and the holes are the 20,482 non-zero values.
+      Counting the starting 5 as \( r_0 \),
+      20,482 divisions give 20,483 remainders,
+      one more than the number of holes, so some remainder must repeat.
+      Once it does, the digits cycle,
+      because each step depends only on the current remainder.
+    \end{studynote}
+  \end{solution}
+\end{enumerate}
+
+
+\prob{23}
+Is \(56.556655566655556666 \ldots\)
+(where the strings of 5’s and 6’s become longer in each repetition)
+rational or irrational?
+
+\begin{solution}
+  Irrational because the decimal does not terminate or repeat.
+
+  Every rational number has a decimal representation that terminates or eventually repeats.
+  By the contrapositive,
+  if a number does not terminate and does not repeat,
+  the number is irrational.
+
+  The number \(56.556655566655556666 \ldots\) does not terminate,
+  since every digit after the decimal point is 5 or 6, not 0.
+  Furthermore, the strings of 5s and 6s grow without bound in strings of increasing lengths, \( 2, 3, 4, \ldots \), so it does not repeat.
+
+  To prove that \(56.556655566655556666 \ldots\) does not repeat by contradiction:
+  suppose that it eventually repeats.
+  Then there are positive integers \( N \) and \( p \)
+  such that
+  each digit after position \( N + p \)
+  equals the digit \( p \) places before it.
+
+  [\( N \) and \( p \) are specific integers, so they do not change from their original value.]
+
+  But because the strings of 5s and 6s grow without bound,
+  there is a string of at least \( p \) consecutive 5s after position \( N \).
+  Consider the 6 that immediately follows.
+  Since the string of 5s has length at least \( p \),
+  the digit \( p \) places before the 6 is inside the string of 5s,
+  so this 6 must equal 5.
+  This is a contradiction.
+
+  So the supposition that \(56.556655566655556666 \ldots\) eventually repeats is false.
+  Thus \(56.556655566655556666 \ldots\) does not terminate and does not repeat,
+  so it is irrational.
+
+  \begin{studynote}
+    The string of 5s has to begin \emph{after} position \( N \) for the positions to work out.
+  \end{studynote}
+\end{solution}
+
+
+\prob{25}
+In a group of 30 people, must at least 3 have been born in the same month? Why?
+
+\begin{solution}
+  Yes.
+
+  Let \( X \) be the set of \( n = 30 \) people,
+  let \( Y \) be the set of \( m = 12 \) months,
+  let \( f \colon X \to Y \) be the function ``\( x \) was born in month \( y \)''.
+  To assess if at least 3 people must have been born in the same month,
+  let \( k = 2 \) so that \( k + 1 = 3 \).
+
+  Since \( km = 24 < 30 = n \),
+  by the Generalized Pigeonhole Principle,
+  some month in \( Y \) is the image of at least \( k + 1 = 3 \) people in \( X \).
+  That is, at least 3 people must have been born in the same month.
+
+  \begin{studynote}
+    Use the generalized version because the question asks for at least 3, not 2.
+    Get \( k \) from the problem statement:  \( k + 1 \) is the number you want.
+    Before starting, check division:  \( 30 / 12 = 2.5 \), which rounds up to 3.
+  \end{studynote}
+\end{solution}
+
+
+\prob{26}
+In a group of 30 people, must at least 4 have been born in the same month? Why?
+
+\begin{solution}
+  No.
+
+  The 30 people could have the following distribution of birth months,
+  from January to December,
+  where no 4 are born in the same month:
+  3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0.
+
+  \begin{studynote}
+    We have \( km = 3 \cdot 12 = 36 \nless 30 = n \),
+    so the Generalized Pigeonhole Principle does not apply.
+    But a counterexample is required
+    because the failure of the hypothesis does not prove that the answer is no.
+
+    37 is the smallest number that forces 4 in 1 month.
+  \end{studynote}
+\end{solution}
+
+
+\prob{27}
+In a group of 2,000 people, must at least 5 have the same birthday? Why?
+
+\begin{solution}
+  Yes.
+
+  Let \( X \) be the set of \( n = 2000 \) people,
+  let \( Y \) be the set of \( m = 366 \) possible birthdays (including Feb 29),
+  and let \( f \colon X \to Y \) be defined by \( f(x) = \) the birthday of \( x \) for each person \( x \in X \).
+  We want some \( y \in Y \) to be the image of at least 5 elements of \( X \),
+  so let \( k = 4 \), giving \( k + 1 = 5 \).
+
+  Since \( km = 4 \cdot 366 = 1464 < 2000 = n \),
+  by the Generalized Pigeonhole Principle,
+  some day in \( Y \) is the birthday for at least \( k + 1 = 5 \) people in \( X \).
+  That is, at least 5 people have the same birthday.
+\end{solution}
+
+
+\prob{29}
+A certain college class has 40 students. All the students in the class are known to be from 17 through 34 years of
+age. You want to make a bet that the class contains at least \(x\) students of the same age. How large can you
+make \(x\) and yet be sure to win your bet?
+
+\begin{solution}
+  \( x = 3 \).
+
+  Let \( X \) be the set of \( n = 40 \) students,
+  let \( Y \) be the set of \( m = 34 - 17 + 1 = 18 \) ages from 17 to 34,
+  and let \( f \colon X \to Y \) be defined by
+  \( f(s) = \) the age of \( s \) for each student \( s \in X \).
+
+  To find the maximum lower bound on the number of students,
+  find the greatest integer \( k \) such that \( km < n \):
+  \begin{align*}
+    km &< n \\
+    18k &< 40 \\
+    k &< 40/18 \approx 2.22
+  \end{align*}
+  The greatest integer that satisfies the inequality is \( k = 2 < 2.22 \).
+  So by the Generalized Pigeonhole Principle,
+  some age in \( Y \) is the image for at least \( k + 1 = 3 \) elements in \( X \).
+  That is, at least 3 students must be the same age.
+
+  To find the minimum upper bound on most number of students,
+  note that it is not the case that 4 students must be the same age.
+  The distribution of student ages can be, from 17 to 34,
+  \( (3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2) \)
+  That is, no more than 3 students must be the same age.
+
+  \begin{studynote}
+    ``How large can you make \( x \)'' asks for a maximum,
+    so the answer requires ``at least'' and ``at most''.
+
+    Begin with a quick check by division:
+    \( 40/18 \approx 2.22 \), which rounds up to 3.
+  \end{studynote}
+\end{solution}
+
+
+\prob{32}
+Let \( A \) be a set of six positive integers each of which is less than 13.
+Show that there must be two distinct subsets of \( A \) whose elements when added up give the same sum.
+(For example, if \( A = \{5, 12, 10, 1, 3, 4\} \),
+then the elements of the subsets \( S_1 = \{1, 4, 10\} \) and \( S_2 = \{5, 10\} \) both add up to 15.)
+
+{\it Hints:} (1) The number of subsets of the six integers
+is \(2^6 = 64\). (2) Since each integer is less than 13,
+the largest possible sum is 57. (Why? How is this sum obtained?)
+
+\begin{solution}
+  Let \( X \) be the set of the \( n = 2^6 = 64\) subsets of \( A \),
+  let \( Y \) be the \( m = 58 \) integers \( 0, 1, 2, \ldots, 57 \),
+  and let \( f \colon X \to Y \) be defined as \( f(S) = \) the sum of the elements of \( S \) for each subset \( S \in X \).
+
+  [The number of subsets in \( X \) is \( 2^6 = 64 \) since constructing a subset involves a binary include-exclude decision for each of the 6 elements.]
+
+  To see that \( f \) maps to \( Y \):
+  the smallest subset sum is 0 for an empty set.
+  Since the integers in set \( A \) are positive and distinct,
+  the greatest sum is that of the 6 highest positive integers less than 13:
+  \( 12 + 11 + 10 + 9 + 8 + 7 = 57 \).
+  So every subset sum in \( X \) is an integer from 0 through 57.
+
+  So we have \( m = 58 < 64 = n \),
+  so by the Pigeonhole Principle,
+  \( f \) is not one-to-one,
+  so there are at least two subsets in \( X \) that have the same image in \( Y \).
+  That is, there must be two distinct subsets of \( A \) whose elements give the same sum.
+\end{solution}
+
+
+\prob{36}
+Show that if 101 integers are chosen from 1 to 200 inclusive,
+there must be 2 with the property that one is divisible by the other.
+
+{\it Hint:} Write the 101 integers as \(x_1, x_2, x_3, \ldots, x_{101}\),
+and represent each \(x_i\) as \(a_i \cdot 2^{k_i}\)
+where \(a_i\) is odd and \(k_i \geq 0\).
+Now \(1 < x_i \leq 200\),
+and so \(1 \leq a_i \leq 199\) for every \(i\).
+Use the fact that
+there are only 100 odd integers from 1 to 199 inclusive.
+
+\begin{solution}
+  Every positive integer \( x \) can be written as \( x = a \cdot 2^k \),
+  where \( a \) is odd and \( k \ge 0 \):
+  divide \( x \) by 2 until the result is odd.
+
+
+  Let \( X \) be the set of \( n = 101 \) chosen integers,
+  let \( Y \) be the set of \( m = 100 \) odd integers from 1 through 199,
+  and let \( f \colon X \to Y \) be defined by \( f(x) = a \),
+  where \( x = a \cdot 2^k \) with \( a \) odd and \( k \ge 0 \),
+  for each \( x \in X \).
+
+  To see that \( f \) maps into \( Y \):
+  \( a \) divides \( x \), so \( 1 \le a \le x \le 200 \).
+  Since \( a \) is odd and 200 is even, \( a \le 199 \).
+
+  We have \( m = 100 < 101 = n \),
+  so by the Pigeonhole Principle,
+  the function \( f \) is not one-to-one,
+  so there are at least 2 elements \( x_i \) and \( x_j \) of \( X \) that have the same odd part \( a \).
+  \[
+    x_i = a \cdot 2^{k_i}, \qquad x_j = a \cdot 2^{k_j}.
+  \]
+  If \( k_i = k_j \), then \( x_i = x_j \), contradicting that they are distinct.
+  So \( k_i \ne k_j \); label them so that \( k_i < k_j \).
+  Then
+  \[
+    x_j = a \cdot 2^{k_i} \cdot 2^{k_j - k_i} = x_i \cdot 2^{k_j - k_i},
+  \]
+  and since \( k_j - k_i \) is a positive integer,
+  \( 2^{k_j - k_i} \) is an integer.
+  So \( x_i \) divides \( x_j \).
+\end{solution}
+
+\end{problems}
+\end{document}

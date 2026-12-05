@@ -10,7 +10,10 @@ SRCS := 01/01-homework.tex \
 	$(wildcard 09/*.tex) \
 	$(wildcard 10/*.tex) \
 	$(wildcard 11/*.tex) \
-	$(wildcard 12/*.tex)
+	$(wildcard 12/*.tex) \
+	$(wildcard 13/*.tex) \
+	$(wildcard 14/*.tex) \
+	$(wildcard 15/*.tex)
 
 TARGETS := $(patsubst %.tex, %.pdf, $(SRCS))
 INCLUDES := .git/gitHeadInfo.gin include/preamble.tex
@@ -31,10 +34,10 @@ clean:  ## Remove generated files
 
 # Use phony target 'hooks' to run scripts/make-gitHeadInfo.gin every time.
 .PHONY: hooks
-.git/gitHeadInfo.gin: hooks  ## cache git info for latex
-
 hooks:
 	$(PROJECT_DIR)/scripts/make-gitHeadInfo.gin
+
+.git/gitHeadInfo.gin: hooks  ## cache git info for latex
 
 01/01-homework.pdf: 01/01-homework.tex .git/gitHeadInfo.gin ## Module 1 homework
 	cd $(dir $@) && pdflatex $(notdir $<) -halt-on-error

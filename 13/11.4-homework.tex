@@ -1,0 +1,338 @@
+\input{../include/preamble.tex}
+
+\hwsetup{13}{11.4}{November 24, 2026}
+
+\begin{document}
+\begin{problems}
+
+\prob{9}
+The scale of the graph shown in Figure 11.4.1 is one-fourth inch to each unit.
+If the point \((2, 2^{64})\) is plotted on the graph of \(y = 2^x\),
+how many miles will it lie above the horizontal axis?
+What is the ratio of the height of the point to the distance of the earth from the sun?
+(There are 12 inches per foot and 5,280 feet per mile.
+The earth is approximately 93,000,000 miles from the sun on average.)
+(1/4 inch \(\approx\) 0.635 cm, 1 mile \(\approx\) 0.62 km)
+
+\begin{solution}
+  Note that there are \( 12 \cdot 5280 = 63360 = 2^7 \cdot 495 \) inches in 1 mile.
+
+  The distance from the horizontal axis to \( (2, 2^{64}) \):
+  \begin{align*}
+    2^{64} \textrm{units}  \cdot \frac{1 \textrm{ inch}}{4 \textrm{ units}}
+    &= 2^{62} \textrm{ inches} \\
+    &= \frac{2^{62}}{2^7 \cdot 495} \textrm{ miles} = \frac{2^{55}}{495} \textrm{ miles} \\
+    &\approx 7.2785 \cdot 10^{13} \text{ miles}
+  \end{align*}
+
+  The ratio of the height of the point to the distance of the earth from the sun is
+  \[
+    \frac{72785448523200}{93000000} = 782639.
+  \]
+\end{solution}
+
+
+\prob{13}
+Suppose a positive real number \(x\) satisfies the inequality \(10^m \leq x < 10^{m+1}\)
+where \(m\) is an integer.
+What can be inferred about \(\floor{\log_{10} x}\)?
+Justify your answer.
+
+\begin{solution}
+  It can be inferred that \( \floor{\log_{10} x} = m \).
+
+  \begin{proof}
+    Suppose that \( 10^m \leq x < 10^{m+1} \).
+    Then because \( \log_{10} \) is increasing (since base \( 10 > 1 \)):
+    \[
+      \log_{10} (10^m) \leq \log_{10}(x) < \log_{10} (10^{m+1}).
+    \]
+    By properties of logarithmic functions,
+    \( \log_{10} (10^m) = m \) and \( \log_{10} (10^{m+1}) = m + 1 \),
+    so
+    \[
+      m \leq \log_{10}(x) < m + 1.
+    \]
+    \( m \) is an integer, so by definition of floor,
+    \( \floor{\log_{10}(x)} = m \).
+  \end{proof}
+\end{solution}
+
+
+\prob{16}
+If \(n\) is an odd integer and \(n > 1\),
+is \(\ceil{\log_2(n + 1)} = \ceil{\log_2(n)}\)?
+Justify your answer.
+
+{\it Hint:} The statement is true.
+
+\begin{solution}
+  Suppose that \( n \) is an odd integer with \( n > 1 \)
+  and let \( k = \floor{\log_2 n} \).
+
+  Then by definition of floor, \( k \) is an integer and \( k \le \log_2 n < k + 1 \).
+  Because \( 2^x \) is increasing, we can derive \( 2^k \le 2^{\log_2 n} < 2^{k+1} \),
+  which gives \( 2^k \le n < 2^{k+1} \).
+
+  % Since the only odd power of 2 is \( 2^0 = 1 \)
+  % and \( n \) is an odd integer with \( n > 1 \),
+  % then we have \( 2^k < n \) on the left side of the inequality.
+
+  Since \( n > 1 \) implies that \( n \ge 2 \) and because we have \( n < 2^{k+1} \),
+  we have \( 2 < 2^{k+1} \).
+  So we can deduce that \( k \ge 1 \) and therefore that \( 2^k \) is even.
+  Furthermore, because \( n \) is odd, \( n \ne 2^k \)
+  and therefore the inequality is \( 2^k < n < 2^{k+1} \).
+
+  Because \( \log_2 \) is increasing (base \( 2 > 1 \)),
+  \[
+    \log_2 (2^k) < \log_2 (n) < \log_2 (2^{k+1}).
+  \]
+  By logarithmic properties,
+  \[
+    k < \log_2 (n) < k + 1.
+  \]
+  And since \( k + 1 \) is an integer, by definition of ceiling,
+  \[
+    \ceil{\log_2 (n)} = k + 1.
+  \]
+
+  Regarding \( n + 1 \),
+  on the left,
+  we have \( 2^k < n + 1  \) because \( 2^k < n < n + 1 \).
+  On the right,
+  we have \( n + 1 \le 2^{k+1} \) because \( n < 2^{k+1} \) and both sides are integers.
+  This gives us
+  \[
+    2^k < n + 1 \le 2^{k+1}.
+  \]
+  Because \( \log_2 \) is increasing (base \( 2 > 1 \)),
+  \[
+    \log_2 (2^k) < \log_2 (n + 1) \le \log_2 (2^{k+1}).
+  \]
+  By logarithmic properties,
+  \[
+    k < \log_2 (n + 1) \le k + 1.
+  \]
+  And since \( k + 1 \) is an integer, by definition of ceiling,
+  \[
+    \ceil{\log_2 (n + 1)} = k + 1.
+  \]
+
+  So \( \ceil{\log_2 (n)} = \ceil{\log_2 (n + 1)} \).
+\end{solution}
+
+
+\prob{18}
+In 18 and 19, indicate how many binary digits are needed to represent the numbers in binary notation.
+Use the method shown in Example 11.4.3.
+
+148,206
+
+\begin{solution}
+  \[
+    \floor{\log_2 (148206)}
+    = \floor{\frac{\log_{10} (148206)}{\log_{10} 2}}
+    \approx \floor{17.18} = 17
+  \]
+  The binary representation of 148206 requires \( 17 + 1 = 18 \) bits.
+
+  Check: \( 2^{17} = 131{,}072 \le 148{,}206 < 262{,}144 = 2^{18} \).
+\end{solution}
+
+
+\prob{20}
+It was shown in the text
+that the number of binary digits needed
+to represent a positive integer \(n\)
+is \(\floor{\log_2 n} + 1\).
+Can this also be given as \(\ceil{\log_2 n}\)? Why or why not?
+
+\begin{solution}
+  No.
+
+  Let \( n = 2 \).  Then \( \floor{\log_2 (2)} + 1 = 1 + 1 = 2 \) and \( \ceil{\log_2 (2)} = 1 \).
+
+  When \( \floor{\log_2 n} = \log_2 n \), we have \( \ceil{\log_2 n} = \log_2 n \).
+  In these cases, the number of binary digits, \( \floor{\log_2 n} + 1 \),
+  is equal to \( \ceil{\log_2 n} + 1 \), not \( \ceil{\log_2 n} \).
+
+  (When \( \floor{\log_2 n} < \log_2 n \), we have \( \ceil{\log_2 n} = \floor{\log_2 n} + 1 \) by definition of ceiling.
+  In these cases, \( \floor{\log_2 n} + 1 = \ceil{\log_2 n} \).)
+\end{solution}
+
+
+\prob{25}
+Exercises 25 and 26 refer to properties 11.4.9 and 11.4.10. To solve them, think big!
+
+Find a real number \(x > 3\) such that \(\log_2 x < x^{1/10}\).
+
+\begin{solution}
+  Properties 11.4.9 and 11.4.10:
+  \[
+    \log_b x \le x^r \le b^x \text{ for every real number } x \ge s.
+  \]
+  % For \( x = 1 \), \( \log_2 (1) = 0 \) and \( (1)^{1/10} = 1 \) and \( 0 < 1 \).
+  \begin{align*}
+    \log_2 x &< x^{1/10} \\
+    \log_2 (\log_2 x) &< \log_2 (x^{1/10}) = \frac{1}{10} \log_2(x) \\
+    10 \log_2 (\log_2 x) &< \log_2(x)
+  \end{align*}
+  Let \( y = \log_2(x) \).
+  Then we have \( 10 \log_2(y) < y \).
+
+  Guessing possible values of \( y \):
+
+  \begin{tabular}{cc}
+    \( 10 \log_2 y \) & \( y \) \\ \hline
+    \( 10 \log_2 2 = 10 \cdot 1 = 10 \) & 2 \\
+    \( 10 \log_2 16 = 10 \cdot 4 = 40 \) & 16 \\
+    \( 10 \log_2 32 = 10 \cdot 5 = 50 \) & 32 \\
+    \( 10 \log_2 64 = 10 \cdot 6 = 60 \) & 64 \\
+    \( 10 \log_2 63 \approx 10 \cdot 5.98 \approx 59.8 \) & 63 \\
+  \end{tabular}
+
+  So \( 10 \log_2(y) < y \) when \( y = 64 \).
+  To calculate the \( x \) value,
+  when \( y = 64 \),
+  we have \(64 = \log_2 x \).
+  % so \( x = 2^{64} \) satisfies the inequality, \( \log_2 x < x^{1/10} \).
+
+  Check: \( \log_2(2^{64}) = 64 \) and
+  \( (2^{64})^{1/10} = 2^{6.4} \approx 84.4 \).
+  Since \( 64 < 84.4 \), \( x = 2^{64} \) satisfies \( \log_2 x < x^{1/10} \).
+\end{solution}
+
+
+\prob{29}
+Use Theorems 11.2.7--11.2.9 and properties 11.4.11, 11.4.12, and 11.4.13 to derive each statement in 27--30.
+
+\(n^2 + 2^n\) is \(\Theta(2^n)\)
+
+\begin{solution}
+  Let \( f_1(n) = n^2 \), \( f_2(n) = 2^n \)
+  \( g_1(n) = n^2 \), and \( g_2(n) = 2^n \).
+  Note that \( g_1(n) \ge 0 \) and \( g_2(n) \ge 0 \) for every integer \( n \ge 0 \).
+
+  By Theorem 11.2.9, if
+  \begin{itemize}
+  \item \( f_1(n) \) is \( \Theta(g_1(n)) \) and
+  \item \( f_2(n) \) is \( \Theta(g_2(n)) \) and
+  \item there is a real number \( s \)
+    such that \( g_1(n) \le g_2(n) \) for every integer \( n \ge s\),
+  \end{itemize}
+  then \( f_1(n) + f_2(n) \) is \( \Theta(g_2(n)) \).
+
+  \emph{First and second hypothesis}
+
+  Since \( 1 \cdot n^2 \le n^2 \le 1 \cdot n^2 \) for every integer \( n \ge 0 \),
+  \( f_1(n) \) is \( \Theta(n^2) \).
+  And since \( 1 \cdot 2^n \le 2^n \le 1 \cdot 2^n \) for every integer \( n \ge 0 \),
+  \( f_2(n) \) is \( \Theta(2^n) \).
+
+  \emph{Third hypothesis}
+
+  % By property 11.4.x, \( g_1(n) \le g_2(n) \) for every integer \( n \ge 4 \).
+  By property 11.4.x, there is a real number \( s \) such that \( n^2 \le 2^n \) for every integer \( n \ge s \), here \( n \ge 4 \).
+
+  % Show that \( n^2 \le 2^n \) for every integer \( n \ge 4 \) by induction.
+  % The basis step:  \( 4^2 = 16 = 2^4 \).
+
+  % For the inductive step, suppose \( k^2 \le 2^k \) for some integer \( k \ge 4 \).
+  % Show that \( (k + 1)^2 \le 2^{k+1} \).
+  % \[
+  %   (k + 1)^2 = k^2 + 2k + 1 \le k^2 + k^2 = 2k^2 \le 2 \cdot 2^k = 2^{k+1}.
+  % \]
+
+  % Thus \( g_1(n) \le g_2(n) \) for every integer \( n \ge 4 \)
+
+  Therefore, \( f_1(n) + f_2(n) \) is \( \Theta(g_2(n)) \).
+  That is, \( n^2 + 2^n \) is \( \Theta(2^n) \).
+\end{solution}
+
+
+\prob{34}
+Prove each of the statements in 32--37,
+assuming \(n\) is an integer variable that takes positive integer values.
+Use identities from Section 5.2 as needed.
+
+\(2 + 2 \cdot 3^2 + 2 \cdot 3^4 + \cdots + 2 \cdot 3^{2n}\) is \(\Theta(3^{2n})\).
+
+\begin{solution}
+  The sum is as follows:
+  \[
+    2 + 2 \cdot 3^2 + 2 \cdot 3^4 + \cdots + 2 \cdot 3^{2n}
+    = \sum_{i=0}^n 2 \cdot 3^{2i}
+    = 2 \sum_{i=0}^n 9^{i}.
+  \]
+  Applying the formula in Theorem 5.2.2 for a geometric sequence, with \( r = 9 \ne 1 \):
+  \[
+    2 \sum_{i=0}^n 9^{i}
+    = 2 \cdot \frac{9^{n + 1} - 1}{9 - 1} = 2 \cdot \frac{9^{n + 1} - 1}{8}
+    = \frac{1}{4} \cdot 9^{n + 1} - \frac{1}{4}
+    = \frac{9}{4} \cdot 9^{n} - \frac{1}{4}.
+  \]
+  On the left, we need to show, for any \( n \ge 1 \):
+  \( \displaystyle 9^{n} \le \frac{9}{4} 9^{n} - \frac{1}{4} \).
+  Note that since
+  \[
+    \frac{9}{4} \cdot 9^{n} - \frac{1}{4} = 9^n + \left( \frac{5}{4} \cdot 9^{n} - \frac{1}{4} \right)
+  \]
+  we can prove the left side inequality by demonstrating that \( \displaystyle \frac{5}{4} \cdot 9^{n} - \frac{1}{4} > 0 \).
+  Indeed, since \( n \ge 1 \),
+  \[
+    \frac{5}{4} \cdot 9^{n} - \frac{1}{4} \ge \frac{5}{4} \cdot 9 - \frac{1}{4} = \frac{44}{4} = 11 > 0.
+  \]
+
+  On the right, the inequality is straightforward:
+  we have \( \displaystyle \frac{9}{4} 9^{n} - \frac{1}{4} < \frac{9}{4} 9^{n} \)
+  for any \( n \ge 1 \).
+
+  Let \( A = 1 \), \( B = 9/4 \), and \( k = 1 \).
+  Then \[ A 9^n \le \frac{9}{4} 9^n - \frac{1}{4} \le B 9^n \] for \( n \ge 1 \).
+  So \[ 2 + 2 \cdot 3^2 + 2 \cdot 3^4 + \cdots + 2 \cdot 3^{2n} = \frac{9}{4} \cdot 9^{n} - \frac{1}{4} \]
+  is \( \Theta(9^{n}) \) by definition of \( \Theta \) notation.
+  Since \( 9^n = 3^{2n} \), the sum is \( \Theta(3^{2n}) \).
+\end{solution}
+
+
+\prob{45}
+Show that if \(n\) is a variable that takes positive integer values, then \(2^n\) is \(O(n!)\).
+
+\begin{solution}
+  For \( 2^n \) to be \( O(n!) \),
+  the following must be true:
+  \[
+    0 \le 2^n \le A n!
+  \]
+
+  On the left, we have \( 0 < 2^n \) for any real number \( n \).
+
+  % On the right, note that when \( n = 4 \), we have \( 2^4 = 16 \) and \( 4! = 24 \), so \( 2^4 < 4! \).
+  % For each \( n \) thereafter,
+  % the factor added to the factorial \( n! \) is greater than the factor of 2 added to \( 2^n \).
+  % Since all the factors are positive, \( 2^n < n! \) for any \( n \ge 4 \).
+
+  On the right, we show \( 2^n < n! \) for every integer \( n \ge 4 \) by induction.
+  For the basis step, \( n = 4 \), \( 2^4 = 16 < 4! = 24 \).
+
+  For the inductive step, suppose that \( 2^k < k! \) for any integer \( k \ge 4 \).
+  Show that \( 2^{k+1} < (k + 1)! \).
+
+  Note that \( 2^{k+1} = 2 \cdot 2^k \) and by the inductive hypothesis \( 2 \cdot 2^k < 2 \cdot k! \).
+  Furthermore, note that \( (k + 1)! = (k + 1) \cdot k! \) and \( 2 < k + 1 \) since \( k \ge 4 \), so \( 2 \cdot k! < (k + 1)! \).
+  Thus, we have \( 2^{k+1} < (k + 1)! \).
+
+  Thus by mathematical induction, \( 2^n < n! \) for \( n \ge 4 \).
+
+  Let \( A = 1 \) and \( a = 4 \).
+  Then there exist a positive integer \( A \) and an integer \( a \) such that
+  \(
+    0 \le 2^n \le A n!
+  \) for every integer \( n \ge a \).
+  Therefore, \( 2^n \) is \( O(n!) \) by definition of O-notation.
+\end{solution}
+
+
+\end{problems}
+\end{document}
