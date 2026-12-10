@@ -226,15 +226,17 @@ The language consisting of all strings of \(a\)’s and \(b\)’s in which the t
 
   \begin{studynote}
     Check ``from both ends'' of language \( L \) and described language \( D \):
-    \( L(r) \subseteq D \) and \( D \subseteq L(r) \).
+    \begin{itemize}
+    \item
+      \( L(r) \subseteq D \): every string in \(L \left( (a \mid b)^* b (a \mid b)(a \mid b) \right) \)
+      ends in \(b\) followed by exactly two characters,
+      so its third character from the end is \(b\).
 
-    \( L(r) \subseteq D \): every string in \(L \left( (a \mid b)^* b (a \mid b)(a \mid b) \right) \)
-    ends in \(b\) followed by exactly two characters,
-    so its third character from the end is \(b\).
-
-    \( D \subseteq L(r) \): if the third character from the end of \(w\) is \(b\),
-    then \(w = u\,b\,c_1c_2\) with \(u \in \{a,b\}^*\) and \(c_1, c_2 \in \{a, b\}\),
-    so \(w\) matches the expression.
+    \item
+      \( D \subseteq L(r) \): if the third character from the end of \(w\) is \(b\),
+      then \(w = u\,b\,c_1c_2\) with \(u \in \{a,b\}^*\) and \(c_1, c_2 \in \{a, b\}\),
+      so \(w\) matches the expression.
+    \end{itemize}
   \end{studynote}
 \end{solution}
 
@@ -248,26 +250,31 @@ are separated by at least one \(y\).
   \( y^* (x yy^*)^* \mid  y^* (x yy^*)^* x \)
 
   The left side handles the empty string and strings that end with \( y \),
-  such as \( \lambda, y, xy, xyy, yxy, xyxy, xyxyy \).
+  such as \[ \lambda, y, xy, xyy, yxy, xyxy, xyxyy. \]
   The right side handles strings that end with \( x \),
-  such as \( x, yx, xyx, xyyx \).
+  such as \[ x, yx, xyx, xyyx. \]
 
-  The shrare prefix can be factored out to give \( y^*(xyy^*)^*(x \mid \lambda) \).
+  The shared prefix can be factored out to give \( y^*(xyy^*)^*(x \mid \lambda) \).
 
   \begin{studynote}
     Check ``from both ends'' of language \( L \) and described language \( D \).
 
-    \( L(r) \subseteq D \):
-    every x except possibly the last is immediately followed by y.
-    The last x, if present, comes after a y or at the start.
-    So no two x's are adjacent.
+    \begin{itemize}
+    \item
+      \( L(r) \subseteq D \):
+      every x except possibly the last is immediately followed by y.
+      The last x, if present, comes after a y or at the start.
+      So no two x's are adjacent.
 
-    \( D \subseteq L(r) \):
-    take a string with no adjacent x's.
-    Its leading ys match y*.
-    Every x that isn't the final character is followed by at least one y,
-    so each x together with the run of y's after it matches xyy*.
-    If the string ends in x, that x matches the final (\(x \mid \lambda\)).
+    \item
+      \( D \subseteq L(r) \):
+      take a string with no adjacent x's.
+      Its leading ys match y*.
+      Every x that isn't the final character is followed by at least one y,
+      so each x together with the run of y's after it matches xyy*.
+      If the string ends in x, that x matches the final (\(x \mid \lambda\)).
+    \end{itemize}
+
   \end{studynote}
 \end{solution}
 
@@ -364,11 +371,11 @@ where the first three digits are either 800 or 888
 and the last four digits start and end with a 2.
 
 \begin{solution}
-  \( 8[08][08]-[0-9]{3}-2[0-9]{2}2 \)
+  \( 8 (00 \mid 88) \text{-} [0\text{-}9]\{3\} \text{-} 2[0\text{-}9]\{2\}2 \)
 
-  The expression \( 8 (08 \mid 88) \) matches 800 and 888.
-  The expression \( [0-9]{3} \) matches any string of 3 digits.
-  Finally, the expression \( 2[0-9]{2}2 \) matches any string of 2 followed by two digits followed by another 2.
+  The expression \( 8 (00 \mid 88) \) matches 800 and 888.
+  The expression \( [0\text{-}9]\{3\} \) matches any string of 3 digits.
+  Finally, the expression \( 2[0\text{-}9]\{2\}2 \) matches any string of 2 followed by two digits followed by another 2.
 \end{solution}
 
 \end{problems}
